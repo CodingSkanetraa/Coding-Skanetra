@@ -326,9 +326,15 @@
     $("kg-riwayat").hidden = false;
   }
 
+  const gulirTab = { html: null, css: null, js: null }; // posisi gulir tiap tab saat ditinggalkan
+
   function tampilkan(bhs) {
+    // Simpan posisi gulir tab yang ditinggalkan dan kembalikan milik tab tujuan.
+    const g0 = cm.getScrollInfo();
+    gulirTab[bahasa] = { kiri: g0.left, atas: g0.top };
     if (bhs) bahasa = bhs;
     cm.swapDoc(b.docs[bahasa]);
+    if (gulirTab[bahasa]) cm.scrollTo(gulirTab[bahasa].kiri, gulirTab[bahasa].atas);
     cm.setOption("autoCloseBrackets", bahasa === "js"); // kurung/kutip otomatis hanya di JavaScript, sama seperti Editor Web
     cm.setOption("readOnly", b.boleh_edit ? false : true);
     $("kg-cm").classList.toggle("baca-saja", !b.boleh_edit);
@@ -389,7 +395,7 @@
 
   function pasangTab() {
     document.querySelectorAll(".kg-tab-btn[data-b]").forEach((t) => {
-      t.addEventListener("click", () => { tampilkan(t.dataset.b); jalankanSinkron(); });
+      t.addEventListener("click", () => { tampilkan(t.dataset.b); cm.focus(); jalankanSinkron(); });
     });
     document.querySelectorAll(".kg-tab-btn[data-v]").forEach((t) => {
       t.addEventListener("click", () => {

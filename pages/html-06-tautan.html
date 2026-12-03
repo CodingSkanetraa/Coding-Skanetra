@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 6: Tautan | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/html-06-tautan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 6: Tautan | CodingSkanetra">
+  <meta property="og:description" content="Buat tautan ke halaman lain, ke situs luar, ke bagian dalam halaman, dan ke email.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/html-06-tautan.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Buat tautan ke halaman lain, ke situs luar, ke bagian dalam halaman, dan ke email."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=7" defer></script>
+  <script src="../js/nav-mobile.js?v=6" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=2" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=1">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="peringkat.html" data-nav="peringkat">Peringkat</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="html-dasar.html" class="back-link">← Semua bab HTML</a>
+        <p class="eyebrow">Jalur HTML</p>
+        <h2>HTML Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="html-01-pengenalan.html" data-bab-id="html-01">1. Apa itu HTML?</a>
+          <a href="html-02-struktur.html" data-bab-id="html-02">2. Struktur halaman HTML</a>
+          <a href="html-03-elemen-atribut.html" data-bab-id="html-03">3. Elemen dan atribut</a>
+          <a href="html-04-judul-paragraf.html" data-bab-id="html-04">4. Judul dan paragraf</a>
+          <a href="html-05-format-teks.html" data-bab-id="html-05">5. Format teks, kutipan, dan komentar</a>
+          <a href="html-06-tautan.html" class="sekarang" data-bab-id="html-06">6. Tautan</a>
+          <a href="html-07-gambar.html" data-bab-id="html-07">7. Gambar</a>
+          <a href="html-08-daftar.html" data-bab-id="html-08">8. Daftar</a>
+          <a href="html-09-tabel.html" data-bab-id="html-09">9. Tabel</a>
+          <a href="html-10-div-span.html" data-bab-id="html-10">10. Block, inline, div, dan span</a>
+          <a href="html-11-class-id.html" data-bab-id="html-11">11. Class dan id</a>
+          <a href="html-12-tombol-iframe.html" data-bab-id="html-12">12. Tombol, iframe, dan jalur file</a>
+          <a href="html-13-semantik.html" data-bab-id="html-13">13. Elemen semantik</a>
+          <a href="html-14-formulir-1.html" data-bab-id="html-14">14. Formulir (1): input dasar</a>
+          <a href="html-15-formulir-2.html" data-bab-id="html-15">15. Formulir (2): jenis input dan validasi</a>
+          <a href="html-16-proyek.html" data-bab-id="html-16">16. Proyek mini: halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur HTML · Bab 6 dari 16</p>
+          <h1>Tautan</h1>
+          <p>Buat tautan ke halaman lain, ke situs luar, ke bagian dalam halaman, dan ke email.</p>
+          <span class="lesson-badge">Pemula · 7 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Tautan dasar</h2>
+          <p>Tautan dibuat dengan <code>&lt;a&gt;</code> (anchor). Alamat tujuannya ditulis di atribut <code>href</code>.</p>
+          <div class="bab-kode"><pre><code id="k1" data-bahasa="html">&lt;a href=&quot;https://www.wikipedia.org&quot;&gt;Buka Wikipedia&lt;/a&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k1">▶ Coba di editor</button>
+          <p>Teks di antara tag pembuka dan penutup adalah yang bisa diklik. Tulis teks yang jelas, misalnya 'Baca panduan pendaftaran', jangan hanya 'klik di sini'.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Buka di tab baru</h2>
+          <div class="bab-kode"><pre><code id="k2" data-bahasa="html">&lt;a href=&quot;https://www.wikipedia.org&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Wikipedia (tab baru)&lt;/a&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k2">▶ Coba di editor</button>
+          <p><code>target="_blank"</code> membuka tautan di tab baru. Tambahkan <code>rel="noopener"</code> sebagai kebiasaan aman untuk tautan keluar.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Tautan ke bagian di halaman yang sama</h2>
+          <p>Beri <code>id</code> pada tujuan, lalu tautkan dengan tanda pagar <code>#</code>.</p>
+          <div class="bab-kode"><pre><code id="k3" data-bahasa="html">&lt;h2 id=&quot;atas&quot;&gt;Bagian atas&lt;/h2&gt;
+&lt;a href=&quot;#bawah&quot;&gt;Loncat ke bawah&lt;/a&gt;
+
+&lt;p&gt;Bayangkan di sini ada banyak sekali isi halaman...&lt;/p&gt;
+&lt;div style=&quot;height: 600px&quot;&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;bawah&quot;&gt;Kamu sudah sampai di bawah&lt;/h2&gt;
+&lt;a href=&quot;#atas&quot;&gt;Kembali&lt;/a&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Catatan:</strong> Di pratinjau editor, tautan ke bagian halaman bisa terasa berbeda dibanding di website sungguhan, karena hasilnya tampil di dalam bingkai. Konsepnya tetap sama.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Tautan email dan telepon</h2>
+          <div class="bab-kode"><pre><code id="k4" data-bahasa="html">&lt;p&gt;&lt;a href=&quot;mailto:halo@contoh.com&quot;&gt;Kirim email&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;tel:+6281234567890&quot;&gt;Telepon kami&lt;/a&gt;&lt;/p&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k4">▶ Coba di editor</button>
+          <p>Di HP, tautan <code>tel:</code> langsung membuka aplikasi telepon, dan <code>mailto:</code> membuka aplikasi email.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>5. Alamat absolut dan relatif</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Jenis</th><th>Contoh</th><th>Artinya</th></tr></thead><tbody><tr><td>Absolut</td><td><code>https://example.com/halaman.html</code></td><td>Alamat lengkap, bisa menuju situs mana pun</td></tr><tr><td>Relatif</td><td><code>halaman.html</code></td><td>File di folder yang sama dengan halaman ini</td></tr><tr><td>Relatif</td><td><code>../index.html</code></td><td>Naik satu folder, lalu cari index.html</td></tr></tbody></table></div>
+          <p>Untuk situs sendiri pakai alamat relatif. Untuk situs lain pakai alamat absolut.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="1" data-penjelasan="href = hypertext reference.">
+  <p class="kuis-tanya">Atribut yang berisi alamat tujuan tautan adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>src</span></label></li>
+    <li><label><input type="radio" value="1"><span>href</span></label></li>
+    <li><label><input type="radio" value="2"><span>alt</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="target=&quot;_blank&quot; membuka tab baru.">
+  <p class="kuis-tanya">Agar tautan terbuka di tab baru, tambahkan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>target=&quot;_blank&quot;</span></label></li>
+    <li><label><input type="radio" value="1"><span>new=&quot;tab&quot;</span></label></li>
+    <li><label><input type="radio" value="2"><span>open=&quot;blank&quot;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="Format-nya mailto:alamat@email.com.">
+  <p class="kuis-tanya">Tautan yang membuka aplikasi email memakai awalan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>mail:</span></label></li>
+    <li><label><input type="radio" value="1"><span>mailto:</span></label></li>
+    <li><label><input type="radio" value="2"><span>email:</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="html-06">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="html-05-format-teks.html">← Format teks, kutipan, dan komentar</a><a href="html-07-gambar.html">Gambar →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

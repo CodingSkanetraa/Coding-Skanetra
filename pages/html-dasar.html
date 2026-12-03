@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="Coding Skanetra">
   <meta property="og:locale" content="id_ID">
   <meta property="og:title" content="HTML Dasar | CodingSkanetra">
-  <meta property="og:description" content="Belajar dasar HTML bersama CodingSkanetra: struktur halaman, elemen, heading, tautan, gambar, dan formulir.">
+  <meta property="og:description" content="Jalur belajar HTML untuk pemula: dari apa itu HTML sampai membuat halaman sendiri, bab demi bab.">
   <meta property="og:url" content="https://codingskanetra.vercel.app/pages/html-dasar.html">
   <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta
     name="description"
-    content="Belajar dasar HTML bersama CodingSkanetra: struktur halaman, elemen, heading, tautan, gambar, dan formulir."
+    content="Jalur belajar HTML untuk pemula: dari apa itu HTML sampai membuat halaman sendiri, bab demi bab."
   >
 
   <script src="../js/theme.js?v=5"></script>
@@ -36,6 +36,11 @@
   <script src="../js/nav-mobile.js?v=6" defer></script>
   <script src="../js/gerak.js?v=2" defer></script>
   <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=2" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=1">
   <link rel="stylesheet" href="../css/poles.css?v=3">
 </head>
 
@@ -63,145 +68,37 @@
     </nav>
   </header>
 
-  <main class="lesson-page">
-    <div class="container lesson-layout">
-
-      <aside class="lesson-sidebar">
-        <a href="materi.html" class="back-link">
-          ← Kembali ke Materi
-        </a>
-
-        <p class="eyebrow">Jalur belajar</p>
-        <h2>HTML Dasar</h2>
-
-        <nav class="lesson-nav" aria-label="Daftar materi">
-          <a href="#pengenalan">1. Pengenalan HTML</a>
-          <a href="#struktur">2. Struktur Dokumen</a>
-          <a href="#elemen">3. Elemen Dasar</a>
-          <a href="#latihan">4. Latihan</a>
-        </nav>
-      </aside>
-
-      <article class="lesson-content">
-        <div class="lesson-header">
-          <p class="eyebrow">Materi pemula</p>
-          <h1>Kenalan dengan HTML</h1>
-          <p>
-            Pelajari bagaimana sebuah halaman web disusun,
-            mulai dari judul hingga paragraf.
-          </p>
-          <span class="lesson-badge">Pemula · 10 menit</span>
-        </div>
-
-        <section id="pengenalan" class="lesson-section">
-          <h2>1. Apa itu HTML?</h2>
-
-          <p>
-            HTML adalah singkatan dari
-            <strong>HyperText Markup Language</strong>.
-            HTML digunakan untuk menyusun struktur dan konten
-            halaman web.
-          </p>
-
-          <p>
-            Bayangkan sebuah website sebagai rumah:
-            HTML menyusun bagian-bagiannya, CSS mengatur tampilannya,
-            sedangkan JavaScript menambahkan interaksi.
-          </p>
-        </section>
-
-        <section id="struktur" class="lesson-section">
-          <h2>2. Struktur Dokumen HTML</h2>
-
-          <p>Setiap dokumen HTML umumnya memiliki struktur seperti ini:</p>
-
-          <pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="id"&gt;
-  &lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;title&gt;Website Pertamaku&lt;/title&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;h1&gt;Halo, dunia!&lt;/h1&gt;
-    &lt;p&gt;Ini website pertamaku.&lt;/p&gt;
-  &lt;/body&gt;
-&lt;/html&gt;</code></pre>
-
-          <ul>
-            <li><code>&lt;!DOCTYPE html&gt;</code> menyatakan dokumen menggunakan HTML modern.</li>
-            <li><code>&lt;html&gt;</code> menjadi elemen utama dokumen.</li>
-            <li><code>&lt;head&gt;</code> memuat informasi tentang halaman.</li>
-            <li><code>&lt;body&gt;</code> memuat konten yang tampil di halaman.</li>
-          </ul>
-        </section>
-
-        <section id="elemen" class="lesson-section">
-          <h2>3. Elemen HTML Dasar</h2>
-
-          <div class="lesson-table-wrap">
-            <table class="lesson-table">
-              <thead>
-                <tr>
-                  <th>Elemen</th>
-                  <th>Fungsi</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><code>&lt;h1&gt;</code></td>
-                  <td>Judul utama halaman atau bagian.</td>
-                </tr>
-                <tr>
-                  <td><code>&lt;p&gt;</code></td>
-                  <td>Paragraf teks.</td>
-                </tr>
-                <tr>
-                  <td><code>&lt;a&gt;</code></td>
-                  <td>Tautan menuju halaman atau lokasi lain.</td>
-                </tr>
-                <tr>
-                  <td><code>&lt;img&gt;</code></td>
-                  <td>Menampilkan gambar.</td>
-                </tr>
-                <tr>
-                  <td><code>&lt;ul&gt;</code> dan <code>&lt;li&gt;</code></td>
-                  <td>Membuat daftar berpoin.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section id="latihan" class="lesson-section">
-          <h2>4. Latihan Pemahaman</h2>
-
-          <p>
-            Menurutmu, elemen mana yang digunakan untuk membuat
-            paragraf pada halaman web?
-          </p>
-
-          <div
-            class="quiz-options"
-            id="quiz-options"
-            data-correct="b"
-            data-benar="Benar! Elemen <p> digunakan untuk membuat paragraf."
-            data-salah="Belum tepat. Coba ingat lagi: elemen <p> digunakan untuk paragraf."
-          >
-            <button type="button" data-answer="a">&lt;h1&gt;</button>
-            <button type="button" data-answer="b">&lt;p&gt;</button>
-            <button type="button" data-answer="c">&lt;body&gt;</button>
-          </div>
-
-          <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
-        </section>
-
-        <div class="lesson-footer">
-          <a href="materi.html" class="btn btn-primary">
-            Kembali ke Semua Materi
-          </a>
-        </div>
-      </article>
-
+    <main class="lesson-page">
+    <div class="container" style="max-width: 820px;">
+      <a href="materi.html" class="back-link">← Kembali ke Materi</a>
+      <p class="eyebrow">Jalur belajar</p>
+      <h1>HTML Dasar</h1>
+      <p>HTML adalah kerangka setiap halaman web. Di jalur ini kamu belajar dari nol, bab demi bab. Tiap bab pendek, ada contoh yang bisa langsung dicoba di editor, dan beberapa soal untuk mengecek pemahamanmu.</p>
+      <div class="jalur-progres">
+        <p class="jalur-progres-teks" id="jalur-teks"></p>
+        <div class="jalur-bar" role="presentation"><span></span></div>
+      </div>
+      <ol class="jalur-daftar">
+        <li><a href="html-01-pengenalan.html" data-bab-id="html-01"><span class="nomor"></span><span class="teks"><strong>Apa itu HTML?</strong><small>5 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-02-struktur.html" data-bab-id="html-02"><span class="nomor"></span><span class="teks"><strong>Struktur halaman HTML</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-03-elemen-atribut.html" data-bab-id="html-03"><span class="nomor"></span><span class="teks"><strong>Elemen dan atribut</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-04-judul-paragraf.html" data-bab-id="html-04"><span class="nomor"></span><span class="teks"><strong>Judul dan paragraf</strong><small>6 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-05-format-teks.html" data-bab-id="html-05"><span class="nomor"></span><span class="teks"><strong>Format teks, kutipan, dan komentar</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-06-tautan.html" data-bab-id="html-06"><span class="nomor"></span><span class="teks"><strong>Tautan</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-07-gambar.html" data-bab-id="html-07"><span class="nomor"></span><span class="teks"><strong>Gambar</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-08-daftar.html" data-bab-id="html-08"><span class="nomor"></span><span class="teks"><strong>Daftar</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-09-tabel.html" data-bab-id="html-09"><span class="nomor"></span><span class="teks"><strong>Tabel</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-10-div-span.html" data-bab-id="html-10"><span class="nomor"></span><span class="teks"><strong>Block, inline, div, dan span</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-11-class-id.html" data-bab-id="html-11"><span class="nomor"></span><span class="teks"><strong>Class dan id</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-12-tombol-iframe.html" data-bab-id="html-12"><span class="nomor"></span><span class="teks"><strong>Tombol, iframe, dan jalur file</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-13-semantik.html" data-bab-id="html-13"><span class="nomor"></span><span class="teks"><strong>Elemen semantik</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-14-formulir-1.html" data-bab-id="html-14"><span class="nomor"></span><span class="teks"><strong>Formulir (1): input dasar</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-15-formulir-2.html" data-bab-id="html-15"><span class="nomor"></span><span class="teks"><strong>Formulir (2): jenis input dan validasi</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="html-16-proyek.html" data-bab-id="html-16"><span class="nomor"></span><span class="teks"><strong>Proyek mini: halaman profil</strong><small>15 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+      </ol>
+      <div class="lesson-footer">
+        <a href="materi.html" class="btn btn-primary">Kembali ke Semua Materi</a>
+      </div>
     </div>
   </main>
 

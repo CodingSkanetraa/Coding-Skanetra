@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 3: Elemen dan atribut | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/html-03-elemen-atribut.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 3: Elemen dan atribut | CodingSkanetra">
+  <meta property="og:description" content="Pahami tag pembuka dan penutup, elemen kosong, elemen bersarang, serta atribut.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/html-03-elemen-atribut.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Pahami tag pembuka dan penutup, elemen kosong, elemen bersarang, serta atribut."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=7" defer></script>
+  <script src="../js/nav-mobile.js?v=6" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=2" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=1">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="peringkat.html" data-nav="peringkat">Peringkat</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="html-dasar.html" class="back-link">← Semua bab HTML</a>
+        <p class="eyebrow">Jalur HTML</p>
+        <h2>HTML Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="html-01-pengenalan.html" data-bab-id="html-01">1. Apa itu HTML?</a>
+          <a href="html-02-struktur.html" data-bab-id="html-02">2. Struktur halaman HTML</a>
+          <a href="html-03-elemen-atribut.html" class="sekarang" data-bab-id="html-03">3. Elemen dan atribut</a>
+          <a href="html-04-judul-paragraf.html" data-bab-id="html-04">4. Judul dan paragraf</a>
+          <a href="html-05-format-teks.html" data-bab-id="html-05">5. Format teks, kutipan, dan komentar</a>
+          <a href="html-06-tautan.html" data-bab-id="html-06">6. Tautan</a>
+          <a href="html-07-gambar.html" data-bab-id="html-07">7. Gambar</a>
+          <a href="html-08-daftar.html" data-bab-id="html-08">8. Daftar</a>
+          <a href="html-09-tabel.html" data-bab-id="html-09">9. Tabel</a>
+          <a href="html-10-div-span.html" data-bab-id="html-10">10. Block, inline, div, dan span</a>
+          <a href="html-11-class-id.html" data-bab-id="html-11">11. Class dan id</a>
+          <a href="html-12-tombol-iframe.html" data-bab-id="html-12">12. Tombol, iframe, dan jalur file</a>
+          <a href="html-13-semantik.html" data-bab-id="html-13">13. Elemen semantik</a>
+          <a href="html-14-formulir-1.html" data-bab-id="html-14">14. Formulir (1): input dasar</a>
+          <a href="html-15-formulir-2.html" data-bab-id="html-15">15. Formulir (2): jenis input dan validasi</a>
+          <a href="html-16-proyek.html" data-bab-id="html-16">16. Proyek mini: halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur HTML · Bab 3 dari 16</p>
+          <h1>Elemen dan atribut</h1>
+          <p>Pahami tag pembuka dan penutup, elemen kosong, elemen bersarang, serta atribut.</p>
+          <span class="lesson-badge">Pemula · 8 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Anatomi sebuah elemen</h2>
+          <p>Hampir semua elemen HTML punya tiga bagian:</p>
+          <div class="bab-kode"><pre><code id="k1" data-bahasa="html">&lt;p&gt;Aku sedang belajar HTML.&lt;/p&gt;</code></pre></div>
+          <ul>
+            <li><strong>Tag pembuka</strong>: <code>&lt;p&gt;</code></li>
+            <li><strong>Isi</strong>: tulisan "Aku sedang belajar HTML."</li>
+            <li><strong>Tag penutup</strong>: <code>&lt;/p&gt;</code>, sama dengan tag pembuka tetapi ada garis miring <code>/</code></li>
+          </ul>
+          <p>Ketiganya bersama-sama disebut <strong>elemen</strong>. Tag hanya penandanya saja.</p>
+          <button type="button" class="bab-coba" data-coba data-html="#k1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Elemen kosong</h2>
+          <p>Beberapa elemen tidak punya isi, jadi tidak butuh tag penutup:</p>
+          <div class="bab-kode"><pre><code id="k2" data-bahasa="html">&lt;p&gt;Baris pertama.&lt;br&gt;Baris kedua, setelah pindah baris.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Di atas ada garis pemisah.&lt;/p&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k2">▶ Coba di editor</button>
+          <ul>
+            <li><code>&lt;br&gt;</code> pindah baris.</li>
+            <li><code>&lt;hr&gt;</code> membuat garis pemisah.</li>
+            <li><code>&lt;img&gt;</code> menampilkan gambar (kita bahas di bab 7).</li>
+          </ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Elemen bersarang</h2>
+          <p>Elemen boleh berada di dalam elemen lain. Aturannya: <strong>yang dibuka terakhir, ditutup pertama</strong>.</p>
+          <div class="bab-kode"><pre><code id="k3" data-bahasa="html">&lt;p&gt;Teks ini &lt;strong&gt;tebal dan &lt;em&gt;miring&lt;/em&gt;&lt;/strong&gt; sekaligus.&lt;/p&gt;</code></pre></div>
+          <p>Di contoh itu <code>&lt;em&gt;</code> dibuka terakhir, jadi ia ditutup lebih dulu sebelum <code>&lt;/strong&gt;</code>. Urutan yang saling menyilang, seperti <code>&lt;strong&gt;&lt;em&gt;...&lt;/strong&gt;&lt;/em&gt;</code>, adalah kesalahan yang sering terjadi.</p>
+          <button type="button" class="bab-coba" data-coba data-html="#k3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Atribut: keterangan tambahan</h2>
+          <p>Tag pembuka boleh membawa <strong>atribut</strong>, yaitu keterangan tambahan dengan format <code>nama="nilai"</code>:</p>
+          <div class="bab-kode"><pre><code id="k4" data-bahasa="html">&lt;a href=&quot;https://www.wikipedia.org&quot; title=&quot;Buka Wikipedia&quot;&gt;Kunjungi Wikipedia&lt;/a&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k4">▶ Coba di editor</button>
+          <p>
+            Di sini <code>&lt;a&gt;</code> adalah elemen tautan. Atribut <code>href</code> berisi alamat tujuan,
+            dan <code>title</code> berisi keterangan yang muncul saat kursor diarahkan ke tautan.
+          </p>
+          <div class="lesson-table-wrap">
+            <table class="lesson-table">
+              <thead><tr><th>Atribut</th><th>Dipakai di</th><th>Fungsinya</th></tr></thead>
+              <tbody>
+                <tr><td><code>href</code></td><td><code>&lt;a&gt;</code></td><td>Alamat tujuan tautan.</td></tr>
+                <tr><td><code>src</code></td><td><code>&lt;img&gt;</code></td><td>Alamat atau nama file gambar.</td></tr>
+                <tr><td><code>alt</code></td><td><code>&lt;img&gt;</code></td><td>Teks pengganti bila gambar tidak tampil, juga dibaca pembaca layar.</td></tr>
+                <tr><td><code>title</code></td><td>Hampir semua elemen</td><td>Keterangan yang muncul saat kursor diarahkan.</td></tr>
+                <tr><td><code>lang</code></td><td><code>&lt;html&gt;</code></td><td>Bahasa isi halaman.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bab-info"><strong>Kebiasaan baik:</strong> tulis nama tag dan atribut dengan huruf kecil, dan selalu beri tanda kutip pada nilai atribut. Di editor kita, mengetik nama atribut dari saran autocomplete (misalnya <code>class</code>) otomatis menambahkan <code>=""</code> dengan kursor di dalam kutipnya.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>5. Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="1" data-penjelasan="Tag penutup sama dengan tag pembuka, tetapi diawali garis miring: &lt;/p&gt;.">
+  <p class="kuis-tanya">Mana yang merupakan tag penutup?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>&lt;p&gt;</span></label></li>
+    <li><label><input type="radio" value="1"><span>&lt;/p&gt;</span></label></li>
+    <li><label><input type="radio" value="2"><span>&lt;p/&gt;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="2" data-penjelasan="&lt;br&gt; adalah elemen kosong: ia tidak punya isi sehingga tidak perlu ditutup.">
+  <p class="kuis-tanya">Elemen mana yang tidak butuh tag penutup?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>&lt;p&gt;</span></label></li>
+    <li><label><input type="radio" value="1"><span>&lt;h1&gt;</span></label></li>
+    <li><label><input type="radio" value="2"><span>&lt;br&gt;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="Atribut = nama=&quot;nilai&quot; yang ditulis di dalam tag pembuka.">
+  <p class="kuis-tanya">Pada &lt;a href=&quot;https://example.com&quot;&gt;, bagian href=&quot;https://example.com&quot; disebut ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Elemen</span></label></li>
+    <li><label><input type="radio" value="1"><span>Atribut</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tag penutup</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Yang dibuka terakhir harus ditutup pertama.">
+  <p class="kuis-tanya">Urutan yang benar untuk elemen bersarang adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>&lt;strong&gt;&lt;em&gt;teks&lt;/em&gt;&lt;/strong&gt;</span></label></li>
+    <li><label><input type="radio" value="1"><span>&lt;strong&gt;&lt;em&gt;teks&lt;/strong&gt;&lt;/em&gt;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="html-03">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="html-02-struktur.html">← Struktur halaman HTML</a><a href="html-04-judul-paragraf.html">Judul dan paragraf →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

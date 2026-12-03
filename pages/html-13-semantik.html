@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 13: Elemen semantik | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/html-13-semantik.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 13: Elemen semantik | CodingSkanetra">
+  <meta property="og:description" content="Pakai tag yang bermakna seperti header, nav, main, section, article, dan footer untuk menyusun halaman.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/html-13-semantik.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Pakai tag yang bermakna seperti header, nav, main, section, article, dan footer untuk menyusun halaman."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=7" defer></script>
+  <script src="../js/nav-mobile.js?v=6" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=2" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=1">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="peringkat.html" data-nav="peringkat">Peringkat</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="html-dasar.html" class="back-link">← Semua bab HTML</a>
+        <p class="eyebrow">Jalur HTML</p>
+        <h2>HTML Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="html-01-pengenalan.html" data-bab-id="html-01">1. Apa itu HTML?</a>
+          <a href="html-02-struktur.html" data-bab-id="html-02">2. Struktur halaman HTML</a>
+          <a href="html-03-elemen-atribut.html" data-bab-id="html-03">3. Elemen dan atribut</a>
+          <a href="html-04-judul-paragraf.html" data-bab-id="html-04">4. Judul dan paragraf</a>
+          <a href="html-05-format-teks.html" data-bab-id="html-05">5. Format teks, kutipan, dan komentar</a>
+          <a href="html-06-tautan.html" data-bab-id="html-06">6. Tautan</a>
+          <a href="html-07-gambar.html" data-bab-id="html-07">7. Gambar</a>
+          <a href="html-08-daftar.html" data-bab-id="html-08">8. Daftar</a>
+          <a href="html-09-tabel.html" data-bab-id="html-09">9. Tabel</a>
+          <a href="html-10-div-span.html" data-bab-id="html-10">10. Block, inline, div, dan span</a>
+          <a href="html-11-class-id.html" data-bab-id="html-11">11. Class dan id</a>
+          <a href="html-12-tombol-iframe.html" data-bab-id="html-12">12. Tombol, iframe, dan jalur file</a>
+          <a href="html-13-semantik.html" class="sekarang" data-bab-id="html-13">13. Elemen semantik</a>
+          <a href="html-14-formulir-1.html" data-bab-id="html-14">14. Formulir (1): input dasar</a>
+          <a href="html-15-formulir-2.html" data-bab-id="html-15">15. Formulir (2): jenis input dan validasi</a>
+          <a href="html-16-proyek.html" data-bab-id="html-16">16. Proyek mini: halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur HTML · Bab 13 dari 16</p>
+          <h1>Elemen semantik</h1>
+          <p>Pakai tag yang bermakna seperti header, nav, main, section, article, dan footer untuk menyusun halaman.</p>
+          <span class="lesson-badge">Pemula · 7 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Apa itu semantik?</h2>
+          <p>Semantik artinya <strong>bermakna</strong>. Alih-alih membungkus semuanya dengan <code>&lt;div&gt;</code>, HTML menyediakan tag yang namanya langsung menjelaskan perannya. Tampilannya sama saja, tetapi kodenya lebih mudah dibaca, ramah pembaca layar, dan lebih dipahami mesin pencari.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Tag semantik utama</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Tag</th><th>Peran</th></tr></thead><tbody><tr><td><code>&lt;header&gt;</code></td><td>Bagian kepala halaman atau bagian: logo, judul, menu</td></tr><tr><td><code>&lt;nav&gt;</code></td><td>Kumpulan tautan navigasi</td></tr><tr><td><code>&lt;main&gt;</code></td><td>Isi utama halaman (satu per halaman)</td></tr><tr><td><code>&lt;section&gt;</code></td><td>Satu bagian bertema dalam isi</td></tr><tr><td><code>&lt;article&gt;</code></td><td>Konten yang berdiri sendiri, seperti artikel atau postingan</td></tr><tr><td><code>&lt;aside&gt;</code></td><td>Isi sampingan, seperti sidebar</td></tr><tr><td><code>&lt;footer&gt;</code></td><td>Bagian kaki halaman atau bagian: hak cipta, kontak</td></tr></tbody></table></div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Kerangka halaman semantik</h2>
+          <div class="bab-kode"><pre><code id="k1" data-bahasa="html">&lt;header&gt;
+    &lt;h1&gt;Komunitas Coding&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;a href=&quot;#&quot;&gt;Beranda&lt;/a&gt;
+        &lt;a href=&quot;#&quot;&gt;Materi&lt;/a&gt;
+        &lt;a href=&quot;#&quot;&gt;Kontak&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;section&gt;
+        &lt;h2&gt;Tentang Kami&lt;/h2&gt;
+        &lt;p&gt;Kami belajar membuat website bersama.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Kegiatan Terbaru&lt;/h2&gt;
+        &lt;p&gt;Minggu ini kami belajar HTML.&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;&amp;copy; 2026 Komunitas Coding&lt;/p&gt;
+&lt;/footer&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k1">▶ Coba di editor</button>
+          <p>Tampilannya sederhana karena belum ada CSS. Tapi lihat betapa jelasnya kerangka itu dibanding tumpukan <code>&lt;div&gt;</code>. Tanda <code>&amp;copy;</code> adalah <strong>entitas HTML</strong> yang menampilkan simbol ©. Ada juga <code>&amp;lt;</code> untuk &lt; dan <code>&amp;gt;</code> untuk &gt;.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Kapan tetap pakai div?</h2>
+          <p>Kalau tidak ada tag semantik yang cocok dan kamu hanya butuh pembungkus untuk menata, <code>&lt;div&gt;</code> tetap pilihan yang benar.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="1" data-penjelasan="&lt;nav&gt; menandai navigasi.">
+  <p class="kuis-tanya">Tag untuk kumpulan tautan navigasi adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>&lt;menu&gt;</span></label></li>
+    <li><label><input type="radio" value="1"><span>&lt;nav&gt;</span></label></li>
+    <li><label><input type="radio" value="2"><span>&lt;links&gt;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="&lt;main&gt; adalah isi utama dan hanya ada satu.">
+  <p class="kuis-tanya">Berapa kali sebaiknya &lt;main&gt; muncul di satu halaman?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Sekali</span></label></li>
+    <li><label><input type="radio" value="1"><span>Sebanyak mungkin</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tidak pernah</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Semantik menambah makna, bukan warna.">
+  <p class="kuis-tanya">Keuntungan tag semantik dibanding div semua adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Kode lebih jelas, ramah pembaca layar dan mesin pencari</span></label></li>
+    <li><label><input type="radio" value="1"><span>Tampilan otomatis berwarna</span></label></li>
+    <li><label><input type="radio" value="2"><span>Halaman lebih cepat 10 kali lipat</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="html-13">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="html-12-tombol-iframe.html">← Tombol, iframe, dan jalur file</a><a href="html-14-formulir-1.html">Formulir (1): input dasar →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

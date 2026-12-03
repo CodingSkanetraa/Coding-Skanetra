@@ -442,7 +442,20 @@ ${html}
     js: { tab: jsTab, panel: jsPanel }
   };
 
-  function pilihTab(nama) {
+  const editorTab = { html: htmlEditor, css: cssEditor, js: jsEditor };
+  const posisiGulir = { html: null, css: null, js: null }; // posisi gulir tiap editor saat ditinggalkan
+
+  let fokusSetelahPindah = false;
+  function pilihTab(nama, denganFokus) {
+    fokusSetelahPindah = Boolean(denganFokus);
+    // Catat posisi gulir editor yang sedang tampil sebelum disembunyikan (editor tersembunyi kehilangan posisi gulirnya).
+    Object.keys(daftarTab).forEach((kunci) => {
+      if (!daftarTab[kunci].panel.hidden) {
+        const g = editorTab[kunci].getScrollInfo();
+        posisiGulir[kunci] = { kiri: g.left, atas: g.top };
+      }
+    });
+
     Object.keys(daftarTab).forEach((kunci) => {
       const { tab, panel } = daftarTab[kunci];
       const aktif = kunci === nama;
@@ -453,17 +466,21 @@ ${html}
       tab.tabIndex = aktif ? 0 : -1;
     });
 
-    // Penting: ukur ulang editor setelah panel ditampilkan
+    // Penting: ukur ulang editor setelah panel ditampilkan, lalu kembalikan posisi gulir tab itu.
     requestAnimationFrame(() => {
       htmlEditor.refresh();
       cssEditor.refresh();
       jsEditor.refresh();
+      const g = posisiGulir[nama];
+      if (g) editorTab[nama].scrollTo(g.kiri, g.atas);
+      // Fokus ke editor tab tujuan, hanya bila pindah tab dilakukan pengguna (bukan saat halaman baru dibuka atau reset).
+      if (fokusSetelahPindah) editorTab[nama].focus();
     });
   }
 
-  htmlTab.addEventListener("click", () => pilihTab("html"));
-  cssTab.addEventListener("click", () => pilihTab("css"));
-  jsTab.addEventListener("click", () => pilihTab("js"));
+  htmlTab.addEventListener("click", () => pilihTab("html", true));
+  cssTab.addEventListener("click", () => pilihTab("css", true));
+  jsTab.addEventListener("click", () => pilihTab("js", true));
 
   // Panel console: menampilkan console.log dan error dari kode JS di preview
   const MAKS_BARIS_CONSOLE = 500;
@@ -842,6 +859,7 @@ window.addEventListener("message", function (e) {
     cssEditor.setValue(initialCSS);
     jsEditor.setValue(initialJS);
     bersihkanConsole();
+    Object.keys(posisiGulir).forEach((k) => { posisiGulir[k] = null; });
 
     pilihTab("html");
 
@@ -880,6 +898,25 @@ window.addEventListener("message", function (e) {
     saver.refresh();
   }
 
+  // Contoh dari halaman materi ("Coba di editor"): dimuat ke editor tanpa menimpa kode tersimpan,
+  // kecuali kamu menekan Simpan sendiri.
+  try {
+    if (new URLSearchParams(location.search).get("contoh") === "1") {
+      const mentah = sessionStorage.getItem("codingskanetra-contoh");
+      sessionStorage.removeItem("codingskanetra-contoh");
+      const c = mentah ? JSON.parse(mentah) : null;
+      if (c && (c.html || c.css || c.js)) {
+        htmlEditor.setValue(String(c.html || ""));
+        cssEditor.setValue(String(c.css || ""));
+        jsEditor.setValue(String(c.js || ""));
+        Object.keys(posisiGulir).forEach((k) => { posisiGulir[k] = null; });
+        pilihTab(c.html ? "html" : (c.css ? "css" : "js"));
+        status.textContent = "Contoh dari materi" + (c.dari ? " \"" + c.dari + "\"" : "") + " dimuat. Kodemu yang tersimpan tidak berubah sampai kamu menekan Simpan.";
+        if (history.replaceState) history.replaceState(null, "", location.pathname + "?bebas=1");
+      }
+    }
+  } catch (e) { /* contoh tidak bisa dimuat: editor tetap terbuka seperti biasa */ }
+
   // Tombol Bagikan (js/editor-alat.js).
   if (window.CodingSkanetraAlat && saveButton) {
     window.CodingSkanetraAlat.daftar({
@@ -897,6 +934,7 @@ window.addEventListener("message", function (e) {
         htmlEditor.setValue(String((d && d.h) || ""));
         cssEditor.setValue(String((d && d.c) || ""));
         jsEditor.setValue(String((d && d.s) || ""));
+        Object.keys(posisiGulir).forEach((k) => { posisiGulir[k] = null; });
         pilihTab("html");
       },
       beritahu: (pesan) => { status.textContent = pesan; }

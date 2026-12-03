@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 10: Block, inline, div, dan span | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/html-10-div-span.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 10: Block, inline, div, dan span | CodingSkanetra">
+  <meta property="og:description" content="Pahami elemen block dan inline, lalu kenali div dan span sebagai pembungkus serbaguna.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/html-10-div-span.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Pahami elemen block dan inline, lalu kenali div dan span sebagai pembungkus serbaguna."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=7" defer></script>
+  <script src="../js/nav-mobile.js?v=6" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=2" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=1">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="peringkat.html" data-nav="peringkat">Peringkat</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="html-dasar.html" class="back-link">← Semua bab HTML</a>
+        <p class="eyebrow">Jalur HTML</p>
+        <h2>HTML Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="html-01-pengenalan.html" data-bab-id="html-01">1. Apa itu HTML?</a>
+          <a href="html-02-struktur.html" data-bab-id="html-02">2. Struktur halaman HTML</a>
+          <a href="html-03-elemen-atribut.html" data-bab-id="html-03">3. Elemen dan atribut</a>
+          <a href="html-04-judul-paragraf.html" data-bab-id="html-04">4. Judul dan paragraf</a>
+          <a href="html-05-format-teks.html" data-bab-id="html-05">5. Format teks, kutipan, dan komentar</a>
+          <a href="html-06-tautan.html" data-bab-id="html-06">6. Tautan</a>
+          <a href="html-07-gambar.html" data-bab-id="html-07">7. Gambar</a>
+          <a href="html-08-daftar.html" data-bab-id="html-08">8. Daftar</a>
+          <a href="html-09-tabel.html" data-bab-id="html-09">9. Tabel</a>
+          <a href="html-10-div-span.html" class="sekarang" data-bab-id="html-10">10. Block, inline, div, dan span</a>
+          <a href="html-11-class-id.html" data-bab-id="html-11">11. Class dan id</a>
+          <a href="html-12-tombol-iframe.html" data-bab-id="html-12">12. Tombol, iframe, dan jalur file</a>
+          <a href="html-13-semantik.html" data-bab-id="html-13">13. Elemen semantik</a>
+          <a href="html-14-formulir-1.html" data-bab-id="html-14">14. Formulir (1): input dasar</a>
+          <a href="html-15-formulir-2.html" data-bab-id="html-15">15. Formulir (2): jenis input dan validasi</a>
+          <a href="html-16-proyek.html" data-bab-id="html-16">16. Proyek mini: halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur HTML · Bab 10 dari 16</p>
+          <h1>Block, inline, div, dan span</h1>
+          <p>Pahami elemen block dan inline, lalu kenali div dan span sebagai pembungkus serbaguna.</p>
+          <span class="lesson-badge">Pemula · 7 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Dua jenis elemen</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Jenis</th><th>Perilaku</th><th>Contoh</th></tr></thead><tbody><tr><td>Block</td><td>Mulai di baris baru dan memenuhi lebar yang tersedia</td><td><code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>, <code>&lt;div&gt;</code>, <code>&lt;ul&gt;</code></td></tr><tr><td>Inline</td><td>Mengalir di dalam baris, selebar isinya saja</td><td><code>&lt;a&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;span&gt;</code>, <code>&lt;img&gt;</code></td></tr></tbody></table></div>
+          <div class="bab-kode"><pre><code id="k1" data-bahasa="html">&lt;p&gt;Paragraf ini block, ia menempati satu baris penuh.&lt;/p&gt;
+&lt;p&gt;Paragraf kedua turun ke baris baru.&lt;/p&gt;
+&lt;p&gt;Di dalam paragraf, &lt;strong&gt;tebal&lt;/strong&gt; dan &lt;em&gt;miring&lt;/em&gt; adalah inline, jadi tetap segaris dengan teks.&lt;/p&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. div: pembungkus block</h2>
+          <p><code>&lt;div&gt;</code> tidak punya makna apa pun. Ia hanya kotak kosong untuk mengelompokkan elemen, biasanya supaya bisa ditata atau diberi gaya bersama-sama.</p>
+          <div class="bab-kode"><pre><code id="k2" data-bahasa="html">&lt;div style=&quot;border: 2px solid green; padding: 10px;&quot;&gt;
+    &lt;h3&gt;Kartu&lt;/h3&gt;
+    &lt;p&gt;Judul dan paragraf ini dibungkus satu div.&lt;/p&gt;
+&lt;/div&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k2">▶ Coba di editor</button>
+          <p>Atribut <code>style</code> di atas adalah CSS yang ditulis langsung di tag. Cukup tahu dulu. Di jalur CSS kita membahasnya dengan benar.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. span: pembungkus inline</h2>
+          <p><code>&lt;span&gt;</code> sama seperti <code>&lt;div&gt;</code> tetapi inline. Cocok untuk menandai sebagian kecil teks di dalam kalimat.</p>
+          <div class="bab-kode"><pre><code id="k3" data-bahasa="html">&lt;p&gt;Nilai akhirmu adalah &lt;span style=&quot;color: green; font-weight: bold;&quot;&gt;90&lt;/span&gt;, mantap!&lt;/p&gt;</code></pre></div>
+          <button type="button" class="bab-coba" data-coba data-html="#k3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Kalau ragu, pilih yang mana?</h2>
+          <ul><li>Mengelompokkan beberapa elemen: <code>&lt;div&gt;</code>.</li><li>Menandai sebagian teks: <code>&lt;span&gt;</code>.</li><li>Kalau ada tag yang maknanya sesuai (<code>&lt;p&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;nav&gt;</code>, ...), pakai itu dulu. <code>&lt;div&gt;</code> dan <code>&lt;span&gt;</code> adalah pilihan terakhir.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="2" data-penjelasan="&lt;span&gt; mengalir di dalam baris.">
+  <p class="kuis-tanya">Elemen mana yang inline?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>&lt;div&gt;</span></label></li>
+    <li><label><input type="radio" value="1"><span>&lt;p&gt;</span></label></li>
+    <li><label><input type="radio" value="2"><span>&lt;span&gt;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Block memenuhi lebar dan mulai di baris baru.">
+  <p class="kuis-tanya">Elemen block selalu ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Mulai di baris baru</span></label></li>
+    <li><label><input type="radio" value="1"><span>Tampil di dalam baris</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tersembunyi</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="&lt;div&gt; adalah kotak pembungkus serbaguna.">
+  <p class="kuis-tanya">Fungsi utama &lt;div&gt; adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Menandai judul</span></label></li>
+    <li><label><input type="radio" value="1"><span>Mengelompokkan elemen</span></label></li>
+    <li><label><input type="radio" value="2"><span>Membuat tautan</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="html-10">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="html-09-tabel.html">← Tabel</a><a href="html-11-class-id.html">Class dan id →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

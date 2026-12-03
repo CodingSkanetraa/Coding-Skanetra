@@ -3,6 +3,27 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.33.0] - 2026-12-03
+
+### Ditambahkan
+- Jalur HTML Dasar lengkap: bab 4-16 (judul dan paragraf, format teks, tautan, gambar, daftar, tabel, block/inline/div/span, class dan id, tombol/iframe/jalur file, elemen semantik, formulir 1 dan 2, proyek mini halaman profil). Total 16 bab, masing-masing dengan contoh "Coba di editor" dan kuis 3 soal.
+
+## [5.32.0] - 2026-12-03
+
+### Ditambahkan
+- Materi HTML (contoh awal untuk ditinjau): halaman jalur HTML Dasar berisi daftar 16 bab (bab 1-3 sudah tersedia, sisanya "Segera hadir"). Dibuka dari kartu HTML di halaman Materi.
+- Tiap bab punya penjelasan, tombol "Coba di editor" (membuka Editor Web dengan kode contoh tanpa menimpa kode tersimpan), kuis 2-3 soal, dan penanda "Selesai". Progres jalur tersimpan di perangkat dan ikut sinkron ke akun bila login.
+
+## [5.31.3] - 2026-12-03
+
+### Diubah
+- Saat berpindah tab HTML/CSS/JS (Editor Web dan editor kelompok), kursor otomatis fokus di editor tab tujuan, jadi bisa langsung mengetik tanpa klik di dalam editor. Fokus tidak dipaksa saat halaman baru dibuka atau Reset.
+
+## [5.31.2] - 2026-12-03
+
+### Diperbaiki
+- Berpindah tab HTML/CSS/JS di Editor Web membuat tab yang ditinggalkan kembali ke baris paling atas. Kini posisi gulir tiap tab diingat dan dikembalikan saat kembali ke tab itu (editor kelompok juga dijaga sama). Posisi diatur ulang saat kode di-reset atau proyek lain dimuat.
+
 ## [5.31.1] - 2026-11-23
 
 ### Diperbaiki
