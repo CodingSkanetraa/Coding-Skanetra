@@ -1,6 +1,6 @@
-// Halaman daftar proyek: pintu masuk ke Editor Web, Python, dan C++.
+// Halaman daftar proyek: pintu masuk ke Editor Web, Python, C++, dan Flowchart.
 //
-//   * Tiap editor punya daftar sendiri (?j=web | py | cpp), jadi proyek tidak tercampur.
+//   * Tiap editor punya daftar sendiri (?j=web | py | cpp | flowchart), jadi proyek tidak tercampur.
 //   * Daftar membaca tabel "proyek" (supabase/skema.sql) lewat akun login; RLS membatasi ke milik sendiri.
 //   * Membuka proyek = ke halaman editor dengan ?p=<id>. Proyek baru = ?baru=<nama>; editor yang membuatnya
 //     supaya isi awalnya sama dengan yang dipakai editor itu.
@@ -11,7 +11,8 @@
   const JENIS = {
     web: { nama: "Web", editor: "editor-html.html", ikon: "html", teks: "HTML" },
     py: { nama: "Python", editor: "editor-python.html", ikon: "python", teks: "Py" },
-    cpp: { nama: "C++", editor: "editor-cpp.html", ikon: "cpp", teks: "C++" }
+    cpp: { nama: "C++", editor: "editor-cpp.html", ikon: "cpp", teks: "C++" },
+    flowchart: { nama: "Flowchart", editor: "editor-flowchart.html", ikon: null, teks: "⇢" }
   };
   const BATAS_PROYEK = 40;
   const POLA_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -90,6 +91,7 @@
   function tile() {
     const t = el("span", "pd-tile", info.teks);
     t.setAttribute("aria-hidden", "true");
+    if (!info.ikon) return t;
     const img = new Image();
     img.alt = "";
     img.decoding = "async";
@@ -400,6 +402,7 @@
       const d = baru("html-playground");
       return d && typeof d === "object" ? { h: String(d.html || ""), c: String(d.css || ""), s: String(d.js || "") } : null;
     }
+    if (j === "flowchart") { const d = baru("flowchart"); return d && Array.isArray(d.nodes) && d.nodes.length ? { v: 1, nodes: d.nodes, edges: Array.isArray(d.edges) ? d.edges : [] } : null; }
     if (j === "cpp") { const d = baru("cpp"); return typeof d === "string" ? { k: d } : null; }
     const c = baru("python-console"), v = baru("python-visual");
     if (typeof c !== "string" && typeof v !== "string") return null;

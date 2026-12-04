@@ -17,7 +17,7 @@
   const ULANG_JARINGAN = 5000;   // ms sebelum mencoba menyimpan lagi
   const ULANG_SESI = 30000;
   const POLA_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-  const NAMA_JENIS = { web: "Editor Web", py: "Editor Python", cpp: "Editor C++" };
+  const NAMA_JENIS = { web: "Editor Web", py: "Editor Python", cpp: "Editor C++", flowchart: "Editor Flowchart" };
   const KUNCI_TUTUP_HINT = "cs-proyek-hint-tutup";
   const KUNCI_TERAKHIR = "codingskanetra-terakhir";
 
@@ -64,7 +64,7 @@
 
   async function mulai(adapter, akun) {
     await akun.siap;
-    const target = document.querySelector(".py-editor-layout, .playground-workspace");
+    const target = document.querySelector(".py-editor-layout, .playground-workspace, .fc-stage");
     if (!target) return;
 
     const pengguna = akun.pengguna();

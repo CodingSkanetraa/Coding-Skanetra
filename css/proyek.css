@@ -159,3 +159,7 @@ html.proyek-aktif button[data-save].proyek-kotor::after {
   .proyek-baru { flex-direction: column; }
   .proyek-status { flex-basis: 100%; margin-right: 0; }
 }
+
+/* Elemen yang disembunyikan lewat atribut hidden (mis. "Simpan sebagai proyek" saat proyek sudah terbuka)
+   tetap tersembunyi walau class tombol mengatur display. */
+.proyek-bar [hidden] { display: none !important; }

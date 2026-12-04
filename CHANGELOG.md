@@ -3,6 +3,25 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.35.0] - 2026-12-04
+
+### Ditambahkan
+- Proyek Flowchart di akun: Editor Flowchart kini memakai sistem proyek yang sama dengan Editor Web, Python, dan C++. Ada tab Flowchart di halaman Proyek, daftar proyek (buat, buka, ganti nama, duplikat, hapus; batas 40 per akun), dan simpan otomatis ke database. Isi proyek berupa JSON diagram. Tanpa akun, editor tetap bisa dipakai lewat "Coba editor tanpa akun".
+- Flowchart yang dulu tersimpan di browser bisa dijadikan proyek ("Kode lama").
+- `supabase/flowchart.sql`: jalankan sekali di Supabase untuk mengizinkan jenis proyek `flowchart`.
+
+### Diperbaiki
+- Tombol "Simpan sebagai proyek" tetap terlihat walau proyek sudah terbuka (atribut hidden tertimpa CSS tombol) di semua editor.
+
+## [5.34.0] - 2026-12-04
+
+### Ditambahkan
+- Editor Flowchart (Playground): kanvas seret dan lepas dengan bentuk Mulai/Selesai, Proses, Keputusan, Input/Output, dan Penghubung. Panah mengikuti bentuk saat digeser dan jalurnya otomatis rapi. Keputusan memberi label Ya/Tidak otomatis.
+- Bentuk baru otomatis muncul di bawah (atau di kanan) bentuk yang sedang dipilih dan langsung tersambung.
+- Grid dengan tarik otomatis 10 px yang bisa dimatikan (tahan Alt untuk melepas sementara), zoom dengan roda atau cubit di HP, geser kanvas, ubah ukuran, undo dan redo, pintasan papan ketik.
+- Simpan otomatis di browser (ikut sinkron ke akun saat login) dan unduh sebagai PNG atau SVG berlatar putih.
+- Tombol Contoh yang memuat flowchart ganjil/genap.
+
 ## [5.33.0] - 2026-12-03
 
 ### Ditambahkan

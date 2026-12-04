@@ -116,7 +116,8 @@
   const TERAKHIR = {
     web: ["Editor Web", "pages/editor-html.html", ["html-playground"]],
     py: ["Editor Python", "pages/editor-python.html", ["python-console", "python-visual"]],
-    cpp: ["Editor C++", "pages/editor-cpp.html", ["cpp"]]
+    cpp: ["Editor C++", "pages/editor-cpp.html", ["cpp"]],
+    flowchart: ["Editor Flowchart", "pages/editor-flowchart.html", ["flowchart"]]
   };
   const bacaTersimpan = (nama) => {
     try {

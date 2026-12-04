@@ -176,11 +176,11 @@ create trigger batasi_progres_sebelum_tambah
 
 -- ---------- 4b. Proyek (daftar file di editor) -------------------------------------------
 -- Satu baris per proyek buatan pengguna di editor Web, Python, atau C++. Hanya untuk akun yang login.
--- "isi" adalah JSON kode (Web: h/c/s, Python: m/c/v, C++: k); bentuknya diatur oleh editor.
+-- "isi" adalah JSON kode (Web: h/c/s, Python: m/c/v, C++: k, Flowchart: v/nodes/edges); bentuknya diatur oleh editor.
 create table if not exists public.proyek (
   id      uuid primary key default gen_random_uuid(),
   user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
-  jenis   text not null check (jenis in ('web', 'py', 'cpp')),
+  jenis   text not null check (jenis in ('web', 'py', 'cpp', 'flowchart')),
   nama    text not null check (char_length(btrim(nama)) between 1 and 60),
   isi     jsonb not null check (octet_length(isi::text) <= 102400),   -- maksimal sekitar 100 KB
   dibuat  timestamptz not null default now(),
