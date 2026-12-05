@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 8: Objek | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/javascript-08-objek.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 8: Objek | CodingSkanetra">
+  <meta property="og:description" content="Kelompokkan data yang berhubungan dalam satu objek, dan gabungkan dengan array.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/javascript-08-objek.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Kelompokkan data yang berhubungan dalam satu objek, dan gabungkan dengan array."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="javascript-dasar.html" class="back-link">← Semua bab JavaScript</a>
+        <p class="eyebrow">Jalur JavaScript</p>
+        <h2>JavaScript Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="javascript-01-pengenalan.html" data-bab-id="js-01">1. Apa itu JavaScript dan console.log</a>
+          <a href="javascript-02-variabel.html" data-bab-id="js-02">2. Variabel dan tipe data</a>
+          <a href="javascript-03-operator.html" data-bab-id="js-03">3. Operator dan string</a>
+          <a href="javascript-04-kondisi.html" data-bab-id="js-04">4. Percabangan: if, else, switch</a>
+          <a href="javascript-05-perulangan.html" data-bab-id="js-05">5. Perulangan</a>
+          <a href="javascript-06-fungsi.html" data-bab-id="js-06">6. Fungsi</a>
+          <a href="javascript-07-array.html" data-bab-id="js-07">7. Array</a>
+          <a href="javascript-08-objek.html" class="sekarang" data-bab-id="js-08">8. Objek</a>
+          <a href="javascript-09-dom.html" data-bab-id="js-09">9. DOM: memilih dan mengubah elemen</a>
+          <a href="javascript-10-event.html" data-bab-id="js-10">10. Event: bereaksi pada klik dan input</a>
+          <a href="javascript-11-form.html" data-bab-id="js-11">11. Form dan validasi sederhana</a>
+          <a href="javascript-12-elemen-baru.html" data-bab-id="js-12">12. Membuat dan menghapus elemen</a>
+          <a href="javascript-13-timer-simpan.html" data-bab-id="js-13">13. Timer dan penyimpanan lokal</a>
+          <a href="javascript-14-proyek.html" data-bab-id="js-14">14. Proyek mini: daftar tugas</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur JavaScript · Bab 8 dari 14</p>
+          <h1>Objek</h1>
+          <p>Kelompokkan data yang berhubungan dalam satu objek, dan gabungkan dengan array.</p>
+          <span class="lesson-badge">Pemula · 8 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Objek: data berlabel</h2>
+          <p>Array menyimpan daftar berurutan. <strong>Objek</strong> menyimpan data <strong>berlabel</strong> sebagai pasangan <code>kunci: nilai</code>. Cocok untuk mewakili satu benda: seorang siswa, sebuah produk.</p>
+          <div class="bab-pasang"><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j1" data-bahasa="javascript">const siswa = {
+    nama: &quot;Ani&quot;,
+    kelas: &quot;X RPL&quot;,
+    umur: 15,
+    aktif: true
+};
+
+console.log(siswa.nama);        // notasi titik
+console.log(siswa[&quot;kelas&quot;]);    // notasi kurung siku
+
+siswa.umur = 16;                // ubah nilai
+siswa.hobi = &quot;coding&quot;;          // tambah kunci baru
+console.log(siswa);</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-js="#j1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Fungsi di dalam objek</h2>
+          <p>Nilai objek boleh berupa fungsi (disebut <strong>method</strong>). Kata <code>this</code> menunjuk ke objek itu sendiri.</p>
+          <div class="bab-pasang"><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j2" data-bahasa="javascript">const siswa = {
+    nama: &quot;Budi&quot;,
+    sapa() {
+        console.log(&quot;Halo, namaku &quot; + this.nama);
+    }
+};
+siswa.sapa();</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-js="#j2">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Array berisi objek</h2>
+          <p>Kombinasi paling umum di dunia nyata: daftar benda, tiap benda punya banyak data. Beginilah data dari server biasanya datang.</p>
+          <div class="bab-pasang"><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j3" data-bahasa="javascript">const daftar = [
+    { nama: &quot;Ani&quot;, nilai: 90 },
+    { nama: &quot;Budi&quot;, nilai: 70 },
+    { nama: &quot;Citra&quot;, nilai: 85 }
+];
+
+for (const s of daftar) {
+    console.log(s.nama + &quot;: &quot; + s.nilai);
+}
+
+const lulus = daftar.filter(s =&gt; s.nilai &gt;= 75);
+console.log(lulus.length + &quot; siswa lulus&quot;);
+
+const namaSaja = daftar.map(s =&gt; s.nama);
+console.log(namaSaja);</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-js="#j3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Sekilas:</strong> Format teks yang mirip objek JavaScript disebut <strong>JSON</strong>, dipakai hampir di semua web. <code>JSON.stringify(obj)</code> mengubah objek menjadi teks, <code>JSON.parse(teks)</code> mengembalikannya. Kita pakai di bab penyimpanan.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Notasi titik, atau siswa[&quot;nama&quot;].">
+  <p class="kuis-tanya">Cara membaca kunci `nama` dari objek `siswa` adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>siswa.nama</span></label></li>
+    <li><label><input type="radio" value="1"><span>siswa(nama)</span></label></li>
+    <li><label><input type="radio" value="2"><span>siswa-&gt;nama</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Fungsi yang menjadi milik objek.">
+  <p class="kuis-tanya">Fungsi di dalam objek disebut ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Method</span></label></li>
+    <li><label><input type="radio" value="1"><span>Parameter</span></label></li>
+    <li><label><input type="radio" value="2"><span>Array</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Contoh: nama: &quot;Ani&quot;.">
+  <p class="kuis-tanya">Objek menyimpan data dalam bentuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Pasangan kunci dan nilai</span></label></li>
+    <li><label><input type="radio" value="1"><span>Hanya angka berurutan</span></label></li>
+    <li><label><input type="radio" value="2"><span>Hanya teks</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="js-08">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="javascript-07-array.html">← Array</a><a href="javascript-09-dom.html">DOM: memilih dan mengubah elemen →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -7,8 +7,9 @@
 ## Belajar dan berlatih
 - [Materi](https://codingskanetra.vercel.app/pages/materi.html): daftar materi pemrograman dasar
 - [HTML Dasar](https://codingskanetra.vercel.app/pages/html-dasar.html): struktur halaman web, elemen, tautan, gambar, formulir
-- [CSS Dasar](https://codingskanetra.vercel.app/pages/css-dasar.html): selektor, warna, box model, flexbox
-- [JavaScript Dasar](https://codingskanetra.vercel.app/pages/javascript-dasar.html): variabel, kondisi, perulangan, fungsi, DOM
+- [CSS Dasar](https://codingskanetra.vercel.app/pages/css-dasar.html): jalur 14 bab: selektor, warna, box model, flexbox, grid, responsif, animasi
+- [Bootstrap Dasar](https://codingskanetra.vercel.app/pages/bootstrap-dasar.html): jalur 4 bab: grid, utilitas, komponen, proyek mini
+- [JavaScript Dasar](https://codingskanetra.vercel.app/pages/javascript-dasar.html): jalur 14 bab: variabel, kondisi, perulangan, fungsi, array, objek, DOM, event, proyek daftar tugas
 - [Python Dasar](https://codingskanetra.vercel.app/pages/python-dasar.html): variabel, input-output, kondisi, perulangan, fungsi
 - [C++ Dasar](https://codingskanetra.vercel.app/pages/cpp-dasar.html): struktur program, tipe data, input-output, kondisi, perulangan, fungsi, array, vector
 - [Proyek Mini](https://codingskanetra.vercel.app/pages/proyek-mini.html): kalkulator, tebak angka, dan buku nilai dengan Python

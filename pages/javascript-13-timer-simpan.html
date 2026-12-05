@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 13: Timer dan penyimpanan lokal | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/javascript-13-timer-simpan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 13: Timer dan penyimpanan lokal | CodingSkanetra">
+  <meta property="og:description" content="Jalankan kode setelah jeda waktu, dan simpan data di browser dengan localStorage dan JSON.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/javascript-13-timer-simpan.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Jalankan kode setelah jeda waktu, dan simpan data di browser dengan localStorage dan JSON."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="javascript-dasar.html" class="back-link">← Semua bab JavaScript</a>
+        <p class="eyebrow">Jalur JavaScript</p>
+        <h2>JavaScript Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="javascript-01-pengenalan.html" data-bab-id="js-01">1. Apa itu JavaScript dan console.log</a>
+          <a href="javascript-02-variabel.html" data-bab-id="js-02">2. Variabel dan tipe data</a>
+          <a href="javascript-03-operator.html" data-bab-id="js-03">3. Operator dan string</a>
+          <a href="javascript-04-kondisi.html" data-bab-id="js-04">4. Percabangan: if, else, switch</a>
+          <a href="javascript-05-perulangan.html" data-bab-id="js-05">5. Perulangan</a>
+          <a href="javascript-06-fungsi.html" data-bab-id="js-06">6. Fungsi</a>
+          <a href="javascript-07-array.html" data-bab-id="js-07">7. Array</a>
+          <a href="javascript-08-objek.html" data-bab-id="js-08">8. Objek</a>
+          <a href="javascript-09-dom.html" data-bab-id="js-09">9. DOM: memilih dan mengubah elemen</a>
+          <a href="javascript-10-event.html" data-bab-id="js-10">10. Event: bereaksi pada klik dan input</a>
+          <a href="javascript-11-form.html" data-bab-id="js-11">11. Form dan validasi sederhana</a>
+          <a href="javascript-12-elemen-baru.html" data-bab-id="js-12">12. Membuat dan menghapus elemen</a>
+          <a href="javascript-13-timer-simpan.html" class="sekarang" data-bab-id="js-13">13. Timer dan penyimpanan lokal</a>
+          <a href="javascript-14-proyek.html" data-bab-id="js-14">14. Proyek mini: daftar tugas</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur JavaScript · Bab 13 dari 14</p>
+          <h1>Timer dan penyimpanan lokal</h1>
+          <p>Jalankan kode setelah jeda waktu, dan simpan data di browser dengan localStorage dan JSON.</p>
+          <span class="lesson-badge">Menengah · 9 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Timer</h2>
+          <ul><li><code>setTimeout(fungsi, ms)</code>: jalankan <strong>sekali</strong> setelah jeda (1000 ms = 1 detik).</li><li><code>setInterval(fungsi, ms)</code>: jalankan <strong>berulang</strong> tiap jeda.</li><li><code>clearInterval(id)</code>: hentikan interval.</li></ul>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;h2 id=&quot;hitung&quot;&gt;10&lt;/h2&gt;
+&lt;button id=&quot;mulai&quot;&gt;Mulai hitung mundur&lt;/button&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j1" data-bahasa="javascript">const tampil = document.querySelector(&quot;#hitung&quot;);
+let sisa = 10;
+let timer = null;
+
+document.querySelector(&quot;#mulai&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+    if (timer) return;                       // sudah berjalan
+    timer = setInterval(() =&gt; {
+        sisa--;
+        tampil.textContent = sisa;
+        if (sisa === 0) {
+            clearInterval(timer);
+            tampil.textContent = &quot;Selesai!&quot;;
+        }
+    }, 1000);
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-js="#j1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. localStorage</h2>
+          <p><code>localStorage</code> menyimpan data di browser dan <strong>tidak hilang saat halaman ditutup</strong>. Isinya hanya bisa berupa teks, berbentuk pasangan kunci-nilai. Tiga fungsi utama: <code>setItem</code>, <code>getItem</code>, <code>removeItem</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;input id=&quot;nama&quot; placeholder=&quot;Namamu&quot;&gt;
+&lt;button id=&quot;simpan&quot;&gt;Simpan&lt;/button&gt;
+&lt;p id=&quot;sapa&quot;&gt;&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j2" data-bahasa="javascript">const kolom = document.querySelector(&quot;#nama&quot;);
+const sapa = document.querySelector(&quot;#sapa&quot;);
+
+// Saat halaman dibuka: baca yang tersimpan
+const tersimpan = localStorage.getItem(&quot;nama&quot;);
+if (tersimpan) sapa.textContent = &quot;Selamat datang kembali, &quot; + tersimpan + &quot;!&quot;;
+
+document.querySelector(&quot;#simpan&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+    localStorage.setItem(&quot;nama&quot;, kolom.value.trim());
+    sapa.textContent = &quot;Tersimpan!&quot;;
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-js="#j2">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Keamanan:</strong> Isi localStorage bisa dibaca dan diubah pengguna sendiri. Jangan simpan kata sandi atau data rahasia di sana. Di Editor Web kita, penyimpanan contoh dibatasi dan terpisah per halaman.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Menyimpan array dan objek dengan JSON</h2>
+          <p>Karena localStorage hanya menerima teks, ubah dulu array atau objek menjadi teks dengan <code>JSON.stringify</code>, dan kembalikan dengan <code>JSON.parse</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j3" data-bahasa="javascript">const tugas = [
+    { teks: &quot;Belajar CSS&quot;, selesai: true },
+    { teks: &quot;Belajar JS&quot;, selesai: false }
+];
+
+localStorage.setItem(&quot;tugas&quot;, JSON.stringify(tugas));
+
+const dibaca = JSON.parse(localStorage.getItem(&quot;tugas&quot;)) || [];
+console.log(dibaca);
+console.log(dibaca[1].teks);
+
+// Pola aman: bila belum ada data, pakai array kosong
+const kosong = JSON.parse(localStorage.getItem(&quot;belumAda&quot;)) || [];
+console.log(kosong);</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-js="#j3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Interval berulang sampai dihentikan.">
+  <p class="kuis-tanya">`setInterval` berbeda dari `setTimeout` karena ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Menjalankan berulang kali</span></label></li>
+    <li><label><input type="radio" value="1"><span>Hanya jalan sekali</span></label></li>
+    <li><label><input type="radio" value="2"><span>Hanya untuk angka</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Karena itu array dan objek diubah dulu dengan JSON.">
+  <p class="kuis-tanya">localStorage hanya bisa menyimpan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Teks</span></label></li>
+    <li><label><input type="radio" value="1"><span>Fungsi</span></label></li>
+    <li><label><input type="radio" value="2"><span>Elemen HTML</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="stringify untuk menjadi teks, parse untuk kebalikannya.">
+  <p class="kuis-tanya">Mengembalikan teks JSON menjadi objek dilakukan dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>JSON.parse</span></label></li>
+    <li><label><input type="radio" value="1"><span>JSON.stringify</span></label></li>
+    <li><label><input type="radio" value="2"><span>JSON.read</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="js-13">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="javascript-12-elemen-baru.html">← Membuat dan menghapus elemen</a><a href="javascript-14-proyek.html">Proyek mini: daftar tugas →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

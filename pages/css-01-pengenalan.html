@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 1: Apa itu CSS dan cara memasangnya | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/css-01-pengenalan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 1: Apa itu CSS dan cara memasangnya | CodingSkanetra">
+  <meta property="og:description" content="Kenali fungsi CSS, bentuk satu aturan CSS, tiga cara memasangnya, dan arti kata Cascading.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/css-01-pengenalan.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Kenali fungsi CSS, bentuk satu aturan CSS, tiga cara memasangnya, dan arti kata Cascading."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="css-dasar.html" class="back-link">← Semua bab CSS</a>
+        <p class="eyebrow">Jalur CSS</p>
+        <h2>CSS Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="css-01-pengenalan.html" class="sekarang" data-bab-id="css-01">1. Apa itu CSS dan cara memasangnya</a>
+          <a href="css-02-selektor.html" data-bab-id="css-02">2. Selektor: memilih elemen</a>
+          <a href="css-03-warna.html" data-bab-id="css-03">3. Warna</a>
+          <a href="css-04-teks-font.html" data-bab-id="css-04">4. Teks dan font</a>
+          <a href="css-05-box-model.html" data-bab-id="css-05">5. Box model: margin, padding, dan border</a>
+          <a href="css-06-ukuran-display.html" data-bab-id="css-06">6. Ukuran dan display</a>
+          <a href="css-07-latar-bayangan.html" data-bab-id="css-07">7. Latar, sudut bulat, dan bayangan</a>
+          <a href="css-08-tautan-daftar-tabel.html" data-bab-id="css-08">8. Menata tautan, daftar, dan tabel</a>
+          <a href="css-09-posisi.html" data-bab-id="css-09">9. Posisi elemen (position)</a>
+          <a href="css-10-flexbox.html" data-bab-id="css-10">10. Flexbox</a>
+          <a href="css-11-grid.html" data-bab-id="css-11">11. Grid</a>
+          <a href="css-12-responsif.html" data-bab-id="css-12">12. Desain responsif</a>
+          <a href="css-13-transisi-animasi.html" data-bab-id="css-13">13. Transisi, transform, dan animasi</a>
+          <a href="css-14-proyek.html" data-bab-id="css-14">14. Proyek mini: mempercantik halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur CSS · Bab 1 dari 14</p>
+          <h1>Apa itu CSS dan cara memasangnya</h1>
+          <p>Kenali fungsi CSS, bentuk satu aturan CSS, tiga cara memasangnya, dan arti kata Cascading.</p>
+          <span class="lesson-badge">Pemula · 7 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. HTML untuk isi, CSS untuk tampilan</h2>
+          <p>Kalau halaman web itu rumah, HTML adalah temboknya: ada pintu, jendela, dan ruangan. <strong>CSS</strong> (Cascading Style Sheets) adalah cat, lantai, dan dekorasinya. Tanpa CSS, halaman tetap bisa dibaca, tetapi tampil polos.</p>
+          <p>Satu aturan CSS punya tiga bagian:</p>
+          <div class="bab-kode"><pre><code id="a1" data-bahasa="css">selektor {
+    properti: nilai;
+}</code></pre></div>
+          <ul><li><strong>Selektor</strong> menunjuk elemen mana yang mau diatur, misalnya <code>h1</code> untuk semua judul besar.</li><li><strong>Properti</strong> adalah hal yang diubah, misalnya <code>color</code> (warna teks).</li><li><strong>Nilai</strong> adalah hasil yang diinginkan, misalnya <code>green</code>. Tiap pasangan properti dan nilai diakhiri titik koma <code>;</code>.</li></ul>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;h1&gt;Selamat datang di kantin sekolah&lt;/h1&gt;
+&lt;p&gt;Hari ini ada nasi goreng dan es teh.&lt;/p&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c1" data-bahasa="css">h1 {
+    color: green;
+    text-align: center;
+}
+
+p {
+    color: gray;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-css="#c1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Tiga cara memasang CSS</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Cara</th><th>Ditulis di mana</th><th>Kapan dipakai</th></tr></thead><tbody><tr><td>Inline</td><td>Atribut <code>style</code> pada tag HTML</td><td>Perubahan kecil untuk satu elemen. Jangan jadi kebiasaan.</td></tr><tr><td>Internal</td><td>Di dalam tag <code>&lt;style&gt;</code> di bagian <code>&lt;head&gt;</code></td><td>Satu halaman saja, atau saat belajar.</td></tr><tr><td>Eksternal</td><td>Berkas terpisah <code>.css</code> yang dihubungkan dengan <code>&lt;link&gt;</code></td><td>Cara terbaik: satu berkas bisa dipakai banyak halaman.</td></tr></tbody></table></div>
+          <div class="bab-kode"><pre><code id="a2" data-bahasa="html">&lt;!-- 1. Inline --&gt;
+&lt;p style=&quot;color: red;&quot;&gt;Merah&lt;/p&gt;
+
+&lt;!-- 2. Internal, di dalam &lt;head&gt; --&gt;
+&lt;style&gt;
+    p { color: red; }
+&lt;/style&gt;
+
+&lt;!-- 3. Eksternal, di dalam &lt;head&gt; --&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;gaya.css&quot;&gt;</code></pre></div>
+          <div class="bab-info"><strong>Di editor kita:</strong> Di Editor Web kita, tab <strong>CSS</strong> bekerja seperti cara eksternal: kamu menulis CSS di tab sendiri dan HTML di tab HTML. Tidak perlu <code>&lt;style&gt;</code> atau <code>&lt;link&gt;</code>.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Komentar di CSS</h2>
+          <p>Komentar CSS ditulis di antara <code>/*</code> dan <code>*/</code>. Browser mengabaikannya, jadi aman untuk catatan atau mematikan sebagian aturan sementara.</p>
+          <div class="bab-kode"><pre><code id="a3" data-bahasa="css">/* Warna judul halaman */
+h1 { color: navy; }
+
+/* p { color: red; } baris ini dimatikan sementara */</code></pre></div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Kenapa namanya Cascading?</h2>
+          <p>Cascading artinya 'mengalir seperti air terjun'. Kalau dua aturan mengatur hal yang sama pada elemen yang sama, browser harus memilih satu. Kalau kekuatannya sama, <strong>aturan yang tertulis paling bawah menang</strong>.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;p&gt;Aku akan berwarna ... apa ya?&lt;/p&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c2" data-bahasa="css">p { color: red; }
+p { color: blue; }   /* paling bawah menang: biru */</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-css="#c2">▶ Coba di editor</button>
+          <p>Selain urutan, ada juga soal 'siapa yang lebih spesifik'. Itu kita bahas di bab Selektor.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="1" data-penjelasan="color adalah properti. h1 adalah selektor dan green adalah nilainya.">
+  <p class="kuis-tanya">Dalam aturan `h1 { color: green; }`, kata `color` disebut ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Selektor</span></label></li>
+    <li><label><input type="radio" value="1"><span>Properti</span></label></li>
+    <li><label><input type="radio" value="2"><span>Nilai</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="2" data-penjelasan="Satu berkas .css bisa dipakai banyak halaman sekaligus.">
+  <p class="kuis-tanya">Cara memasang CSS yang paling dianjurkan untuk banyak halaman adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Inline</span></label></li>
+    <li><label><input type="radio" value="1"><span>Internal</span></label></li>
+    <li><label><input type="radio" value="2"><span>Eksternal (berkas .css)</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Itulah arti &#x27;cascading&#x27;: yang terakhir menimpa.">
+  <p class="kuis-tanya">Kalau dua aturan sama kuat bertabrakan, yang menang adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Yang tertulis paling bawah</span></label></li>
+    <li><label><input type="radio" value="1"><span>Yang tertulis paling atas</span></label></li>
+    <li><label><input type="radio" value="2"><span>Yang lebih panjang</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="css-01">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="css-dasar.html">← Daftar bab</a><a href="css-02-selektor.html">Selektor: memilih elemen →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

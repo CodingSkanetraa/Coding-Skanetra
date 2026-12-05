@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 14: Proyek mini: mempercantik halaman profil | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/css-14-proyek.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 14: Proyek mini: mempercantik halaman profil | CodingSkanetra">
+  <meta property="og:description" content="Gabungkan semua yang sudah dipelajari untuk menata halaman profil, dengan variabel CSS.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/css-14-proyek.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Gabungkan semua yang sudah dipelajari untuk menata halaman profil, dengan variabel CSS."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="css-dasar.html" class="back-link">← Semua bab CSS</a>
+        <p class="eyebrow">Jalur CSS</p>
+        <h2>CSS Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="css-01-pengenalan.html" data-bab-id="css-01">1. Apa itu CSS dan cara memasangnya</a>
+          <a href="css-02-selektor.html" data-bab-id="css-02">2. Selektor: memilih elemen</a>
+          <a href="css-03-warna.html" data-bab-id="css-03">3. Warna</a>
+          <a href="css-04-teks-font.html" data-bab-id="css-04">4. Teks dan font</a>
+          <a href="css-05-box-model.html" data-bab-id="css-05">5. Box model: margin, padding, dan border</a>
+          <a href="css-06-ukuran-display.html" data-bab-id="css-06">6. Ukuran dan display</a>
+          <a href="css-07-latar-bayangan.html" data-bab-id="css-07">7. Latar, sudut bulat, dan bayangan</a>
+          <a href="css-08-tautan-daftar-tabel.html" data-bab-id="css-08">8. Menata tautan, daftar, dan tabel</a>
+          <a href="css-09-posisi.html" data-bab-id="css-09">9. Posisi elemen (position)</a>
+          <a href="css-10-flexbox.html" data-bab-id="css-10">10. Flexbox</a>
+          <a href="css-11-grid.html" data-bab-id="css-11">11. Grid</a>
+          <a href="css-12-responsif.html" data-bab-id="css-12">12. Desain responsif</a>
+          <a href="css-13-transisi-animasi.html" data-bab-id="css-13">13. Transisi, transform, dan animasi</a>
+          <a href="css-14-proyek.html" class="sekarang" data-bab-id="css-14">14. Proyek mini: mempercantik halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur CSS · Bab 14 dari 14</p>
+          <h1>Proyek mini: mempercantik halaman profil</h1>
+          <p>Gabungkan semua yang sudah dipelajari untuk menata halaman profil, dengan variabel CSS.</p>
+          <span class="lesson-badge">Menengah · 15 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Tujuan</h2>
+          <p>Di jalur HTML kamu membuat halaman profil. Sekarang saatnya mendandaninya! Kita akan memakai: variabel CSS, box model, flexbox, grid, hover, dan media query. Kerjakan bertahap, jangan langsung menyalin semuanya.</p>
+          <ul><li>Bagian atas dengan nama dan foto bulat.</li><li>Kartu 'tentang saya'.</li><li>Tiga kartu keahlian yang berjajar (grid).</li><li>Tombol kontak dengan efek hover.</li><li>Rapi di layar HP.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Variabel CSS</h2>
+          <p>Variabel menyimpan nilai yang dipakai berulang, misalnya warna utama. Ditulis di <code>:root</code> dengan awalan dua strip, lalu dipanggil dengan <code>var()</code>. Kalau ingin mengganti warna tema, cukup ubah satu tempat.</p>
+          <div class="bab-kode"><pre><code id="a1" data-bahasa="css">:root {
+    --utama: #00695c;
+    --latar: #f4f7f6;
+}
+
+h1 { color: var(--utama); }
+body { background-color: var(--latar); }</code></pre></div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Hasil lengkap</h2>
+          <p>Berikut satu contoh hasil. Coba jalankan di editor, lalu ubah warna, ukuran, dan teks sesuai dirimu.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;header class=&quot;atas&quot;&gt;
+    &lt;div class=&quot;foto&quot;&gt;A&lt;/div&gt;
+    &lt;h1&gt;Ani Lestari&lt;/h1&gt;
+    &lt;p&gt;Siswa RPL, suka membuat website&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;main class=&quot;isi&quot;&gt;
+    &lt;section class=&quot;kartu&quot;&gt;
+        &lt;h2&gt;Tentang saya&lt;/h2&gt;
+        &lt;p&gt;Halo! Saya sedang belajar HTML dan CSS di komunitas coding sekolah.&lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;section&gt;
+        &lt;h2&gt;Keahlian&lt;/h2&gt;
+        &lt;div class=&quot;keahlian&quot;&gt;
+            &lt;div class=&quot;kartu&quot;&gt;HTML&lt;/div&gt;
+            &lt;div class=&quot;kartu&quot;&gt;CSS&lt;/div&gt;
+            &lt;div class=&quot;kartu&quot;&gt;Flowchart&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;a href=&quot;#&quot; class=&quot;tombol&quot;&gt;Hubungi saya&lt;/a&gt;
+&lt;/main&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c1" data-bahasa="css">:root {
+    --utama: #00695c;
+    --terang: #e0f2f1;
+    --latar: #f4f7f6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--latar);
+    color: #263238;
+    line-height: 1.6;
+}
+
+.atas {
+    text-align: center;
+    padding: 32px 16px;
+    color: white;
+    background: linear-gradient(135deg, var(--utama), #26a69a);
+}
+
+.foto {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background-color: white;
+    color: var(--utama);
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 90px;
+}
+
+.atas h1 { margin: 0; }
+.atas p { margin: 4px 0 0; }
+
+.isi {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.kartu {
+    padding: 16px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.keahlian {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.keahlian .kartu { background-color: var(--terang); }
+
+.tombol {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: var(--utama);
+    color: white;
+    text-decoration: none;
+    border-radius: 999px;
+    transition: transform 0.3s;
+}
+
+.tombol:hover { transform: translateY(-3px); }
+
+@media (max-width: 480px) {
+    .keahlian { grid-template-columns: 1fr; }
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-css="#c1">▶ Buka contoh profil di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Tantangan untukmu</h2>
+          <ul><li>Ganti <code>--utama</code> menjadi warna favoritmu dan lihat seluruh halaman berubah.</li><li>Tambahkan bagian 'Kontak' berisi daftar tautan media sosial yang dibuat dengan flexbox.</li><li>Beri animasi lembut pada foto saat di-hover.</li><li>Terapkan CSS ini pada halaman profil dari bab HTML terakhir.</li></ul>
+          <div class="bab-info"><strong>Selesai:</strong> Selamat! Kamu sudah menguasai dasar CSS. Langkah selanjutnya: JavaScript, supaya halamanmu bisa bereaksi terhadap klik dan input pengguna.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Variabel ditulis dengan awalan -- dan dipanggil lewat var().">
+  <p class="kuis-tanya">Variabel CSS dipanggil dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>var(--nama)</span></label></li>
+    <li><label><input type="radio" value="1"><span>$nama</span></label></li>
+    <li><label><input type="radio" value="2"><span>@nama</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan=":root mewakili elemen paling atas sehingga berlaku di seluruh halaman.">
+  <p class="kuis-tanya">Variabel CSS global biasanya ditaruh di ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>:root</span></label></li>
+    <li><label><input type="radio" value="1"><span>body p</span></label></li>
+    <li><label><input type="radio" value="2"><span>@media</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Pada layar sempit kolom diubah menjadi satu.">
+  <p class="kuis-tanya">Agar tiga kartu menjadi satu kolom di HP, kita memakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Media query yang mengubah grid-template-columns</span></label></li>
+    <li><label><input type="radio" value="1"><span>display: none</span></label></li>
+    <li><label><input type="radio" value="2"><span>position: fixed</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="css-14">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="css-13-transisi-animasi.html">← Transisi, transform, dan animasi</a><a href="css-dasar.html">Daftar bab →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

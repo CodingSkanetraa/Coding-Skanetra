@@ -3,6 +3,29 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.39.0] - 2026-12-05
+
+### Ditambahkan
+- Jalur materi JavaScript Dasar, 14 bab: pengenalan dan console.log, variabel dan tipe data, operator dan string, percabangan, perulangan, fungsi, array, objek, DOM, event, form dan validasi, membuat dan menghapus elemen, timer dan localStorage, serta proyek mini daftar tugas. Tiap bab punya contoh yang bisa dijalankan di Editor Web (tab HTML dan JS), 3 soal, dan penanda selesai.
+
+### Diubah
+- Kartu JavaScript di halaman Materi menjadi "Mulai jalur JavaScript". Sitemap dan llms.txt diperbarui.
+
+## [5.38.0] - 2026-12-05
+
+### Ditambahkan
+- Jalur materi Bootstrap Dasar, 4 bab: memasang Bootstrap dan sistem grid, utilitas (warna, teks, jarak), komponen (tombol, kartu, navbar), dan proyek mini halaman profil. Contoh memakai Bootstrap 5.3.3 lewat CDN dan bisa dibuka di Editor Web.
+- Kartu Bootstrap di halaman Materi.
+
+## [5.37.0] - 2026-12-05
+
+### Ditambahkan
+- Jalur materi CSS Dasar, 14 bab: apa itu CSS, selektor, warna, teks dan font, box model, ukuran dan display, latar dan bayangan, tautan/daftar/tabel, position, Flexbox, Grid, desain responsif, transisi dan animasi, serta proyek mini mempercantik halaman profil. Tiap bab punya contoh HTML+CSS dengan tombol "Coba di editor", 3 soal, dan penanda selesai.
+
+### Diubah
+- Kartu CSS di halaman Materi menjadi "Mulai jalur CSS". Sitemap dan llms.txt diperbarui.
+- `materi.css` v3 (gaya pasangan kode HTML dan CSS).
+
 ## [5.36.0] - 2026-12-05
 
 ### Ditambahkan

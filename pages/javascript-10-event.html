@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 10: Event: bereaksi pada klik dan input | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/javascript-10-event.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 10: Event: bereaksi pada klik dan input | CodingSkanetra">
+  <meta property="og:description" content="Jalankan fungsi saat pengunjung mengklik, mengetik, atau menggerakkan mouse.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/javascript-10-event.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Jalankan fungsi saat pengunjung mengklik, mengetik, atau menggerakkan mouse."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="javascript-dasar.html" class="back-link">← Semua bab JavaScript</a>
+        <p class="eyebrow">Jalur JavaScript</p>
+        <h2>JavaScript Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="javascript-01-pengenalan.html" data-bab-id="js-01">1. Apa itu JavaScript dan console.log</a>
+          <a href="javascript-02-variabel.html" data-bab-id="js-02">2. Variabel dan tipe data</a>
+          <a href="javascript-03-operator.html" data-bab-id="js-03">3. Operator dan string</a>
+          <a href="javascript-04-kondisi.html" data-bab-id="js-04">4. Percabangan: if, else, switch</a>
+          <a href="javascript-05-perulangan.html" data-bab-id="js-05">5. Perulangan</a>
+          <a href="javascript-06-fungsi.html" data-bab-id="js-06">6. Fungsi</a>
+          <a href="javascript-07-array.html" data-bab-id="js-07">7. Array</a>
+          <a href="javascript-08-objek.html" data-bab-id="js-08">8. Objek</a>
+          <a href="javascript-09-dom.html" data-bab-id="js-09">9. DOM: memilih dan mengubah elemen</a>
+          <a href="javascript-10-event.html" class="sekarang" data-bab-id="js-10">10. Event: bereaksi pada klik dan input</a>
+          <a href="javascript-11-form.html" data-bab-id="js-11">11. Form dan validasi sederhana</a>
+          <a href="javascript-12-elemen-baru.html" data-bab-id="js-12">12. Membuat dan menghapus elemen</a>
+          <a href="javascript-13-timer-simpan.html" data-bab-id="js-13">13. Timer dan penyimpanan lokal</a>
+          <a href="javascript-14-proyek.html" data-bab-id="js-14">14. Proyek mini: daftar tugas</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur JavaScript · Bab 10 dari 14</p>
+          <h1>Event: bereaksi pada klik dan input</h1>
+          <p>Jalankan fungsi saat pengunjung mengklik, mengetik, atau menggerakkan mouse.</p>
+          <span class="lesson-badge">Menengah · 10 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Event dan listener</h2>
+          <p><strong>Event</strong> adalah kejadian di halaman: klik, ketik, kursor lewat, dan sebagainya. Kita 'mendaftarkan penyimak' (<strong>event listener</strong>) yang akan menjalankan fungsi saat kejadian itu terjadi.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;button id=&quot;tombol&quot;&gt;Klik aku&lt;/button&gt;
+&lt;p id=&quot;hasil&quot;&gt;Belum ada klik.&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j1" data-bahasa="javascript">const tombol = document.querySelector(&quot;#tombol&quot;);
+const hasil = document.querySelector(&quot;#hasil&quot;);
+let jumlah = 0;
+
+tombol.addEventListener(&quot;click&quot;, () =&gt; {
+    jumlah++;
+    hasil.textContent = &quot;Diklik &quot; + jumlah + &quot; kali&quot;;
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-js="#j1">▶ Coba di editor</button>
+          <p>Bentuknya: <code>elemen.addEventListener("nama-event", fungsi)</code>. Fungsinya tidak dipanggil dengan <code>()</code>, kita hanya menyerahkannya, dan browser yang memanggilnya saat event terjadi.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Event yang sering dipakai</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Event</th><th>Terjadi saat</th></tr></thead><tbody><tr><td><code>click</code></td><td>Elemen diklik atau disentuh</td></tr><tr><td><code>input</code></td><td>Isi kolom isian berubah (setiap ketikan)</td></tr><tr><td><code>change</code></td><td>Pilihan berubah (select, checkbox)</td></tr><tr><td><code>submit</code></td><td>Form dikirim</td></tr><tr><td><code>mouseover</code></td><td>Kursor masuk ke elemen</td></tr><tr><td><code>keydown</code></td><td>Tombol keyboard ditekan</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;input id=&quot;nama&quot; placeholder=&quot;Ketik namamu&quot;&gt;
+&lt;p id=&quot;sapa&quot;&gt;Halo!&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j2" data-bahasa="javascript">const kolom = document.querySelector(&quot;#nama&quot;);
+const sapa = document.querySelector(&quot;#sapa&quot;);
+
+kolom.addEventListener(&quot;input&quot;, () =&gt; {
+    const isi = kolom.value.trim();
+    sapa.textContent = isi ? &quot;Halo, &quot; + isi + &quot;!&quot; : &quot;Halo!&quot;;
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-js="#j2">▶ Coba di editor</button>
+          <p>Nilai yang diketik pengguna dibaca lewat <code>.value</code>.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Objek event</h2>
+          <p>Fungsi penyimak menerima satu parameter berisi informasi kejadian, biasanya dinamai <code>e</code> atau <code>event</code>. Misalnya <code>e.target</code> adalah elemen yang memicu event.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h3" data-bahasa="html">&lt;div id=&quot;kotak&quot; style=&quot;padding:20px;background:#e3f2fd&quot;&gt;Gerakkan mouse di sini&lt;/div&gt;
+&lt;p id=&quot;posisi&quot;&gt;&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j3" data-bahasa="javascript">const kotak = document.querySelector(&quot;#kotak&quot;);
+const posisi = document.querySelector(&quot;#posisi&quot;);
+
+kotak.addEventListener(&quot;mousemove&quot;, (e) =&gt; {
+    posisi.textContent = &quot;x=&quot; + e.offsetX + &quot;, y=&quot; + e.offsetY;
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h3" data-js="#j3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>HP:</strong> Di layar sentuh, <code>click</code> tetap berjalan saat disentuh, jadi untuk tombol cukup pakai <code>click</code>.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Beri nama event dan fungsinya.">
+  <p class="kuis-tanya">Cara mendaftarkan reaksi klik pada tombol adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>tombol.addEventListener(&quot;click&quot;, fungsi)</span></label></li>
+    <li><label><input type="radio" value="1"><span>tombol.click = fungsi()</span></label></li>
+    <li><label><input type="radio" value="2"><span>tombol.on(click)</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="value menyimpan isinya.">
+  <p class="kuis-tanya">Nilai yang diketik di kolom isian dibaca dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>.value</span></label></li>
+    <li><label><input type="radio" value="1"><span>.text</span></label></li>
+    <li><label><input type="radio" value="2"><span>.input</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Setiap ketikan memicunya.">
+  <p class="kuis-tanya">Event `input` pada kolom teks terjadi ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Setiap isi berubah</span></label></li>
+    <li><label><input type="radio" value="1"><span>Hanya saat halaman dimuat</span></label></li>
+    <li><label><input type="radio" value="2"><span>Hanya saat form dikirim</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="js-10">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="javascript-09-dom.html">← DOM: memilih dan mengubah elemen</a><a href="javascript-11-form.html">Form dan validasi sederhana →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

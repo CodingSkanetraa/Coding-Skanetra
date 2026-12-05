@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 12: Desain responsif | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/css-12-responsif.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 12: Desain responsif | CodingSkanetra">
+  <meta property="og:description" content="Buat tampilan yang nyaman di HP maupun komputer dengan viewport, media query, dan satuan relatif.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/css-12-responsif.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Buat tampilan yang nyaman di HP maupun komputer dengan viewport, media query, dan satuan relatif."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="css-dasar.html" class="back-link">← Semua bab CSS</a>
+        <p class="eyebrow">Jalur CSS</p>
+        <h2>CSS Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="css-01-pengenalan.html" data-bab-id="css-01">1. Apa itu CSS dan cara memasangnya</a>
+          <a href="css-02-selektor.html" data-bab-id="css-02">2. Selektor: memilih elemen</a>
+          <a href="css-03-warna.html" data-bab-id="css-03">3. Warna</a>
+          <a href="css-04-teks-font.html" data-bab-id="css-04">4. Teks dan font</a>
+          <a href="css-05-box-model.html" data-bab-id="css-05">5. Box model: margin, padding, dan border</a>
+          <a href="css-06-ukuran-display.html" data-bab-id="css-06">6. Ukuran dan display</a>
+          <a href="css-07-latar-bayangan.html" data-bab-id="css-07">7. Latar, sudut bulat, dan bayangan</a>
+          <a href="css-08-tautan-daftar-tabel.html" data-bab-id="css-08">8. Menata tautan, daftar, dan tabel</a>
+          <a href="css-09-posisi.html" data-bab-id="css-09">9. Posisi elemen (position)</a>
+          <a href="css-10-flexbox.html" data-bab-id="css-10">10. Flexbox</a>
+          <a href="css-11-grid.html" data-bab-id="css-11">11. Grid</a>
+          <a href="css-12-responsif.html" class="sekarang" data-bab-id="css-12">12. Desain responsif</a>
+          <a href="css-13-transisi-animasi.html" data-bab-id="css-13">13. Transisi, transform, dan animasi</a>
+          <a href="css-14-proyek.html" data-bab-id="css-14">14. Proyek mini: mempercantik halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur CSS · Bab 12 dari 14</p>
+          <h1>Desain responsif</h1>
+          <p>Buat tampilan yang nyaman di HP maupun komputer dengan viewport, media query, dan satuan relatif.</p>
+          <span class="lesson-badge">Menengah · 9 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Kenapa harus responsif?</h2>
+          <p>Sebagian besar pengunjung membuka website lewat HP. Halaman responsif menyesuaikan tampilan dengan lebar layar, jadi satu website cukup untuk semua perangkat.</p>
+          <p>Syarat pertama adalah baris ini di dalam <code>&lt;head&gt;</code>. Tanpa itu, HP akan menampilkan halaman seolah layar komputer lalu mengecilkannya.</p>
+          <div class="bab-kode"><pre><code id="a1" data-bahasa="html">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</code></pre></div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Satuan yang lentur</h2>
+          <ul><li>Persen (<code>%</code>) mengikuti ukuran induk.</li><li><code>rem</code> mengikuti ukuran huruf dasar halaman.</li><li><code>vw</code> adalah 1% lebar layar.</li><li><code>max-width</code> membatasi tanpa memaksa lebar tetap.</li></ul>
+          <p>Gambar sering melebihi layar kecil. Satu aturan ini mengatasinya:</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;img src=&quot;https://placehold.co/800x300/00695c/ffffff?text=Gambar+Responsif&quot; alt=&quot;Contoh gambar&quot;&gt;
+&lt;p&gt;Kecilkan jendela hasil, gambar ikut mengecil.&lt;/p&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c1" data-bahasa="css">img {
+    max-width: 100%;
+    height: auto;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-css="#c1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Media query</h2>
+          <p><strong>Media query</strong> adalah aturan bersyarat: CSS di dalamnya hanya berlaku bila syaratnya terpenuhi, misalnya lebar layar maksimal 600px.</p>
+          <div class="bab-kode"><pre><code id="a2" data-bahasa="css">@media (max-width: 600px) {
+    /* aturan khusus layar sempit (HP) */
+    .menu { flex-direction: column; }
+}</code></pre></div>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;div class=&quot;baris&quot;&gt;
+    &lt;div&gt;Kolom 1&lt;/div&gt;
+    &lt;div&gt;Kolom 2&lt;/div&gt;
+    &lt;div&gt;Kolom 3&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class=&quot;catatan&quot;&gt;Di layar sempit, kolom tersusun ke bawah dan warna berubah.&lt;/p&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c2" data-bahasa="css">.baris {
+    display: flex;
+    gap: 10px;
+}
+.baris div {
+    flex: 1;
+    padding: 24px;
+    background-color: #81d4fa;
+}
+
+@media (max-width: 500px) {
+    .baris { flex-direction: column; }
+    .baris div { background-color: #ffab91; }
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-css="#c2">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Menguji:</strong> Cara mudah menguji: perkecil lebar jendela browser, atau buka Developer Tools (F12) lalu pilih mode perangkat seluler.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Mobile first</h2>
+          <p>Banyak developer menulis CSS untuk layar kecil dulu, lalu menambah aturan untuk layar lebih besar dengan <code>min-width</code>. Hasilnya lebih ringkas karena HP, yang punya tata letak paling sederhana, tidak perlu menimpa banyak aturan.</p>
+          <div class="bab-kode"><pre><code id="a3" data-bahasa="css">.kartu { width: 100%; }              /* dasar: HP */
+
+@media (min-width: 768px) {
+    .kartu { width: 50%; }           /* tablet ke atas */
+}</code></pre></div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Tanpa itu HP menampilkan halaman seperti layar komputer.">
+  <p class="kuis-tanya">Baris `&lt;meta name=&quot;viewport&quot; ...&gt;` berfungsi untuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Membuat halaman tampil sesuai lebar layar perangkat</span></label></li>
+    <li><label><input type="radio" value="1"><span>Mengubah warna latar</span></label></li>
+    <li><label><input type="radio" value="2"><span>Memasang CSS eksternal</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Gambar mengecil mengikuti induknya.">
+  <p class="kuis-tanya">Agar gambar tidak melebihi layar, pakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>max-width: 100%</span></label></li>
+    <li><label><input type="radio" value="1"><span>min-width: 100%</span></label></li>
+    <li><label><input type="radio" value="2"><span>display: none</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="max-width berarti batas atas lebar.">
+  <p class="kuis-tanya">`@media (max-width: 600px)` berlaku untuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Layar dengan lebar 600px atau kurang</span></label></li>
+    <li><label><input type="radio" value="1"><span>Layar di atas 600px</span></label></li>
+    <li><label><input type="radio" value="2"><span>Semua layar</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="css-12">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="css-11-grid.html">← Grid</a><a href="css-13-transisi-animasi.html">Transisi, transform, dan animasi →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 11: Form dan validasi sederhana | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/javascript-11-form.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 11: Form dan validasi sederhana | CodingSkanetra">
+  <meta property="og:description" content="Baca isian form, periksa isinya, dan tampilkan pesan yang jelas.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/javascript-11-form.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Baca isian form, periksa isinya, dan tampilkan pesan yang jelas."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="javascript-dasar.html" class="back-link">← Semua bab JavaScript</a>
+        <p class="eyebrow">Jalur JavaScript</p>
+        <h2>JavaScript Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="javascript-01-pengenalan.html" data-bab-id="js-01">1. Apa itu JavaScript dan console.log</a>
+          <a href="javascript-02-variabel.html" data-bab-id="js-02">2. Variabel dan tipe data</a>
+          <a href="javascript-03-operator.html" data-bab-id="js-03">3. Operator dan string</a>
+          <a href="javascript-04-kondisi.html" data-bab-id="js-04">4. Percabangan: if, else, switch</a>
+          <a href="javascript-05-perulangan.html" data-bab-id="js-05">5. Perulangan</a>
+          <a href="javascript-06-fungsi.html" data-bab-id="js-06">6. Fungsi</a>
+          <a href="javascript-07-array.html" data-bab-id="js-07">7. Array</a>
+          <a href="javascript-08-objek.html" data-bab-id="js-08">8. Objek</a>
+          <a href="javascript-09-dom.html" data-bab-id="js-09">9. DOM: memilih dan mengubah elemen</a>
+          <a href="javascript-10-event.html" data-bab-id="js-10">10. Event: bereaksi pada klik dan input</a>
+          <a href="javascript-11-form.html" class="sekarang" data-bab-id="js-11">11. Form dan validasi sederhana</a>
+          <a href="javascript-12-elemen-baru.html" data-bab-id="js-12">12. Membuat dan menghapus elemen</a>
+          <a href="javascript-13-timer-simpan.html" data-bab-id="js-13">13. Timer dan penyimpanan lokal</a>
+          <a href="javascript-14-proyek.html" data-bab-id="js-14">14. Proyek mini: daftar tugas</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur JavaScript · Bab 11 dari 14</p>
+          <h1>Form dan validasi sederhana</h1>
+          <p>Baca isian form, periksa isinya, dan tampilkan pesan yang jelas.</p>
+          <span class="lesson-badge">Menengah · 10 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Menangkap pengiriman form</h2>
+          <p>Saat form dikirim, browser biasanya memuat ulang halaman. Kita mencegahnya dengan <code>e.preventDefault()</code> agar JavaScript bisa mengurus datanya sendiri.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;form id=&quot;form&quot;&gt;
+    &lt;input id=&quot;nama&quot; placeholder=&quot;Nama&quot;&gt;
+    &lt;button type=&quot;submit&quot;&gt;Kirim&lt;/button&gt;
+&lt;/form&gt;
+&lt;p id=&quot;pesan&quot;&gt;&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j1" data-bahasa="javascript">const form = document.querySelector(&quot;#form&quot;);
+const pesan = document.querySelector(&quot;#pesan&quot;);
+
+form.addEventListener(&quot;submit&quot;, (e) =&gt; {
+    e.preventDefault();   // cegah muat ulang
+    const nama = document.querySelector(&quot;#nama&quot;).value.trim();
+    pesan.textContent = &quot;Terima kasih, &quot; + nama + &quot;!&quot;;
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-js="#j1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Memeriksa isian</h2>
+          <p><strong>Validasi</strong> adalah memeriksa isian sebelum dipakai. Cek apakah kosong, terlalu pendek, atau salah format, lalu beri pesan yang jelas. Aturan emasnya: pesan error harus memberi tahu <strong>apa yang salah dan cara memperbaikinya</strong>.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;form id=&quot;form&quot;&gt;
+    &lt;input id=&quot;nama&quot; placeholder=&quot;Nama (min. 3 huruf)&quot;&gt;
+    &lt;input id=&quot;umur&quot; type=&quot;number&quot; placeholder=&quot;Umur&quot;&gt;
+    &lt;button type=&quot;submit&quot;&gt;Daftar&lt;/button&gt;
+&lt;/form&gt;
+&lt;p id=&quot;pesan&quot;&gt;&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j2" data-bahasa="javascript">const form = document.querySelector(&quot;#form&quot;);
+const pesan = document.querySelector(&quot;#pesan&quot;);
+
+form.addEventListener(&quot;submit&quot;, (e) =&gt; {
+    e.preventDefault();
+    const nama = document.querySelector(&quot;#nama&quot;).value.trim();
+    const umur = Number(document.querySelector(&quot;#umur&quot;).value);
+
+    if (nama.length &lt; 3) {
+        pesan.textContent = &quot;Nama minimal 3 huruf.&quot;;
+        pesan.style.color = &quot;crimson&quot;;
+    } else if (!(umur &gt;= 10 &amp;&amp; umur &lt;= 100)) {
+        pesan.textContent = &quot;Umur harus antara 10 dan 100.&quot;;
+        pesan.style.color = &quot;crimson&quot;;
+    } else {
+        pesan.textContent = &quot;Selamat datang, &quot; + nama + &quot;!&quot;;
+        pesan.style.color = &quot;green&quot;;
+    }
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-js="#j2">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Penting:</strong> Validasi di browser hanya untuk kenyamanan pengguna. Siapa pun bisa melewatinya, jadi data penting tetap harus diperiksa lagi di server.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Checkbox dan pilihan</h2>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h3" data-bahasa="html">&lt;label&gt;&lt;input id=&quot;setuju&quot; type=&quot;checkbox&quot;&gt; Saya setuju&lt;/label&gt;
+&lt;select id=&quot;kelas&quot;&gt;
+    &lt;option value=&quot;rpl&quot;&gt;RPL&lt;/option&gt;
+    &lt;option value=&quot;tkj&quot;&gt;TKJ&lt;/option&gt;
+&lt;/select&gt;
+&lt;button id=&quot;cek&quot;&gt;Cek&lt;/button&gt;
+&lt;p id=&quot;hasil&quot;&gt;&lt;/p&gt;</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j3" data-bahasa="javascript">document.querySelector(&quot;#cek&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+    const setuju = document.querySelector(&quot;#setuju&quot;).checked;   // true / false
+    const kelas = document.querySelector(&quot;#kelas&quot;).value;
+    document.querySelector(&quot;#hasil&quot;).textContent =
+        &quot;Setuju: &quot; + setuju + &quot;, jurusan: &quot; + kelas;
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h3" data-js="#j3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Agar JavaScript yang mengurus datanya.">
+  <p class="kuis-tanya">`e.preventDefault()` pada event submit berguna untuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Mencegah halaman dimuat ulang</span></label></li>
+    <li><label><input type="radio" value="1"><span>Menghapus form</span></label></li>
+    <li><label><input type="radio" value="2"><span>Mengosongkan isian</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="checked bernilai true atau false.">
+  <p class="kuis-tanya">Cara mengecek apakah checkbox dicentang adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>.checked</span></label></li>
+    <li><label><input type="radio" value="1"><span>.value</span></label></li>
+    <li><label><input type="radio" value="2"><span>.selected</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Pengguna perlu tahu langkah selanjutnya.">
+  <p class="kuis-tanya">Pesan error yang baik harus ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Menjelaskan apa yang salah dan cara memperbaikinya</span></label></li>
+    <li><label><input type="radio" value="1"><span>Hanya menulis &quot;Salah!&quot;</span></label></li>
+    <li><label><input type="radio" value="2"><span>Disembunyikan</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="js-11">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="javascript-10-event.html">← Event: bereaksi pada klik dan input</a><a href="javascript-12-elemen-baru.html">Membuat dan menghapus elemen →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

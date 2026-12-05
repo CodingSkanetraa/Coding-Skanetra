@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 4: Proyek mini: halaman profil dengan Bootstrap | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/bootstrap-04-proyek.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 4: Proyek mini: halaman profil dengan Bootstrap | CodingSkanetra">
+  <meta property="og:description" content="Gabungkan grid, utilitas, kartu, dan navbar menjadi satu halaman profil yang rapi di HP maupun laptop.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/bootstrap-04-proyek.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Gabungkan grid, utilitas, kartu, dan navbar menjadi satu halaman profil yang rapi di HP maupun laptop."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="bootstrap-dasar.html" class="back-link">← Semua bab Bootstrap</a>
+        <p class="eyebrow">Jalur Bootstrap</p>
+        <h2>Bootstrap Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="bootstrap-01-pengenalan.html" data-bab-id="bs-01">1. Memasang Bootstrap dan sistem grid</a>
+          <a href="bootstrap-02-utilitas.html" data-bab-id="bs-02">2. Utilitas: warna, teks, dan jarak</a>
+          <a href="bootstrap-03-komponen.html" data-bab-id="bs-03">3. Komponen: tombol, kartu, dan navbar</a>
+          <a href="bootstrap-04-proyek.html" class="sekarang" data-bab-id="bs-04">4. Proyek mini: halaman profil dengan Bootstrap</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Bootstrap · Bab 4 dari 4</p>
+          <h1>Proyek mini: halaman profil dengan Bootstrap</h1>
+          <p>Gabungkan grid, utilitas, kartu, dan navbar menjadi satu halaman profil yang rapi di HP maupun laptop.</p>
+          <span class="lesson-badge">Pemula · 12 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Tujuan</h2>
+          <p>Di bab CSS kamu menata halaman profil dengan CSS buatan sendiri. Sekarang kita membuat yang mirip dengan Bootstrap, dan rasakan seberapa singkatnya kode HTML-nya. Perhatikan bahwa tidak ada satu baris pun CSS di bawah ini!</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Hasil lengkap</h2>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;nav class=&quot;navbar bg-success&quot; data-bs-theme=&quot;dark&quot;&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;span class=&quot;navbar-brand mb-0 h1&quot;&gt;Profilku&lt;/span&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;
+
+&lt;header class=&quot;bg-light text-center py-5&quot;&gt;
+    &lt;img src=&quot;https://placehold.co/120/198754/ffffff?text=A&quot; class=&quot;rounded-circle mb-3&quot; alt=&quot;Foto Ani&quot;&gt;
+    &lt;h1 class=&quot;fw-bold&quot;&gt;Ani Lestari&lt;/h1&gt;
+    &lt;p class=&quot;text-secondary mb-0&quot;&gt;Siswa RPL, suka membuat website&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;main class=&quot;container my-4&quot;&gt;
+    &lt;div class=&quot;card mb-4&quot;&gt;
+        &lt;div class=&quot;card-body&quot;&gt;
+            &lt;h2 class=&quot;h4 card-title&quot;&gt;Tentang saya&lt;/h2&gt;
+            &lt;p class=&quot;card-text&quot;&gt;Halo! Saya sedang belajar HTML, CSS, dan Bootstrap di komunitas coding sekolah.&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;h2 class=&quot;h4&quot;&gt;Keahlian&lt;/h2&gt;
+    &lt;div class=&quot;row g-3 text-center mb-4&quot;&gt;
+        &lt;div class=&quot;col-12 col-md-4&quot;&gt;&lt;div class=&quot;p-3 bg-success-subtle rounded fw-bold&quot;&gt;HTML&lt;/div&gt;&lt;/div&gt;
+        &lt;div class=&quot;col-12 col-md-4&quot;&gt;&lt;div class=&quot;p-3 bg-success-subtle rounded fw-bold&quot;&gt;CSS&lt;/div&gt;&lt;/div&gt;
+        &lt;div class=&quot;col-12 col-md-4&quot;&gt;&lt;div class=&quot;p-3 bg-success-subtle rounded fw-bold&quot;&gt;Bootstrap&lt;/div&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;a href=&quot;#&quot; class=&quot;btn btn-success rounded-pill px-4&quot;&gt;Hubungi saya&lt;/a&gt;
+&lt;/main&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1">▶ Buka contoh profil di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Tantangan untukmu</h2>
+          <ul><li>Ganti semua <code>success</code> menjadi <code>primary</code> atau <code>danger</code> dan lihat tema berubah.</li><li>Tambahkan bagian 'Proyek' berisi tiga kartu dengan gambar (<code>card-img-top</code>).</li><li>Tambahkan menu navbar dengan hamburger seperti bab sebelumnya.</li><li>Bandingkan dengan versi CSS buatanmu: mana yang lebih mudah diubah?</li></ul>
+          <div class="bab-info"><strong>Selesai:</strong> Pegangan praktis: Bootstrap bagus untuk membuat cepat dan rapi, CSS buatan sendiri bagus untuk tampilan yang benar-benar khas. Profesional memakai keduanya. Berikutnya: JavaScript!</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Kita cukup menempelkan class.">
+  <p class="kuis-tanya">Keuntungan utama memakai Bootstrap adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Tampilan rapi dibuat cepat dengan class siap pakai</span></label></li>
+    <li><label><input type="radio" value="1"><span>Tidak perlu HTML sama sekali</span></label></li>
+    <li><label><input type="radio" value="2"><span>Halaman otomatis ada databasenya</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="rounded-pill membuat sudut membulat penuh.">
+  <p class="kuis-tanya">Class untuk kotak tebal dengan sudut sangat bulat (pil) adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>rounded-pill</span></label></li>
+    <li><label><input type="radio" value="1"><span>pill</span></label></li>
+    <li><label><input type="radio" value="2"><span>border-round</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Kelas tanpa breakpoint untuk HP, md untuk tablet ke atas.">
+  <p class="kuis-tanya">Agar 3 kolom bertumpuk di HP dan berjajar di tablet, pakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>col-12 col-md-4</span></label></li>
+    <li><label><input type="radio" value="1"><span>col-4 col-md-12</span></label></li>
+    <li><label><input type="radio" value="2"><span>col-md-12</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="bs-04">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="bootstrap-03-komponen.html">← Komponen: tombol, kartu, dan navbar</a><a href="bootstrap-dasar.html">Daftar bab →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

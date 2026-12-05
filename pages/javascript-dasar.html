@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -13,13 +14,13 @@
   <meta property="og:site_name" content="Coding Skanetra">
   <meta property="og:locale" content="id_ID">
   <meta property="og:title" content="JavaScript Dasar | CodingSkanetra">
-  <meta property="og:description" content="Belajar dasar JavaScript bersama CodingSkanetra: variabel, kondisi, perulangan, fungsi, dan DOM.">
+  <meta property="og:description" content="Jalur belajar JavaScript untuk pemula: variabel, kondisi, perulangan, fungsi, array, objek, DOM, event, sampai proyek daftar tugas.">
   <meta property="og:url" content="https://codingskanetra.vercel.app/pages/javascript-dasar.html">
   <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta
     name="description"
-    content="Belajar dasar JavaScript bersama CodingSkanetra: variabel, kondisi, perulangan, fungsi, dan DOM."
+    content="Jalur belajar JavaScript untuk pemula: variabel, kondisi, perulangan, fungsi, array, objek, DOM, event, sampai proyek daftar tugas."
   >
 
   <script src="../js/theme.js?v=5"></script>
@@ -35,6 +36,11 @@
   <script src="../js/nav-mobile.js?v=7" defer></script>
   <script src="../js/gerak.js?v=2" defer></script>
   <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
   <link rel="stylesheet" href="../css/poles.css?v=3">
 </head>
 
@@ -61,192 +67,36 @@
     </nav>
   </header>
 
-  <main class="lesson-page">
-    <div class="container lesson-layout">
-
-      <aside class="lesson-sidebar">
-        <a href="materi.html" class="back-link">
-          ← Kembali ke Materi
-        </a>
-
-        <p class="eyebrow">Jalur belajar</p>
-        <h2>JavaScript Dasar</h2>
-
-        <nav class="lesson-nav" aria-label="Daftar materi">
-          <a href="#pengenalan">1. Pengenalan</a>
-          <a href="#variabel">2. Variabel dan Tipe Data</a>
-          <a href="#kondisi">3. Kondisi</a>
-          <a href="#perulangan">4. Perulangan</a>
-          <a href="#fungsi">5. Fungsi</a>
-          <a href="#dom">6. Interaksi (DOM)</a>
-          <a href="#latihan">7. Latihan</a>
-        </nav>
-      </aside>
-
-      <article class="lesson-content">
-        <div class="lesson-header">
-          <p class="eyebrow">Materi pemula</p>
-          <h1>Kenalan dengan JavaScript</h1>
-          <p>
-            Bikin halaman web jadi interaktif: menyimpan data, mengambil keputusan, dan merespons klik.
-          </p>
-          <span class="lesson-badge">Pemula · 20 menit</span>
-        </div>
-
-        <section id="pengenalan" class="lesson-section">
-          <h2>1. Apa itu JavaScript?</h2>
-
-          <p>
-            <strong>JavaScript</strong> adalah bahasa pemrograman yang berjalan di browser. Jika HTML adalah kerangka dan CSS adalah tampilan, JavaScript adalah yang membuat halaman bisa bereaksi: tombol yang bisa diklik, formulir yang divalidasi, dan sebagainya.
-          </p>
-
-          <p>
-            Cara paling mudah untuk menampilkan hasil adalah <code>console.log()</code>:
-          </p>
-
-          <pre><code>console.log("Halo, CodingSkanetra!");</code></pre>
-        </section>
-
-        <section id="variabel" class="lesson-section">
-          <h2>2. Variabel dan tipe data</h2>
-
-          <p>
-            Variabel adalah wadah untuk menyimpan nilai. Gunakan <code>let</code> untuk nilai yang bisa berubah dan <code>const</code> untuk nilai yang tetap.
-          </p>
-
-          <pre><code>const nama = "Kaito";   // teks (string)
-let umur = 17;          // angka (number)
-let aktif = true;       // benar/salah (boolean)
-
-umur = 18;              // boleh, karena let
-console.log(nama, umur, aktif);</code></pre>
-
-          <div class="lesson-table-wrap">
-            <table class="lesson-table">
-              <thead>
-                <tr><th>Tipe</th><th>Contoh</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>String</td><td><code>"Halo"</code></td></tr>
-                <tr><td>Number</td><td><code>42</code>, <code>3.14</code></td></tr>
-                <tr><td>Boolean</td><td><code>true</code>, <code>false</code></td></tr>
-                <tr><td>Array</td><td><code>["apel", "jeruk"]</code></td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section id="kondisi" class="lesson-section">
-          <h2>3. Kondisi: mengambil keputusan</h2>
-
-          <p>
-            Gunakan <code>if</code>, <code>else if</code>, dan <code>else</code> untuk menjalankan kode berdasarkan kondisi.
-          </p>
-
-          <pre><code>const nilai = 82;
-
-if (nilai &gt;= 90) {
-  console.log("Sangat baik");
-} else if (nilai &gt;= 75) {
-  console.log("Lulus");
-} else {
-  console.log("Belum lulus");
-}</code></pre>
-
-          <p>
-            Operator perbandingan yang sering dipakai: <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>, <code>===</code> (sama persis), dan <code>!==</code> (tidak sama).
-          </p>
-        </section>
-
-        <section id="perulangan" class="lesson-section">
-          <h2>4. Perulangan</h2>
-
-          <p>
-            Perulangan menjalankan kode yang sama berkali-kali.
-          </p>
-
-          <pre><code>for (let i = 1; i &lt;= 3; i++) {
-  console.log("Perulangan ke-" + i);
-}
-
-const buah = ["apel", "jeruk", "mangga"];
-for (const item of buah) {
-  console.log(item);
-}</code></pre>
-        </section>
-
-        <section id="fungsi" class="lesson-section">
-          <h2>5. Fungsi</h2>
-
-          <p>
-            Fungsi mengelompokkan kode agar bisa dipakai ulang.
-          </p>
-
-          <pre><code>function sapa(nama) {
-  return "Halo, " + nama + "!";
-}
-
-console.log(sapa("Kaito"));
-console.log(sapa("Skanetra"));</code></pre>
-        </section>
-
-        <section id="dom" class="lesson-section">
-          <h2>6. Interaksi dengan halaman (DOM)</h2>
-
-          <p>
-            <strong>DOM</strong> adalah representasi halaman HTML yang bisa diubah lewat JavaScript. Contoh berikut mengubah teks saat tombol diklik:
-          </p>
-
-          <pre><code>&lt;button id="tombol"&gt;Klik aku&lt;/button&gt;
-&lt;p id="pesan"&gt;&lt;/p&gt;
-
-&lt;script&gt;
-  const tombol = document.querySelector("#tombol");
-  const pesan = document.querySelector("#pesan");
-
-  tombol.addEventListener("click", () =&gt; {
-    pesan.textContent = "Halo dari JavaScript!";
-  });
-&lt;/script&gt;</code></pre>
-
-          <p>
-            Kamu bisa mencoba kode non-DOM di <strong>Editor JavaScript</strong> pada menu Playground.
-          </p>
-        </section>
-
-
-        <section id="latihan" class="lesson-section">
-          <h2>7. Latihan Pemahaman</h2>
-
-          <p>
-            Kata kunci mana yang dipakai untuk variabel yang nilainya <strong>tidak boleh diubah</strong> lagi?
-          </p>
-
-          <div
-            class="quiz-options"
-            id="quiz-options"
-            data-correct="c"
-            data-benar="Benar! const dipakai untuk nilai yang tidak akan ditetapkan ulang."
-            data-salah="Belum tepat. let dan var boleh diubah nilainya; yang tidak boleh adalah const."
-          >
-            <button type="button" data-answer="a">let</button>
-            <button type="button" data-answer="b">var</button>
-            <button type="button" data-answer="c">const</button>
-          </div>
-
-          <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
-        </section>
-
-        <div class="lesson-footer">
-          <a href="editor-html.html" class="button button-primary">
-            Coba di Editor Web (tab JS) →
-          </a>
-          <a href="materi.html" class="button button-secondary">
-            Kembali ke Semua Materi
-          </a>
-        </div>
-      </article>
-
+    <main class="lesson-page">
+    <div class="container" style="max-width: 820px;">
+      <a href="materi.html" class="back-link">← Kembali ke Materi</a>
+      <p class="eyebrow">Jalur belajar</p>
+      <h1>JavaScript Dasar</h1>
+      <p>JavaScript membuat halaman web bisa bereaksi: menghitung, memeriksa isian, dan mengubah tampilan saat pengunjung mengklik atau mengetik. Jalur ini 14 bab, dari dasar pemrograman sampai membuat aplikasi daftar tugas. Tiap contoh bisa langsung dijalankan di editor. Sebaiknya selesaikan jalur HTML dan CSS dulu.</p>
+      <div class="jalur-progres">
+        <p class="jalur-progres-teks" id="jalur-teks"></p>
+        <div class="jalur-bar" role="presentation"><span></span></div>
+      </div>
+      <ol class="jalur-daftar">
+        <li><a href="javascript-01-pengenalan.html" data-bab-id="js-01"><span class="nomor"></span><span class="teks"><strong>Apa itu JavaScript dan console.log</strong><small>7 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-02-variabel.html" data-bab-id="js-02"><span class="nomor"></span><span class="teks"><strong>Variabel dan tipe data</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-03-operator.html" data-bab-id="js-03"><span class="nomor"></span><span class="teks"><strong>Operator dan string</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-04-kondisi.html" data-bab-id="js-04"><span class="nomor"></span><span class="teks"><strong>Percabangan: if, else, switch</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-05-perulangan.html" data-bab-id="js-05"><span class="nomor"></span><span class="teks"><strong>Perulangan</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-06-fungsi.html" data-bab-id="js-06"><span class="nomor"></span><span class="teks"><strong>Fungsi</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-07-array.html" data-bab-id="js-07"><span class="nomor"></span><span class="teks"><strong>Array</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-08-objek.html" data-bab-id="js-08"><span class="nomor"></span><span class="teks"><strong>Objek</strong><small>8 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-09-dom.html" data-bab-id="js-09"><span class="nomor"></span><span class="teks"><strong>DOM: memilih dan mengubah elemen</strong><small>10 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-10-event.html" data-bab-id="js-10"><span class="nomor"></span><span class="teks"><strong>Event: bereaksi pada klik dan input</strong><small>10 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-11-form.html" data-bab-id="js-11"><span class="nomor"></span><span class="teks"><strong>Form dan validasi sederhana</strong><small>10 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-12-elemen-baru.html" data-bab-id="js-12"><span class="nomor"></span><span class="teks"><strong>Membuat dan menghapus elemen</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-13-timer-simpan.html" data-bab-id="js-13"><span class="nomor"></span><span class="teks"><strong>Timer dan penyimpanan lokal</strong><small>9 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+        <li><a href="javascript-14-proyek.html" data-bab-id="js-14"><span class="nomor"></span><span class="teks"><strong>Proyek mini: daftar tugas</strong><small>18 menit baca</small></span><span class="lencana">Buka →</span></a></li>
+      </ol>
+      <div class="lesson-footer">
+        <a href="editor-html.html?bebas=1" class="btn btn-primary">Buka Editor Web</a>
+        <a href="materi.html" class="btn btn-secondary">Kembali ke Semua Materi</a>
+      </div>
     </div>
   </main>
 

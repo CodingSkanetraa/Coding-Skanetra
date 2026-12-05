@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 7: Latar, sudut bulat, dan bayangan | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/css-07-latar-bayangan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 7: Latar, sudut bulat, dan bayangan | CodingSkanetra">
+  <meta property="og:description" content="Percantik kotak dengan gambar latar, gradasi warna, sudut membulat, dan bayangan.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/css-07-latar-bayangan.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Percantik kotak dengan gambar latar, gradasi warna, sudut membulat, dan bayangan."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="css-dasar.html" class="back-link">← Semua bab CSS</a>
+        <p class="eyebrow">Jalur CSS</p>
+        <h2>CSS Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="css-01-pengenalan.html" data-bab-id="css-01">1. Apa itu CSS dan cara memasangnya</a>
+          <a href="css-02-selektor.html" data-bab-id="css-02">2. Selektor: memilih elemen</a>
+          <a href="css-03-warna.html" data-bab-id="css-03">3. Warna</a>
+          <a href="css-04-teks-font.html" data-bab-id="css-04">4. Teks dan font</a>
+          <a href="css-05-box-model.html" data-bab-id="css-05">5. Box model: margin, padding, dan border</a>
+          <a href="css-06-ukuran-display.html" data-bab-id="css-06">6. Ukuran dan display</a>
+          <a href="css-07-latar-bayangan.html" class="sekarang" data-bab-id="css-07">7. Latar, sudut bulat, dan bayangan</a>
+          <a href="css-08-tautan-daftar-tabel.html" data-bab-id="css-08">8. Menata tautan, daftar, dan tabel</a>
+          <a href="css-09-posisi.html" data-bab-id="css-09">9. Posisi elemen (position)</a>
+          <a href="css-10-flexbox.html" data-bab-id="css-10">10. Flexbox</a>
+          <a href="css-11-grid.html" data-bab-id="css-11">11. Grid</a>
+          <a href="css-12-responsif.html" data-bab-id="css-12">12. Desain responsif</a>
+          <a href="css-13-transisi-animasi.html" data-bab-id="css-13">13. Transisi, transform, dan animasi</a>
+          <a href="css-14-proyek.html" data-bab-id="css-14">14. Proyek mini: mempercantik halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur CSS · Bab 7 dari 14</p>
+          <h1>Latar, sudut bulat, dan bayangan</h1>
+          <p>Percantik kotak dengan gambar latar, gradasi warna, sudut membulat, dan bayangan.</p>
+          <span class="lesson-badge">Pemula · 8 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Gambar latar</h2>
+          <p><code>background-image: url(...)</code> memasang gambar sebagai latar. Beberapa properti pendamping mengaturnya:</p>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Properti</th><th>Fungsi</th><th>Nilai yang sering dipakai</th></tr></thead><tbody><tr><td><code>background-size</code></td><td>Ukuran gambar</td><td><code>cover</code> (menutupi penuh), <code>contain</code> (muat utuh)</td></tr><tr><td><code>background-position</code></td><td>Letak gambar</td><td><code>center</code>, <code>top</code>, <code>left bottom</code></td></tr><tr><td><code>background-repeat</code></td><td>Diulang atau tidak</td><td><code>no-repeat</code>, <code>repeat-x</code></td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;div class=&quot;spanduk&quot;&gt;
+    &lt;h2&gt;Selamat datang&lt;/h2&gt;
+&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c1" data-bahasa="css">.spanduk {
+    height: 160px;
+    padding: 20px;
+    color: white;
+    background-image: url(&quot;https://placehold.co/800x300/1565c0/ffffff?text=Latar&quot;);
+    background-size: cover;
+    background-position: center;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-css="#c1">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Catatan:</strong> Gambar dari internet butuh koneksi. Di situs sungguhan, simpan gambar di foldermu sendiri lalu tulis jalurnya di <code>url()</code>.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Gradasi warna</h2>
+          <p><code>linear-gradient()</code> membuat peralihan dua warna atau lebih tanpa file gambar. Tulis arah lalu warna-warnanya.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;div class=&quot;a&quot;&gt;Gradasi ke kanan&lt;/div&gt;
+&lt;div class=&quot;b&quot;&gt;Gradasi diagonal tiga warna&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c2" data-bahasa="css">div { padding: 30px; color: white; margin-bottom: 10px; }
+.a { background: linear-gradient(to right, #11998e, #38ef7d); }
+.b { background: linear-gradient(135deg, #ff512f, #f09819, #dd2476); }</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-css="#c2">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Sudut membulat</h2>
+          <p><code>border-radius</code> membulatkan sudut. Angka besar membuat lebih bulat. Kalau elemennya persegi, <code>border-radius: 50%</code> membuatnya jadi lingkaran.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h3" data-bahasa="html">&lt;div class=&quot;a&quot;&gt;Sudut 12px&lt;/div&gt;
+&lt;div class=&quot;b&quot;&gt;Pil&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;A&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c3" data-bahasa="css">div { background-color: #4db6ac; color: white; padding: 14px; margin-bottom: 10px; }
+.a { border-radius: 12px; }
+.b { border-radius: 999px; width: 120px; text-align: center; }
+.c { width: 60px; height: 60px; line-height: 60px; text-align: center; border-radius: 50%; padding: 0; }</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h3" data-css="#c3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Bayangan</h2>
+          <p><code>box-shadow</code> memberi bayangan pada kotak, ditulis: geser-kanan geser-bawah kabur warna. <code>text-shadow</code> melakukan hal serupa untuk teks.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h4" data-bahasa="html">&lt;div class=&quot;kartu&quot;&gt;
+    &lt;h3 class=&quot;judul&quot;&gt;Kartu bayangan&lt;/h3&gt;
+    &lt;p&gt;Terlihat seolah melayang.&lt;/p&gt;
+&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c4" data-bahasa="css">body { background-color: #f1f3f4; padding: 20px; }
+
+.kartu {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.judul { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); }</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h4" data-css="#c4">▶ Coba di editor</button>
+          <p>Kombinasi <code>border-radius</code>, <code>box-shadow</code>, dan <code>padding</code> adalah resep dasar tampilan 'kartu' yang kamu lihat di banyak website.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="cover memperbesar gambar sampai menutupi kotak.">
+  <p class="kuis-tanya">Agar gambar latar menutupi seluruh kotak, pakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>background-size: cover</span></label></li>
+    <li><label><input type="radio" value="1"><span>background-repeat: cover</span></label></li>
+    <li><label><input type="radio" value="2"><span>background-fit: full</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Radius 50% membulatkan penuh.">
+  <p class="kuis-tanya">Elemen persegi menjadi lingkaran dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>border-radius: 50%</span></label></li>
+    <li><label><input type="radio" value="1"><span>border: round</span></label></li>
+    <li><label><input type="radio" value="2"><span>display: circle</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="box-shadow untuk kotak, text-shadow untuk teks.">
+  <p class="kuis-tanya">Properti untuk bayangan kotak adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>text-shadow</span></label></li>
+    <li><label><input type="radio" value="1"><span>box-shadow</span></label></li>
+    <li><label><input type="radio" value="2"><span>shadow-box</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="css-07">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="css-06-ukuran-display.html">← Ukuran dan display</a><a href="css-08-tautan-daftar-tabel.html">Menata tautan, daftar, dan tabel →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

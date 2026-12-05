@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 11: Grid | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/css-11-grid.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 11: Grid | CodingSkanetra">
+  <meta property="og:description" content="Bagi halaman menjadi kolom dan baris dengan CSS Grid.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/css-11-grid.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Bagi halaman menjadi kolom dan baris dengan CSS Grid."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="css-dasar.html" class="back-link">← Semua bab CSS</a>
+        <p class="eyebrow">Jalur CSS</p>
+        <h2>CSS Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="css-01-pengenalan.html" data-bab-id="css-01">1. Apa itu CSS dan cara memasangnya</a>
+          <a href="css-02-selektor.html" data-bab-id="css-02">2. Selektor: memilih elemen</a>
+          <a href="css-03-warna.html" data-bab-id="css-03">3. Warna</a>
+          <a href="css-04-teks-font.html" data-bab-id="css-04">4. Teks dan font</a>
+          <a href="css-05-box-model.html" data-bab-id="css-05">5. Box model: margin, padding, dan border</a>
+          <a href="css-06-ukuran-display.html" data-bab-id="css-06">6. Ukuran dan display</a>
+          <a href="css-07-latar-bayangan.html" data-bab-id="css-07">7. Latar, sudut bulat, dan bayangan</a>
+          <a href="css-08-tautan-daftar-tabel.html" data-bab-id="css-08">8. Menata tautan, daftar, dan tabel</a>
+          <a href="css-09-posisi.html" data-bab-id="css-09">9. Posisi elemen (position)</a>
+          <a href="css-10-flexbox.html" data-bab-id="css-10">10. Flexbox</a>
+          <a href="css-11-grid.html" class="sekarang" data-bab-id="css-11">11. Grid</a>
+          <a href="css-12-responsif.html" data-bab-id="css-12">12. Desain responsif</a>
+          <a href="css-13-transisi-animasi.html" data-bab-id="css-13">13. Transisi, transform, dan animasi</a>
+          <a href="css-14-proyek.html" data-bab-id="css-14">14. Proyek mini: mempercantik halaman profil</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur CSS · Bab 11 dari 14</p>
+          <h1>Grid</h1>
+          <p>Bagi halaman menjadi kolom dan baris dengan CSS Grid.</p>
+          <span class="lesson-badge">Menengah · 9 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Grid vs Flexbox</h2>
+          <p>Flexbox menata dalam <strong>satu arah</strong>. Grid menata dalam <strong>dua arah sekaligus</strong>: baris dan kolom. Aturan praktis: Flexbox untuk barisan kecil seperti menu, Grid untuk kerangka halaman atau kumpulan kartu.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;div class=&quot;grid&quot;&gt;
+    &lt;div&gt;1&lt;/div&gt;&lt;div&gt;2&lt;/div&gt;&lt;div&gt;3&lt;/div&gt;
+    &lt;div&gt;4&lt;/div&gt;&lt;div&gt;5&lt;/div&gt;&lt;div&gt;6&lt;/div&gt;
+&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c1" data-bahasa="css">.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;   /* tiga kolom sama lebar */
+    gap: 10px;
+}
+
+.grid div {
+    background-color: #b39ddb;
+    padding: 24px;
+    text-align: center;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-css="#c1">▶ Coba di editor</button>
+          <p>Satuan <code>fr</code> artinya 'satu bagian dari sisa ruang'. <code>1fr 2fr</code> berarti kolom kedua dua kali lebih lebar dari kolom pertama. Menulis <code>repeat(3, 1fr)</code> sama dengan <code>1fr 1fr 1fr</code>.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Kolom yang menyesuaikan layar</h2>
+          <p>Gabungan <code>repeat(auto-fit, minmax(...))</code> membuat jumlah kolom otomatis menyesuaikan lebar layar, tanpa media query. Ini resep galeri kartu yang sangat berguna.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;div class=&quot;galeri&quot;&gt;
+    &lt;div class=&quot;kartu&quot;&gt;Kartu 1&lt;/div&gt;
+    &lt;div class=&quot;kartu&quot;&gt;Kartu 2&lt;/div&gt;
+    &lt;div class=&quot;kartu&quot;&gt;Kartu 3&lt;/div&gt;
+    &lt;div class=&quot;kartu&quot;&gt;Kartu 4&lt;/div&gt;
+    &lt;div class=&quot;kartu&quot;&gt;Kartu 5&lt;/div&gt;
+&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c2" data-bahasa="css">.galeri {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.kartu {
+    padding: 30px 10px;
+    text-align: center;
+    background-color: #ffcc80;
+    border-radius: 8px;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-css="#c2">▶ Coba di editor</button>
+          <p>Maknanya: setiap kolom minimal 140px, dan sisa ruang dibagi rata. Kecilkan jendela hasil dan lihat kolomnya berkurang sendiri.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Kerangka halaman dengan grid</h2>
+          <p>Anak grid bisa melebar ke beberapa kolom dengan <code>grid-column: span N</code>. Contoh klasik: header lebar penuh, samping, isi, dan footer.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h3" data-bahasa="html">&lt;div class=&quot;halaman&quot;&gt;
+    &lt;header&gt;Header&lt;/header&gt;
+    &lt;aside&gt;Samping&lt;/aside&gt;
+    &lt;main&gt;Isi utama&lt;/main&gt;
+    &lt;footer&gt;Footer&lt;/footer&gt;
+&lt;/div&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c3" data-bahasa="css">.halaman {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 8px;
+}
+
+.halaman &gt; * { padding: 20px; background-color: #cfd8dc; }
+
+header, footer { grid-column: span 2; background-color: #607d8b; color: white; }</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h3" data-css="#c3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Tips:</strong> Kamu boleh menggabungkan keduanya: Grid untuk kerangka besar, Flexbox untuk isi di dalam tiap bagian.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="fr membagi sisa ruang sesuai perbandingan.">
+  <p class="kuis-tanya">`grid-template-columns: 1fr 2fr` menghasilkan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Dua kolom, kedua dua kali lebih lebar</span></label></li>
+    <li><label><input type="radio" value="1"><span>Dua baris</span></label></li>
+    <li><label><input type="radio" value="2"><span>Satu kolom</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="Itulah beda utamanya dengan Flexbox.">
+  <p class="kuis-tanya">Grid menata elemen dalam ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Satu arah saja</span></label></li>
+    <li><label><input type="radio" value="1"><span>Dua arah: baris dan kolom</span></label></li>
+    <li><label><input type="radio" value="2"><span>Hanya vertikal</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="span menentukan berapa kolom yang dipakai.">
+  <p class="kuis-tanya">Agar elemen melebar ke dua kolom pakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>grid-column: span 2</span></label></li>
+    <li><label><input type="radio" value="1"><span>flex: 2</span></label></li>
+    <li><label><input type="radio" value="2"><span>width: 2fr</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="css-11">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="css-10-flexbox.html">← Flexbox</a><a href="css-12-responsif.html">Desain responsif →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 2: Utilitas: warna, teks, dan jarak | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/bootstrap-02-utilitas.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 2: Utilitas: warna, teks, dan jarak | CodingSkanetra">
+  <meta property="og:description" content="Atur warna, teks, dan jarak cukup dengan class singkat bawaan Bootstrap.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/bootstrap-02-utilitas.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Atur warna, teks, dan jarak cukup dengan class singkat bawaan Bootstrap."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="bootstrap-dasar.html" class="back-link">← Semua bab Bootstrap</a>
+        <p class="eyebrow">Jalur Bootstrap</p>
+        <h2>Bootstrap Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="bootstrap-01-pengenalan.html" data-bab-id="bs-01">1. Memasang Bootstrap dan sistem grid</a>
+          <a href="bootstrap-02-utilitas.html" class="sekarang" data-bab-id="bs-02">2. Utilitas: warna, teks, dan jarak</a>
+          <a href="bootstrap-03-komponen.html" data-bab-id="bs-03">3. Komponen: tombol, kartu, dan navbar</a>
+          <a href="bootstrap-04-proyek.html" data-bab-id="bs-04">4. Proyek mini: halaman profil dengan Bootstrap</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Bootstrap · Bab 2 dari 4</p>
+          <h1>Utilitas: warna, teks, dan jarak</h1>
+          <p>Atur warna, teks, dan jarak cukup dengan class singkat bawaan Bootstrap.</p>
+          <span class="lesson-badge">Pemula · 7 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Warna</h2>
+          <p>Bootstrap punya nama warna tema: <code>primary</code> (biru), <code>secondary</code>, <code>success</code> (hijau), <code>danger</code> (merah), <code>warning</code> (kuning), <code>info</code>, <code>light</code>, dan <code>dark</code>. Pakai dengan awalan <code>text-</code> untuk warna teks atau <code>bg-</code> untuk warna latar.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;p class=&quot;text-primary&quot;&gt;Teks biru (primary)&lt;/p&gt;
+&lt;p class=&quot;text-danger&quot;&gt;Teks merah (danger)&lt;/p&gt;
+&lt;p class=&quot;bg-dark text-white p-2&quot;&gt;Latar gelap, teks putih&lt;/p&gt;
+&lt;p class=&quot;bg-success text-white p-2&quot;&gt;Latar hijau&lt;/p&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Teks</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Class</th><th>Efek</th></tr></thead><tbody><tr><td><code>text-center</code>, <code>text-end</code></td><td>Rata tengah, rata kanan</td></tr><tr><td><code>fw-bold</code></td><td>Tebal</td></tr><tr><td><code>fst-italic</code></td><td>Miring</td></tr><tr><td><code>fs-1</code> sampai <code>fs-6</code></td><td>Ukuran huruf (1 terbesar)</td></tr><tr><td><code>text-uppercase</code></td><td>HURUF BESAR</td></tr><tr><td><code>text-decoration-none</code></td><td>Tanpa garis bawah</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;h1 class=&quot;text-center fw-bold&quot;&gt;Judul di tengah&lt;/h1&gt;
+&lt;p class=&quot;fs-4 fst-italic text-secondary&quot;&gt;Teks besar, miring, dan abu-abu&lt;/p&gt;
+&lt;p class=&quot;text-uppercase text-end&quot;&gt;rata kanan&lt;/p&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Jarak: margin dan padding</h2>
+          <p>Bentuknya <code>{properti}{sisi}-{ukuran}</code>:</p>
+          <ul><li>Properti: <code>m</code> (margin) atau <code>p</code> (padding).</li><li>Sisi: <code>t</code> atas, <code>b</code> bawah, <code>s</code> kiri, <code>e</code> kanan, <code>x</code> kiri-kanan, <code>y</code> atas-bawah. Tanpa huruf sisi berarti semua sisi.</li><li>Ukuran: <code>0</code> sampai <code>5</code> (semakin besar semakin lebar), juga <code>auto</code>.</li></ul>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h3" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;div class=&quot;bg-light border p-4 mb-3&quot;&gt;p-4: padding besar di semua sisi&lt;/div&gt;
+&lt;div class=&quot;bg-light border px-5 py-1 mb-3&quot;&gt;px-5 py-1: kiri-kanan lebar, atas-bawah tipis&lt;/div&gt;
+&lt;div class=&quot;bg-light border mx-auto p-2&quot; style=&quot;width: 200px;&quot;&gt;mx-auto: di tengah&lt;/div&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Pola yang mudah:</strong> <code>mb-3</code> artinya <code>margin-bottom</code> ukuran 3 (sekitar 1rem). Sekali hafal polanya, kamu bisa menebak banyak class tanpa membuka dokumentasi.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Border dan sudut</h2>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h4" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;div class=&quot;border border-primary border-3 rounded p-3 mb-3&quot;&gt;Border biru tebal, sudut bulat&lt;/div&gt;
+&lt;div class=&quot;bg-warning rounded-pill px-4 py-2 d-inline-block&quot;&gt;Berbentuk pil&lt;/div&gt;
+&lt;img src=&quot;https://placehold.co/100&quot; class=&quot;rounded-circle ms-3&quot; alt=&quot;Bulat&quot;&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h4">▶ Coba di editor</button>
+          <p>Dokumentasi lengkap ada di getbootstrap.com. Kamu tidak perlu menghafal semuanya, cukup tahu cara mencarinya.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="bg- untuk latar, text- untuk teks.">
+  <p class="kuis-tanya">Class untuk latar hijau tema adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>bg-success</span></label></li>
+    <li><label><input type="radio" value="1"><span>text-success</span></label></li>
+    <li><label><input type="radio" value="2"><span>green-bg</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="m = margin, b = bottom.">
+  <p class="kuis-tanya">`mb-3` artinya ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Margin bawah ukuran 3</span></label></li>
+    <li><label><input type="radio" value="1"><span>Margin kiri ukuran 3</span></label></li>
+    <li><label><input type="radio" value="2"><span>Padding bawah ukuran 3</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="text-center meratakan teks ke tengah.">
+  <p class="kuis-tanya">Untuk menengahkan teks pakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>text-center</span></label></li>
+    <li><label><input type="radio" value="1"><span>mx-center</span></label></li>
+    <li><label><input type="radio" value="2"><span>fs-center</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="bs-02">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="bootstrap-01-pengenalan.html">← Memasang Bootstrap dan sistem grid</a><a href="bootstrap-03-komponen.html">Komponen: tombol, kartu, dan navbar →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

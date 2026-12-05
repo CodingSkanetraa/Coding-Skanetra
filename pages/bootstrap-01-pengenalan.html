@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 1: Memasang Bootstrap dan sistem grid | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/bootstrap-01-pengenalan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 1: Memasang Bootstrap dan sistem grid | CodingSkanetra">
+  <meta property="og:description" content="Pasang Bootstrap lewat CDN, lalu susun kolom dengan container, row, dan col.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/bootstrap-01-pengenalan.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Pasang Bootstrap lewat CDN, lalu susun kolom dengan container, row, dan col."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="bootstrap-dasar.html" class="back-link">← Semua bab Bootstrap</a>
+        <p class="eyebrow">Jalur Bootstrap</p>
+        <h2>Bootstrap Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="bootstrap-01-pengenalan.html" class="sekarang" data-bab-id="bs-01">1. Memasang Bootstrap dan sistem grid</a>
+          <a href="bootstrap-02-utilitas.html" data-bab-id="bs-02">2. Utilitas: warna, teks, dan jarak</a>
+          <a href="bootstrap-03-komponen.html" data-bab-id="bs-03">3. Komponen: tombol, kartu, dan navbar</a>
+          <a href="bootstrap-04-proyek.html" data-bab-id="bs-04">4. Proyek mini: halaman profil dengan Bootstrap</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Bootstrap · Bab 1 dari 4</p>
+          <h1>Memasang Bootstrap dan sistem grid</h1>
+          <p>Pasang Bootstrap lewat CDN, lalu susun kolom dengan container, row, dan col.</p>
+          <span class="lesson-badge">Pemula · 8 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Apa itu Bootstrap?</h2>
+          <p>Bootstrap adalah pustaka CSS (dan sedikit JavaScript) berisi class siap pakai: tombol, kartu, menu, grid, dan lain-lain. Kamu cukup menulis nama class di HTML, misalnya <code>class="btn btn-primary"</code>, dan tombol cantik langsung jadi.</p>
+          <p>Kelebihannya cepat dan konsisten, apalagi untuk tampilan yang rapi di HP. Kekurangannya, kalau tidak paham CSS dasar, kamu akan bingung saat ingin mengubah sesuatu. Karena itu jalur ini sebaiknya dikerjakan setelah CSS.</p>
+          <div class="bab-info"><strong>Catatan:</strong> Di materi ini kita memakai Bootstrap 5 lewat CDN (dimuat dari internet), jadi contoh membutuhkan koneksi.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Cara memasang</h2>
+          <p>Cara paling mudah adalah lewat CDN. Taruh <code>&lt;link&gt;</code> ini di <code>&lt;head&gt;</code>, dan pastikan ada meta viewport (sudah kamu kenal dari bab Responsif):</p>
+          <div class="bab-kode"><pre><code id="a1" data-bahasa="html">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;</code></pre></div>
+          <p>Untuk komponen yang butuh JavaScript (misalnya menu hamburger), tambahkan skripnya sebelum <code>&lt;/body&gt;</code>:</p>
+          <div class="bab-kode"><pre><code id="a2" data-bahasa="html">&lt;script src=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js&quot;&gt;&lt;/script&gt;</code></pre></div>
+          <p>Di Editor Web kita, cukup tulis tag <code>&lt;link&gt;</code> itu di bagian paling atas tab HTML, seperti pada contoh-contoh di bawah.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Container, row, dan col</h2>
+          <p>Grid Bootstrap membagi lebar menjadi <strong>12 kolom</strong>. Strukturnya tiga lapis:</p>
+          <ul><li><code>container</code>: pembungkus yang menjaga isi tetap di tengah dan tidak terlalu lebar.</li><li><code>row</code>: satu baris kolom.</li><li><code>col</code>: kolom di dalam baris. Kolom tanpa angka berbagi lebar sama rata.</li></ul>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;div class=&quot;container&quot;&gt;
+    &lt;div class=&quot;row&quot;&gt;
+        &lt;div class=&quot;col bg-info p-3&quot;&gt;Kolom 1&lt;/div&gt;
+        &lt;div class=&quot;col bg-warning p-3&quot;&gt;Kolom 2&lt;/div&gt;
+        &lt;div class=&quot;col bg-success p-3&quot;&gt;Kolom 3&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1">▶ Coba di editor</button>
+          <p>Kelas <code>bg-*</code> dan <code>p-3</code> hanya pewarna dan pemberi jarak supaya kolomnya terlihat. Kita bahas di bab berikutnya.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Lebar kolom dan breakpoint</h2>
+          <p>Tambahkan angka 1 sampai 12 untuk mengatur lebar: <code>col-4</code> memakai 4 dari 12 kolom (sepertiga). Tambahkan juga <strong>breakpoint</strong> supaya perilakunya berubah mengikuti layar:</p>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Class</th><th>Mulai berlaku di lebar</th></tr></thead><tbody><tr><td><code>col-</code></td><td>Semua layar (HP ke atas)</td></tr><tr><td><code>col-sm-</code></td><td>576px ke atas</td></tr><tr><td><code>col-md-</code></td><td>768px ke atas (tablet)</td></tr><tr><td><code>col-lg-</code></td><td>992px ke atas (laptop)</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;&gt;
+&lt;div class=&quot;container&quot;&gt;
+    &lt;div class=&quot;row&quot;&gt;
+        &lt;div class=&quot;col-12 col-md-4 bg-info p-3&quot;&gt;Satu&lt;/div&gt;
+        &lt;div class=&quot;col-12 col-md-4 bg-warning p-3&quot;&gt;Dua&lt;/div&gt;
+        &lt;div class=&quot;col-12 col-md-4 bg-success p-3&quot;&gt;Tiga&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2">▶ Coba di editor</button>
+          <p>Artinya: di HP setiap kolom satu baris penuh (<code>col-12</code>), di tablet ke atas ketiganya berjajar sepertiga-sepertiga (<code>col-md-4</code>). Kecilkan jendela hasil untuk melihatnya. Inilah pola responsif Bootstrap.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="1" data-penjelasan="Dua belas, yang mudah dibagi 2, 3, 4, dan 6.">
+  <p class="kuis-tanya">Grid Bootstrap membagi lebar menjadi ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>6 kolom</span></label></li>
+    <li><label><input type="radio" value="1"><span>12 kolom</span></label></li>
+    <li><label><input type="radio" value="2"><span>10 kolom</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Container membungkus row, row membungkus col.">
+  <p class="kuis-tanya">Urutan struktur grid yang benar adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>container, row, col</span></label></li>
+    <li><label><input type="radio" value="1"><span>row, container, col</span></label></li>
+    <li><label><input type="radio" value="2"><span>col, row, container</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Kelas tanpa breakpoint berlaku dulu, md menimpanya di layar lebih lebar.">
+  <p class="kuis-tanya">`col-12 col-md-4` berarti ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Satu baris penuh di HP, sepertiga lebar di tablet ke atas</span></label></li>
+    <li><label><input type="radio" value="1"><span>Sepertiga di HP, penuh di tablet</span></label></li>
+    <li><label><input type="radio" value="2"><span>Selalu 12 kolom</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="bs-01">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="bootstrap-dasar.html">← Daftar bab</a><a href="bootstrap-02-utilitas.html">Utilitas: warna, teks, dan jarak →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
