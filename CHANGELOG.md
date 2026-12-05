@@ -3,6 +3,15 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.36.0] - 2026-12-05
+
+### Ditambahkan
+- Materi Flowchart Dasar (kartu baru di halaman Materi): jalur 5 bab untuk pemula. Apa itu flowchart, mengenal bentuk, aturan menyusun yang benar (dengan perbandingan salah dan benar), tiga pola dasar (urutan, cabang, ulang), dan praktik dari soal ke flowchart dengan 3 tantangan. Tiap bab punya gambar diagram, tombol "Coba di Editor Flowchart", 3 soal, dan penanda selesai.
+- Editor Flowchart: membuka contoh dari materi (`?contoh=1`) tanpa menimpa diagram tersimpan; contoh baru tersimpan setelah tombol Simpan ditekan.
+
+### Diubah
+- Halaman Peringkat disembunyikan: tautannya dilepas dari semua menu (termasuk bilah bawah di HP) dan alamat `peringkat.html` dialihkan ke beranda. Berkas, data poin, dan API tidak dihapus. Untuk melihatnya: tambahkan `?tampil=1` pada alamat. Untuk menampilkan lagi, kembalikan tautan di menu. Teks yang menyebut halaman Peringkat di Login, Profil, Setting, Tentang, dan Tantangan disesuaikan.
+
 ## [5.35.0] - 2026-12-04
 
 ### Ditambahkan

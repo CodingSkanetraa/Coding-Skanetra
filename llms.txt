@@ -1,7 +1,7 @@
 # Coding Skanetra
 
 > Komunitas belajar pemrograman SMK Negeri Situraja. Berisi materi HTML, CSS,
-> JavaScript, Python, dan C++, editor kode online, peringkat poin anggota,
+> JavaScript, Python, dan C++, editor kode online,
 > dan game Code Rush: Robot Escape. Bahasa: Indonesia.
 
 ## Belajar dan berlatih
@@ -24,5 +24,4 @@
 - [Games](https://codingskanetra.vercel.app/pages/games.html): Code Rush: Robot Escape
 
 ## Catatan
-- Halaman Peringkat memerlukan login anggota dan tidak untuk diindeks.
 - Instagram: https://www.instagram.com/codingskanetra.official

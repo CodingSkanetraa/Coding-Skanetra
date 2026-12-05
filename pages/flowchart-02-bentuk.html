@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 2: Mengenal bentuk-bentuk flowchart | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/flowchart-02-bentuk.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 2: Mengenal bentuk-bentuk flowchart | CodingSkanetra">
+  <meta property="og:description" content="Kenali lima bentuk dasar flowchart dan panah, lengkap dengan kapan memakainya.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/flowchart-02-bentuk.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Kenali lima bentuk dasar flowchart dan panah, lengkap dengan kapan memakainya."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=2">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="flowchart-dasar.html" class="back-link">← Semua bab Flowchart</a>
+        <p class="eyebrow">Jalur Flowchart</p>
+        <h2>Flowchart Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="flowchart-01-pengenalan.html" data-bab-id="flow-01">1. Apa itu flowchart?</a>
+          <a href="flowchart-02-bentuk.html" class="sekarang" data-bab-id="flow-02">2. Mengenal bentuk-bentuk flowchart</a>
+          <a href="flowchart-03-aturan.html" data-bab-id="flow-03">3. Aturan menyusun flowchart yang benar</a>
+          <a href="flowchart-04-pola.html" data-bab-id="flow-04">4. Tiga pola dasar: urutan, cabang, ulang</a>
+          <a href="flowchart-05-praktik.html" data-bab-id="flow-05">5. Praktik: dari soal ke flowchart</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Flowchart · Bab 2 dari 5</p>
+          <h1>Mengenal bentuk-bentuk flowchart</h1>
+          <p>Kenali lima bentuk dasar flowchart dan panah, lengkap dengan kapan memakainya.</p>
+          <span class="lesson-badge">Pemula · 7 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Setiap bentuk punya arti</h2>
+          <p>Di flowchart, bentuk bukan hiasan. Dari bentuknya saja, pembaca sudah tahu jenis langkahnya: awal, hitung-hitungan, pertanyaan, atau input dan output. Ini lima bentuk dasarnya:</p>
+          <figure class="bab-diagram"><img src="../assets/flowchart/bentuk.svg" alt="Lima bentuk flowchart: oval Mulai, persegi panjang Proses, belah ketupat Keputusan, jajar genjang Input atau Output, dan lingkaran kecil Penghubung berhuruf A." loading="lazy"><figcaption>Dari kiri ke kanan: Mulai/Selesai, Proses, Keputusan, Input/Output, Penghubung.</figcaption></figure>
+          <button type="button" class="bab-coba" data-flow="#d-bentuk">▶ Lihat bentuknya di editor</button>
+<script type="application/json" id="d-bentuk">{"v": 1, "nodes": [{"id": "n1", "type": "mulai", "x": 20, "y": 40, "w": 140, "h": 40, "text": "Mulai"}, {"id": "n2", "type": "proses", "x": 200, "y": 40, "w": 140, "h": 60, "text": "Proses"}, {"id": "n3", "type": "keputusan", "x": 380, "y": 20, "w": 160, "h": 100, "text": "Keputusan?"}, {"id": "n4", "type": "io", "x": 20, "y": 180, "w": 160, "h": 60, "text": "Input / Output"}, {"id": "n5", "type": "konektor", "x": 270, "y": 190, "w": 40, "h": 40, "text": "A"}], "edges": []}</script>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Arti tiap bentuk</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Bentuk</th><th>Nama</th><th>Dipakai untuk</th><th>Contoh teks</th></tr></thead><tbody><tr><td>Oval</td><td>Terminator</td><td>Tanda awal dan akhir</td><td><code>Mulai</code>, <code>Selesai</code></td></tr><tr><td>Persegi panjang</td><td>Proses</td><td>Langkah mengerjakan sesuatu: menghitung, mengubah, menyimpan</td><td><code>luas = p × l</code></td></tr><tr><td>Belah ketupat</td><td>Keputusan</td><td>Pertanyaan yang jawabannya Ya atau Tidak</td><td><code>Nilai ≥ 75?</code></td></tr><tr><td>Jajar genjang</td><td>Input/Output</td><td>Data masuk (diketik pengguna) atau hasil ditampilkan</td><td><code>Masukkan nilai</code>, <code>Tampilkan hasil</code></td></tr><tr><td>Lingkaran kecil</td><td>Penghubung</td><td>Menyambung alur ke bagian lain, biasanya diberi huruf yang sama</td><td><code>A</code></td></tr><tr><td>Panah</td><td>Arah alur</td><td>Menunjukkan langkah berikutnya</td><td>(tanpa teks)</td></tr></tbody></table></div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Yang sering tertukar</h2>
+          <ul><li><strong>Proses atau Input/Output?</strong> Kalau datanya datang dari pengguna atau hasilnya ditampilkan ke layar, pakai jajar genjang. Kalau program mengolah data di dalam (menghitung, mengubah nilai), pakai persegi panjang.</li><li><strong>Keputusan harus berupa pertanyaan.</strong> Tulis <code>Umur ≥ 17?</code>, bukan <code>Cek umur</code>. Jawabannya harus bisa dijawab Ya atau Tidak.</li><li><strong>Oval hanya untuk awal dan akhir.</strong> Jangan dipakai di tengah alur.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Menambah bentuk di editor</h2>
+          <ul><li>Klik nama bentuk di bagian <strong>Bentuk</strong> pada Editor Flowchart.</li><li>Klik dua kali bentuknya (atau tekan Enter) untuk mengubah teks.</li><li>Kalau ada bentuk yang sedang dipilih, bentuk baru muncul tepat di bawahnya dan langsung tersambung panah. Cepat sekali untuk menyusun alur ke bawah.</li><li>Mau membuat panah sendiri? Seret titik bulat di tepi bentuk ke bentuk lain.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="1" data-penjelasan="Input dan output memakai jajar genjang.">
+  <p class="kuis-tanya">Bentuk untuk menampilkan hasil ke layar adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Persegi panjang</span></label></li>
+    <li><label><input type="radio" value="1"><span>Jajar genjang</span></label></li>
+    <li><label><input type="radio" value="2"><span>Belah ketupat</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="Keputusan berupa pertanyaan Ya/Tidak.">
+  <p class="kuis-tanya">Teks yang tepat untuk bentuk Keputusan adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Cek umur</span></label></li>
+    <li><label><input type="radio" value="1"><span>Umur ≥ 17?</span></label></li>
+    <li><label><input type="radio" value="2"><span>Hitung umur</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="Oval = terminator: Mulai dan Selesai.">
+  <p class="kuis-tanya">Bentuk oval dipakai untuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Menghitung</span></label></li>
+    <li><label><input type="radio" value="1"><span>Awal dan akhir</span></label></li>
+    <li><label><input type="radio" value="2"><span>Pertanyaan</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="flow-02">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="flowchart-01-pengenalan.html">← Apa itu flowchart?</a><a href="flowchart-03-aturan.html">Aturan menyusun flowchart yang benar →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

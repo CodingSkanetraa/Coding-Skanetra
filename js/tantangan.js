@@ -74,7 +74,7 @@
     if (!akun || !akun.tersedia) { tamu("Fitur akun belum aktif", "Tantangan butuh akun. Hubungi pengelola.", null); return; }
     try { await akun.siap; } catch (e) { /* lanjut sebagai tamu */ }
     const pengguna = akun.pengguna();
-    if (!pengguna) { tamu("Masuk untuk mengerjakan tantangan", "Poinmu tercatat di akunmu dan masuk ke peringkat.", ["Masuk", "login.html?next=tantangan"]); return; }
+    if (!pengguna) { tamu("Masuk untuk mengerjakan tantangan", "Poinmu tercatat di akunmu.", ["Masuk", "login.html?next=tantangan"]); return; }
 
     try {
       const prof = await akun.minta("/rest/v1/profil?select=anggota,admin&id=eq." + encodeURIComponent((akun.pengguna() || {}).id || "") + "&limit=1");

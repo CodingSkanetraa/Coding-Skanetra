@@ -37,6 +37,21 @@
     });
   }
 
+  // Diagram flowchart: "Coba di Editor Flowchart" mengirim data diagram (JSON di halaman) ke editor.
+  function pasangCobaFlow() {
+    document.querySelectorAll("[data-flow]").forEach((tombol) => {
+      tombol.addEventListener("click", () => {
+        const sumber = document.querySelector(tombol.dataset.flow);
+        let isi = null;
+        try { isi = JSON.parse(sumber ? sumber.textContent : "null"); } catch (e) { isi = null; }
+        if (!isi) return;
+        isi.dari = document.title.replace(/\s*\|.*$/, "");
+        try { sessionStorage.setItem("codingskanetra-contoh-flow", JSON.stringify(isi)); } catch (e) { /* tetap buka editor */ }
+        location.href = "editor-flowchart.html?bebas=1&contoh=1";
+      });
+    });
+  }
+
   // ---------- Soal pemahaman ----------
   function pasangKuis() {
     document.querySelectorAll(".kuis").forEach((kotak, i) => {
@@ -108,6 +123,6 @@
     window.addEventListener("storage", gambar);
   }
 
-  function mulai() { pasangCoba(); pasangKuis(); pasangSelesai(); pasangDaftar(); }
+  function mulai() { pasangCoba(); pasangCobaFlow(); pasangKuis(); pasangSelesai(); pasangDaftar(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mulai); else mulai();
 })();

@@ -8,8 +8,7 @@
   const UTAMA = [
     { kunci: "beranda", ikon: "beranda", label: "Beranda" },
     { kunci: "materi", ikon: "materi", label: "Materi" },
-    { kunci: "playground", ikon: "editor", label: "Editor" },
-    { kunci: "peringkat", ikon: "peringkat", label: "Peringkat" }
+    { kunci: "playground", ikon: "editor", label: "Editor" }
   ];
   const LAIN = { games: "games", tantangan: "centang", kelompok: "kelompok", struktur: "struktur", dokumentasi: "galeri", about: "tentang", setting: "pengaturan" };
 

@@ -178,3 +178,7 @@ Uji dengan dua akun anggota satu kelompok: akun A mengunggah gambar lewat tombol
 ## Proyek Flowchart (5.35.0)
 Jalankan `supabase/flowchart.sql` di SQL Editor (SESUDAH `skema.sql`). Aman diulang; data lama tidak berubah. Ini mengizinkan nilai `flowchart` pada kolom `jenis` tabel `proyek`. Tanpa langkah ini, membuat proyek Flowchart gagal dengan pesan "Proyek belum bisa disimpan".
 Isi proyek berupa JSON `{ "v": 1, "nodes": [...], "edges": [...] }` (maksimal 100 KB, batas 40 proyek per akun, sama dengan proyek lain). Uji: buka Playground > Flowchart > Proyek baru, tambah beberapa bentuk, tunggu status "Tersimpan", muat ulang halaman, dan diagram harus kembali.
+
+
+## Peringkat disembunyikan (5.36.0)
+Tidak ada perubahan database. Halaman `pages/peringkat.html` hanya dialihkan ke beranda dan tautannya dilepas dari menu; poin tetap dicatat dan masih bisa dikelola di Kelola poin. Untuk menampilkan lagi: hapus baris `<script>` pengalihan di `peringkat.html` dan pasang kembali tautan "Peringkat" di navigasi (`data-nav="peringkat"`, daftar menu di `js/navbar-akun.js` dan `js/nav-mobile.js`).

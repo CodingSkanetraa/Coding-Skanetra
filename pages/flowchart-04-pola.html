@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 4: Tiga pola dasar: urutan, cabang, ulang | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/flowchart-04-pola.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 4: Tiga pola dasar: urutan, cabang, ulang | CodingSkanetra">
+  <meta property="og:description" content="Hampir semua program tersusun dari tiga pola: urutan, percabangan, dan perulangan.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/flowchart-04-pola.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Hampir semua program tersusun dari tiga pola: urutan, percabangan, dan perulangan."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=3" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=2">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="flowchart-dasar.html" class="back-link">← Semua bab Flowchart</a>
+        <p class="eyebrow">Jalur Flowchart</p>
+        <h2>Flowchart Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="flowchart-01-pengenalan.html" data-bab-id="flow-01">1. Apa itu flowchart?</a>
+          <a href="flowchart-02-bentuk.html" data-bab-id="flow-02">2. Mengenal bentuk-bentuk flowchart</a>
+          <a href="flowchart-03-aturan.html" data-bab-id="flow-03">3. Aturan menyusun flowchart yang benar</a>
+          <a href="flowchart-04-pola.html" class="sekarang" data-bab-id="flow-04">4. Tiga pola dasar: urutan, cabang, ulang</a>
+          <a href="flowchart-05-praktik.html" data-bab-id="flow-05">5. Praktik: dari soal ke flowchart</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Flowchart · Bab 4 dari 5</p>
+          <h1>Tiga pola dasar: urutan, cabang, ulang</h1>
+          <p>Hampir semua program tersusun dari tiga pola: urutan, percabangan, dan perulangan.</p>
+          <span class="lesson-badge">Pemula · 9 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Hanya tiga pola</h2>
+          <p>Seberapa pun rumitnya sebuah program, alurnya hampir selalu gabungan dari tiga pola ini. Kalau kamu menguasai ketiganya, kamu bisa menggambar flowchart untuk banyak soal. Di tiap pola ada potongan kode Python sebagai gambaran. Kamu belum perlu memahaminya, cukup lihat kemiripan bentuknya.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Urutan (sequence)</h2>
+          <p>Langkah dikerjakan satu per satu, dari atas ke bawah, tanpa melompat. Ini pola paling sederhana.</p>
+          <figure class="bab-diagram"><img src="../assets/flowchart/pola-urutan.svg" alt="Flowchart urutan menghitung luas persegi panjang: masukkan panjang, masukkan lebar, hitung luas, tampilkan luas." loading="lazy"><figcaption>Urutan: masukkan panjang, masukkan lebar, hitung, tampilkan.</figcaption></figure>
+          <div class="bab-kode"><pre><code id="k1" data-bahasa="python">p = int(input(&quot;Panjang: &quot;))
+l = int(input(&quot;Lebar: &quot;))
+luas = p * l
+print(luas)</code></pre></div>
+          <button type="button" class="bab-coba" data-flow="#d-pola-urutan">▶ Coba di Editor Flowchart</button>
+<script type="application/json" id="d-pola-urutan">{"v": 1, "nodes": [{"id": "n1", "type": "mulai", "x": 230, "y": 40, "w": 140, "h": 40, "text": "Mulai"}, {"id": "n2", "type": "io", "x": 200, "y": 140, "w": 200, "h": 60, "text": "Masukkan panjang (p)"}, {"id": "n3", "type": "io", "x": 200, "y": 260, "w": 200, "h": 60, "text": "Masukkan lebar (l)"}, {"id": "n4", "type": "proses", "x": 230, "y": 380, "w": 140, "h": 60, "text": "luas = p × l"}, {"id": "n5", "type": "io", "x": 200, "y": 500, "w": 200, "h": 60, "text": "Tampilkan luas"}, {"id": "n6", "type": "mulai", "x": 230, "y": 620, "w": 140, "h": 40, "text": "Selesai"}], "edges": [{"id": "e1", "from": "n1", "fromPort": "b", "to": "n2", "toPort": "t", "label": ""}, {"id": "e2", "from": "n2", "fromPort": "b", "to": "n3", "toPort": "t", "label": ""}, {"id": "e3", "from": "n3", "fromPort": "b", "to": "n4", "toPort": "t", "label": ""}, {"id": "e4", "from": "n4", "fromPort": "b", "to": "n5", "toPort": "t", "label": ""}, {"id": "e5", "from": "n5", "fromPort": "b", "to": "n6", "toPort": "t", "label": ""}]}</script>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Percabangan (selection)</h2>
+          <p>Alur bercabang sesuai jawaban sebuah pertanyaan. Hanya salah satu cabang yang dikerjakan, lalu alur bertemu lagi.</p>
+          <figure class="bab-diagram"><img src="../assets/flowchart/pola-cabang.svg" alt="Flowchart percabangan: jika angka habis dibagi 2 tampilkan genap, jika tidak tampilkan ganjil, lalu Selesai." loading="lazy"><figcaption>Percabangan: bentuk Keputusan dengan dua jalan keluar, lalu bertemu di Selesai.</figcaption></figure>
+          <div class="bab-kode"><pre><code id="k2" data-bahasa="python">n = int(input(&quot;Angka: &quot;))
+if n % 2 == 0:
+    print(&quot;genap&quot;)
+else:
+    print(&quot;ganjil&quot;)</code></pre></div>
+          <button type="button" class="bab-coba" data-flow="#d-pola-cabang">▶ Coba di Editor Flowchart</button>
+<script type="application/json" id="d-pola-cabang">{"v": 1, "nodes": [{"id": "n1", "type": "mulai", "x": 240, "y": 40, "w": 140, "h": 40, "text": "Mulai"}, {"id": "n2", "type": "io", "x": 230, "y": 120, "w": 160, "h": 60, "text": "Masukkan angka n"}, {"id": "n3", "type": "keputusan", "x": 230, "y": 220, "w": 160, "h": 100, "text": "n habis dibagi 2?"}, {"id": "n4", "type": "io", "x": 30, "y": 380, "w": 160, "h": 60, "text": "Tampilkan: genap"}, {"id": "n5", "type": "io", "x": 430, "y": 380, "w": 160, "h": 60, "text": "Tampilkan: ganjil"}, {"id": "n6", "type": "mulai", "x": 240, "y": 500, "w": 140, "h": 40, "text": "Selesai"}], "edges": [{"id": "e1", "from": "n1", "fromPort": "b", "to": "n2", "toPort": "t", "label": ""}, {"id": "e2", "from": "n2", "fromPort": "b", "to": "n3", "toPort": "t", "label": ""}, {"id": "e3", "from": "n3", "fromPort": "l", "to": "n4", "toPort": "t", "label": "Ya"}, {"id": "e4", "from": "n3", "fromPort": "r", "to": "n5", "toPort": "t", "label": "Tidak"}, {"id": "e5", "from": "n4", "fromPort": "b", "to": "n6", "toPort": "l", "label": ""}, {"id": "e6", "from": "n5", "fromPort": "b", "to": "n6", "toPort": "r", "label": ""}]}</script>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Perulangan (loop)</h2>
+          <p>Sekumpulan langkah dikerjakan berulang selama syarat masih terpenuhi. Cirinya, ada panah yang <strong>kembali ke atas</strong> menuju bentuk Keputusan.</p>
+          <figure class="bab-diagram"><img src="../assets/flowchart/pola-ulang.svg" alt="Flowchart perulangan menampilkan angka 1 sampai 5: i bernilai 1, jika i kurang dari atau sama dengan 5 tampilkan i lalu tambah 1 dan kembali memeriksa, jika tidak Selesai." loading="lazy"><figcaption>Perulangan: setelah i bertambah, panah kembali ke pertanyaan i ≤ 5?.</figcaption></figure>
+          <div class="bab-kode"><pre><code id="k3" data-bahasa="python">i = 1
+while i &lt;= 5:
+    print(i)
+    i = i + 1</code></pre></div>
+          <button type="button" class="bab-coba" data-flow="#d-pola-ulang">▶ Coba di Editor Flowchart</button>
+<script type="application/json" id="d-pola-ulang">{"v": 1, "nodes": [{"id": "n1", "type": "mulai", "x": 230, "y": 40, "w": 140, "h": 40, "text": "Mulai"}, {"id": "n2", "type": "proses", "x": 230, "y": 120, "w": 140, "h": 60, "text": "i = 1"}, {"id": "n3", "type": "keputusan", "x": 220, "y": 220, "w": 160, "h": 100, "text": "i ≤ 5?"}, {"id": "n4", "type": "io", "x": 220, "y": 380, "w": 160, "h": 60, "text": "Tampilkan i"}, {"id": "n5", "type": "proses", "x": 230, "y": 500, "w": 140, "h": 60, "text": "i = i + 1"}, {"id": "n6", "type": "mulai", "x": 480, "y": 250, "w": 140, "h": 40, "text": "Selesai"}], "edges": [{"id": "e1", "from": "n1", "fromPort": "b", "to": "n2", "toPort": "t", "label": ""}, {"id": "e2", "from": "n2", "fromPort": "b", "to": "n3", "toPort": "t", "label": ""}, {"id": "e3", "from": "n3", "fromPort": "b", "to": "n4", "toPort": "t", "label": "Ya"}, {"id": "e4", "from": "n4", "fromPort": "b", "to": "n5", "toPort": "t", "label": ""}, {"id": "e5", "from": "n5", "fromPort": "l", "to": "n3", "toPort": "l", "label": ""}, {"id": "e6", "from": "n3", "fromPort": "r", "to": "n6", "toPort": "l", "label": "Tidak"}]}</script>
+          <div class="bab-info"><strong>Hati-hati:</strong> Perhatikan langkah &lt;code&gt;i = i + 1&lt;/code&gt;. Tanpa langkah itu, i tidak pernah berubah dan pertanyaan &lt;code&gt;i ≤ 5?&lt;/code&gt; selalu dijawab Ya, jadi perulangan tidak pernah berhenti. Ini kesalahan klasik pemula.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="2" data-penjelasan="Panah kembali menandakan loop.">
+  <p class="kuis-tanya">Pola yang ditandai panah kembali ke atas adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Urutan</span></label></li>
+    <li><label><input type="radio" value="1"><span>Percabangan</span></label></li>
+    <li><label><input type="radio" value="2"><span>Perulangan</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="1" data-penjelasan="Hanya satu cabang yang dipilih sesuai jawaban.">
+  <p class="kuis-tanya">Pada percabangan, berapa cabang yang dikerjakan dalam satu kali jalan?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Semua cabang</span></label></li>
+    <li><label><input type="radio" value="1"><span>Satu cabang</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tidak ada</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Nilai i tidak berubah sehingga syarat tidak pernah salah.">
+  <p class="kuis-tanya">Kalau langkah i = i + 1 dihapus dari perulangan, yang terjadi adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Perulangan berjalan selamanya</span></label></li>
+    <li><label><input type="radio" value="1"><span>Perulangan berhenti lebih cepat</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tidak ada bedanya</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="flow-04">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="flowchart-03-aturan.html">← Aturan menyusun flowchart yang benar</a><a href="flowchart-05-praktik.html">Praktik: dari soal ke flowchart →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

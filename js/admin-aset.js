@@ -103,7 +103,7 @@
       const r = await a.minta("/rest/v1/profil?select=admin&id=eq." + encodeURIComponent((a.pengguna() || {}).id || "") + "&limit=1");
       const p = r.ok && Array.isArray(r.data) ? r.data[0] : null;
       if (!p) { pesan("Akunmu belum bisa diperiksa. Muat ulang halaman ini.", true); return; }
-      if (p.admin !== true) { tamu("Khusus pengelola", "Akunmu tidak punya akses ke halaman ini.", ["Kembali", "peringkat.html"]); return; }
+      if (p.admin !== true) { tamu("Khusus pengelola", "Akunmu tidak punya akses ke halaman ini.", ["Kembali", "../index.html"]); return; }
     } catch (e) { pesan((e && e.message) || "Akunmu belum bisa diperiksa.", true); return; }
     pesan(""); $("tg-isi").hidden = false;
     try { baris = await ringkasan(); gambarTabel(); } catch (e) { pesan(e.message, true); }

@@ -34,7 +34,7 @@
     }
     el.status.textContent = "Masuk sebagai @" + p.username;
     el.detail.textContent = anggota === null ? "Kodemu tersimpan di akun ini."
-      : anggota ? "Anggota: halaman Peringkat terbuka untukmu." : "Halaman Peringkat terbuka setelah pengelola menyetujui akunmu.";
+      : anggota ? "Akunmu sudah disetujui sebagai anggota." : "Akunmu menunggu persetujuan pengelola.";
     tampilSinkron();
   }
 

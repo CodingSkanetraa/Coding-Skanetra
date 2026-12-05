@@ -68,8 +68,8 @@
     el.namaBuka.hidden = data === null;
     if (data && data.kelas) el.kelas.textContent = data.kelas;
     el.status.textContent = data === null ? "Akunmu aktif di perangkat ini."
-      : data.anggota ? "Anggota: halaman Peringkat terbuka untukmu."
-      : "Halaman Peringkat terbuka setelah pengelola menyetujui akunmu.";
+      : data.anggota ? "Akunmu sudah disetujui sebagai anggota."
+      : "Akunmu menunggu persetujuan pengelola.";
     tampilSinkron();
   }
 

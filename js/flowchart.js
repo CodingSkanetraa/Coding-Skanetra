@@ -38,6 +38,8 @@
   const jari = new Map();
   let pinch = null;
   let simpanTimer = null;
+  let modeContoh = false; // contoh dari materi: belum disimpan otomatis supaya diagram tersimpan milikmu tidak tertimpa
+  const KUNCI_CONTOH = "codingskanetra-contoh-flow";
 
   // ---------- Util ----------
   const kunci = (n) => JSON.stringify(n);
@@ -300,8 +302,10 @@
   }
   // Bila sebuah proyek di akun sedang terbuka, js/proyek.js yang menyimpannya (ke database); salinan di browser tidak diubah.
   const proyekAktif = () => document.documentElement.classList.contains("proyek-aktif");
+  function simpanEksplisit() { modeContoh = false; simpan(); }
   function jadwalSimpan() {
     if (proyekAktif()) return;
+    if (modeContoh) { pesan("Contoh dari materi, belum tersimpan. Tekan Simpan untuk menyimpannya."); return; }
     pesan("Menyimpan…");
     clearTimeout(simpanTimer);
     simpanTimer = setTimeout(simpan, 1000);
@@ -329,10 +333,21 @@
   function muat() {
     // Dibuka dari daftar proyek (?p= atau ?baru=): isinya datang dari proyek, jadi jangan tampilkan salinan browser dulu.
     const dariProyek = /[?&](p|baru)=/.test(location.search);
-    try {
-      const item = !dariProyek && window.CodeStorage && window.CodeStorage.read(KUNCI);
-      if (item) isiModel(item.data);
-    } catch (e) { /* mulai kosong */ }
+    // Contoh dari materi (?contoh=1): diagram dikirim lewat sessionStorage oleh js/materi-bab.js.
+    let contoh = null;
+    if (/[?&]contoh=1/.test(location.search)) {
+      try { contoh = JSON.parse(sessionStorage.getItem(KUNCI_CONTOH) || "null"); sessionStorage.removeItem(KUNCI_CONTOH); } catch (e) { contoh = null; }
+    }
+    if (contoh && isiModel(contoh)) {
+      modeContoh = true;
+      pesan("Contoh dari \"" + String(contoh.dari || "materi").slice(0, 60) + "\" dimuat. Belum tersimpan: tekan Simpan kalau mau menyimpannya.");
+      try { history.replaceState(null, "", location.pathname + "?bebas=1"); } catch (e) { /* abaikan */ }
+    } else {
+      try {
+        const item = !dariProyek && window.CodeStorage && window.CodeStorage.read(KUNCI);
+        if (item) isiModel(item.data);
+      } catch (e) { /* mulai kosong */ }
+    }
     setelOlahId();
     riwayat = [kunci(M)];
     posisiRiwayat = 0;
@@ -729,7 +744,7 @@
       case "pas": pas(); break;
       case "contoh": contoh(); break;
       case "baru": baru(); break;
-      case "simpan": simpan(); break;
+      case "simpan": simpanEksplisit(); break;
       case "png": ekspor("png"); break;
       case "svg": ekspor("svg"); break;
       default: break;
@@ -745,7 +760,7 @@
     if (ev.key === "Alt") altTahan = true;
     const ketik = /^(INPUT|TEXTAREA|SELECT)$/.test((ev.target && ev.target.tagName) || "");
     const ctrl = ev.ctrlKey || ev.metaKey;
-    if (ctrl && ev.key.toLowerCase() === "s") { ev.preventDefault(); simpan(); return; }
+    if (ctrl && ev.key.toLowerCase() === "s") { ev.preventDefault(); simpanEksplisit(); return; }
     if (ketik) return;
     if (ctrl && ev.key.toLowerCase() === "z") { ev.preventDefault(); if (ev.shiftKey) { if (posisiRiwayat < riwayat.length - 1) pulihkan(posisiRiwayat + 1); } else if (posisiRiwayat > 0) pulihkan(posisiRiwayat - 1); return; }
     if (ctrl && ev.key.toLowerCase() === "y") { ev.preventDefault(); if (posisiRiwayat < riwayat.length - 1) pulihkan(posisiRiwayat + 1); return; }
@@ -792,12 +807,23 @@
     tombolSimpan: document.querySelector('[data-aksi="simpan"]')
   };
   const mulai = () => {
-    terapkanView(); muat(); pesan("");
+    terapkanView(); muat();
     if (window.CodingSkanetraProyek) window.CodingSkanetraProyek.pasang(adapter);
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mulai);
   else mulai();
 
-  // Untuk pengujian.
-  window.CodingSkanetraFlowchart = { model: () => M, tambah, pas, ekspor };
+  // Membuat SVG (berlatar putih, seperti hasil unduhan) dari data diagram tanpa mengubah kanvas.
+  // Dipakai untuk menyiapkan gambar di materi. Mengembalikan { svg, model } (model sesudah tinggi bentuk disesuaikan).
+  function svgDari(data) {
+    const simpanM = M, simpanPilih = pilih;
+    try {
+      if (!isiModel(data)) return null;
+      M.nodes.forEach(sesuaikanTinggi);
+      const h = bangunEkspor();
+      return h ? { svg: '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(h.svg), model: { v: 1, nodes: M.nodes, edges: M.edges }, w: h.w, h: h.h } : null;
+    } finally { M = simpanM; pilih = simpanPilih; }
+  }
+  // Untuk pengujian dan penyiapan materi.
+  window.CodingSkanetraFlowchart = { model: () => M, tambah, pas, ekspor, svgDari };
 })();

@@ -145,7 +145,7 @@
     const id = new URLSearchParams(location.search).get("id") || "";
     if (!POLA_ID.test(id)) { tamu("Soal tidak ditemukan", "Pilih soal dari daftar tantangan.", ["Daftar tantangan", "tantangan.html"]); return; }
     try { await akun.siap; } catch (e) { /* lanjut sebagai tamu */ }
-    if (!akun.pengguna()) { tamu("Masuk untuk mengerjakan tantangan", "Poinmu tercatat di akunmu dan masuk ke peringkat.", ["Masuk", "login.html?next=tantangan"]); return; }
+    if (!akun.pengguna()) { tamu("Masuk untuk mengerjakan tantangan", "Poinmu tercatat di akunmu.", ["Masuk", "login.html?next=tantangan"]); return; }
 
     try {
       const prof = await akun.minta("/rest/v1/profil?select=anggota&id=eq." + encodeURIComponent((akun.pengguna() || {}).id || "") + "&limit=1");

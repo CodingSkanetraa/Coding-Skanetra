@@ -28,7 +28,7 @@
     el.judul.textContent = daftar ? "Buat akun" : "Masuk";
     el.sub.textContent = daftar
       ? "Pilih username dan password. Kodemu nanti tersimpan di akun ini."
-      : "Masuk untuk menyimpan kodemu di akun dan membuka halaman Peringkat.";
+      : "Masuk untuk menyimpan kodemu dan proyekmu di akun.";
     el.tombol.textContent = daftar ? "Daftar" : "Masuk";
     el.grup2.hidden = !daftar;
     el.hint.hidden = !daftar;
