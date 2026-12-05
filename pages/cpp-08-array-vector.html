@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 8: Array dan vector | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/cpp-08-array-vector.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 8: Array dan vector | CodingSkanetra">
+  <meta property="og:description" content="Simpan banyak nilai dengan array dan vector, dan ulangi isinya.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/cpp-08-array-vector.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Simpan banyak nilai dengan array dan vector, dan ulangi isinya."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="cpp-dasar.html" class="back-link">← Semua bab C++</a>
+        <p class="eyebrow">Jalur C++</p>
+        <h2>C++ Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="cpp-01-pengenalan.html" data-bab-id="cpp-01">1. Apa itu C++ dan program pertama</a>
+          <a href="cpp-02-variabel.html" data-bab-id="cpp-02">2. Variabel dan tipe data</a>
+          <a href="cpp-03-input-operator.html" data-bab-id="cpp-03">3. Input, output, dan operator</a>
+          <a href="cpp-04-string.html" data-bab-id="cpp-04">4. String</a>
+          <a href="cpp-05-kondisi.html" data-bab-id="cpp-05">5. Percabangan: if dan switch</a>
+          <a href="cpp-06-perulangan.html" data-bab-id="cpp-06">6. Perulangan</a>
+          <a href="cpp-07-fungsi.html" data-bab-id="cpp-07">7. Fungsi</a>
+          <a href="cpp-08-array-vector.html" class="sekarang" data-bab-id="cpp-08">8. Array dan vector</a>
+          <a href="cpp-09-struct-class.html" data-bab-id="cpp-09">9. Struct dan class</a>
+          <a href="cpp-10-stl.html" data-bab-id="cpp-10">10. Pustaka standar: sort, map, dan algoritma</a>
+          <a href="cpp-11-proyek.html" data-bab-id="cpp-11">11. Proyek mini: tebak angka dan data nilai</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur C++ · Bab 8 dari 11</p>
+          <h1>Array dan vector</h1>
+          <p>Simpan banyak nilai dengan array dan vector, dan ulangi isinya.</p>
+          <span class="lesson-badge">Menengah · 10 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Array</h2>
+          <p><strong>Array</strong> menyimpan banyak nilai bertipe sama dengan <strong>ukuran tetap</strong>. Indeks dimulai dari 0.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k1" data-bahasa="cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int nilai[5] = {80, 65, 90, 72, 85};
+
+    cout &lt;&lt; nilai[0] &lt;&lt; endl;     // 80
+    nilai[1] = 70;                // mengubah isi
+
+    int total = 0;
+    for (int i = 0; i &lt; 5; i++) {
+        total += nilai[i];
+    }
+    cout &lt;&lt; &quot;Rata-rata: &quot; &lt;&lt; total / 5.0 &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Bahaya:</strong> C++ <strong>tidak memeriksa</strong> batas array. Mengakses <code>nilai[10]</code> pada array berukuran 5 tidak error di kompilasi, tetapi menghasilkan perilaku tak terduga. Selalu jaga indeks tetap di dalam batas.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. vector: array yang bisa tumbuh</h2>
+          <p><code>vector</code> lebih fleksibel: ukurannya bisa bertambah dan berkurang. Butuh <code>#include &lt;vector&gt;</code>. Inilah pilihan utama dalam praktik.</p>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Fungsi</th><th>Efek</th></tr></thead><tbody><tr><td><code>v.push_back(x)</code></td><td>Tambah di akhir</td></tr><tr><td><code>v.pop_back()</code></td><td>Hapus yang terakhir</td></tr><tr><td><code>v.size()</code></td><td>Jumlah anggota</td></tr><tr><td><code>v.empty()</code></td><td>True bila kosong</td></tr><tr><td><code>v.clear()</code></td><td>Kosongkan</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k2" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    vector&lt;int&gt; angka = {5, 2, 9};
+    angka.push_back(7);
+    angka.push_back(1);
+
+    cout &lt;&lt; &quot;Jumlah: &quot; &lt;&lt; angka.size() &lt;&lt; endl;
+    cout &lt;&lt; &quot;Pertama: &quot; &lt;&lt; angka[0] &lt;&lt; endl;
+    cout &lt;&lt; &quot;Terakhir: &quot; &lt;&lt; angka.back() &lt;&lt; endl;
+
+    angka.pop_back();
+    cout &lt;&lt; &quot;Setelah pop_back: &quot; &lt;&lt; angka.size() &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Mengulang vector</h2>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k3" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    vector&lt;string&gt; buah = {&quot;apel&quot;, &quot;jeruk&quot;, &quot;mangga&quot;};
+
+    // for berbasis indeks
+    for (int i = 0; i &lt; (int)buah.size(); i++) {
+        cout &lt;&lt; i + 1 &lt;&lt; &quot;. &quot; &lt;&lt; buah[i] &lt;&lt; endl;
+    }
+
+    // range-based for: lebih ringkas
+    for (const string&amp; b : buah) {
+        cout &lt;&lt; &quot;Aku suka &quot; &lt;&lt; b &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+          <p>Contoh pola umum soal lomba: baca jumlah data <code>n</code>, lalu baca <code>n</code> bilangan ke dalam vector.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k4" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+
+int main() {
+    int n;
+    cin &gt;&gt; n;
+
+    vector&lt;int&gt; data(n);          // vector berisi n elemen
+    for (int i = 0; i &lt; n; i++) {
+        cin &gt;&gt; data[i];
+    }
+
+    int terbesar = data[0];
+    for (int x : data) {
+        if (x &gt; terbesar) terbesar = x;
+    }
+    cout &lt;&lt; &quot;Terbesar: &quot; &lt;&lt; terbesar &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k4">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Gunakan push_back untuk menambah.">
+  <p class="kuis-tanya">Keunggulan vector dibanding array biasa adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Ukurannya bisa bertambah</span></label></li>
+    <li><label><input type="radio" value="1"><span>Lebih cepat selalu</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tidak butuh tipe</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Jumlah elemen saat ini.">
+  <p class="kuis-tanya">`v.size()` bernilai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Jumlah anggota vector</span></label></li>
+    <li><label><input type="radio" value="1"><span>Indeks terakhir</span></label></li>
+    <li><label><input type="radio" value="2"><span>Ukuran memori</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Programmer harus menjaga sendiri.">
+  <p class="kuis-tanya">Mengakses indeks di luar batas array ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Tidak dicek, perilakunya tak terduga</span></label></li>
+    <li><label><input type="radio" value="1"><span>Selalu error kompilasi</span></label></li>
+    <li><label><input type="radio" value="2"><span>Otomatis menambah ukuran</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="cpp-08">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="cpp-07-fungsi.html">← Fungsi</a><a href="cpp-09-struct-class.html">Struct dan class →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

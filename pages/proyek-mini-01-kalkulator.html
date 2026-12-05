@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 1: Kalkulator mini | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/proyek-mini-01-kalkulator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 1: Kalkulator mini | CodingSkanetra">
+  <meta property="og:description" content="Bangun kalkulator bertahap: dari penjumlahan sederhana sampai pilihan operasi dan pengecekan error.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/proyek-mini-01-kalkulator.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Bangun kalkulator bertahap: dari penjumlahan sederhana sampai pilihan operasi dan pengecekan error."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="proyek-mini.html" class="back-link">← Semua bab Proyek Mini</a>
+        <p class="eyebrow">Jalur Proyek Mini</p>
+        <h2>Proyek Mini</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="proyek-mini-01-kalkulator.html" class="sekarang" data-bab-id="pm-01">1. Kalkulator mini</a>
+          <a href="proyek-mini-02-tebak-angka.html" data-bab-id="pm-02">2. Tebak angka</a>
+          <a href="proyek-mini-03-buku-nilai.html" data-bab-id="pm-03">3. Buku nilai</a>
+          <a href="proyek-mini-04-menu-utama.html" data-bab-id="pm-04">4. Menu utama: menggabungkan proyek</a>
+          <a href="proyek-mini-05-profil-interaktif.html" data-bab-id="pm-05">5. Halaman profil interaktif (HTML, CSS, JS)</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Proyek Mini · Bab 1 dari 5</p>
+          <h1>Kalkulator mini</h1>
+          <p>Bangun kalkulator bertahap: dari penjumlahan sederhana sampai pilihan operasi dan pengecekan error.</p>
+          <span class="lesson-badge">Menengah · 12 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Cara mengerjakan proyek</h2>
+          <ul><li>Baca tujuan tiap <strong>langkah</strong>, lalu <strong>ketik sendiri</strong> kodenya di editor. Menyalin tidak membuatmu cepat paham.</li><li>Jalankan setelah setiap langkah. Program kecil yang jalan lebih baik daripada program besar yang rusak.</li><li>Setelah itu ubah-ubah angka dan teksnya, dan perhatikan apa yang terjadi.</li><li>Kerjakan <strong>tantangan</strong> di akhir. Di situlah kamu benar-benar belajar.</li></ul>
+          <p>Proyek 1 ini memakai: <code>input()</code>, <code>float()</code>, <code>if</code>/<code>elif</code>/<code>else</code>, dan <code>try</code>/<code>except</code>.</p>
+          <div class="bab-info"><strong>Persiapan:</strong> Prasyarat: sudah mengerjakan jalur Python Dasar sampai bab percabangan.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Langkah 1: jumlahkan dua angka</h2>
+          <p>Mulai dari yang paling sederhana. Program meminta dua angka dan menampilkan jumlahnya. Kita pakai <code>float</code> agar angka desimal juga bisa.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k1" data-bahasa="python">print(&quot;=== Kalkulator Mini ===&quot;)
+a = float(input(&quot;Angka pertama: &quot;))
+b = float(input(&quot;Angka kedua: &quot;))
+print(&quot;Hasil:&quot;, a + b)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Langkah 2: pilih operasi</h2>
+          <p>Tambahkan pertanyaan operasi, dan pakai percabangan untuk memilih rumusnya. Perhatikan pembagian: membagi dengan nol menyebabkan error, jadi dicegah lebih dulu.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k2" data-bahasa="python">print(&quot;=== Kalkulator Mini ===&quot;)
+a = float(input(&quot;Angka pertama: &quot;))
+op = input(&quot;Operasi (+, -, *, /): &quot;)
+b = float(input(&quot;Angka kedua: &quot;))
+
+if op == &quot;+&quot;:
+    hasil = a + b
+elif op == &quot;-&quot;:
+    hasil = a - b
+elif op == &quot;*&quot;:
+    hasil = a * b
+elif op == &quot;/&quot;:
+    if b == 0:
+        hasil = &quot;tidak bisa dibagi nol&quot;
+    else:
+        hasil = a / b
+else:
+    hasil = &quot;operasi tidak dikenal&quot;
+
+print(&quot;Hasil:&quot;, hasil)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+          <p>Coba semua operasi, lalu coba pembagian dengan 0 dan operasi yang tidak ada (misalnya <code>x</code>).</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Langkah 3: tahan terhadap salah ketik</h2>
+          <p>Apa yang terjadi bila pengguna mengetik <code>abc</code> sebagai angka? Program mati dengan error. Perbaikannya: bungkus pembacaan angka dalam sebuah fungsi yang terus bertanya sampai isiannya benar, dan ulangi seluruh kalkulator sampai pengguna memilih berhenti.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k3" data-bahasa="python">def minta_angka(pertanyaan):
+    while True:
+        try:
+            return float(input(pertanyaan))
+        except ValueError:
+            print(&quot;Itu bukan angka. Coba lagi.&quot;)
+
+def hitung(a, op, b):
+    if op == &quot;+&quot;:
+        return a + b
+    elif op == &quot;-&quot;:
+        return a - b
+    elif op == &quot;*&quot;:
+        return a * b
+    elif op == &quot;/&quot;:
+        return &quot;tidak bisa dibagi nol&quot; if b == 0 else a / b
+    return &quot;operasi tidak dikenal&quot;
+
+print(&quot;=== Kalkulator Mini ===&quot;)
+while True:
+    a = minta_angka(&quot;Angka pertama: &quot;)
+    op = input(&quot;Operasi (+, -, *, /): &quot;)
+    b = minta_angka(&quot;Angka kedua: &quot;)
+    print(&quot;Hasil:&quot;, hitung(a, op, b))
+
+    lagi = input(&quot;Hitung lagi? (y/n): &quot;)
+    if lagi.lower() != &quot;y&quot;:
+        break
+
+print(&quot;Sampai jumpa!&quot;)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k3">▶ Buka kalkulator di editor</button>
+          <div class="bab-info"><strong>Pelajaran:</strong> Lihat bedanya: logika hitung dipisah dari urusan input. Fungsi <code>hitung</code> tidak peduli dari mana angkanya datang, sehingga mudah dipakai ulang di bab 4.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>5. Tantangan</h2>
+          <ul><li>Tambahkan operasi <code>**</code> (pangkat) dan <code>%</code> (sisa bagi).</li><li>Tampilkan hasil dibulatkan dua angka desimal dengan <code>round(hasil, 2)</code>.</li><li>Simpan riwayat hitungan dalam list, lalu tampilkan semuanya saat pengguna berhenti.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="ZeroDivisionError dicegah lebih dulu.">
+  <p class="kuis-tanya">Mengapa pembaginya dicek dulu sebelum membagi?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Membagi dengan nol menimbulkan error</span></label></li>
+    <li><label><input type="radio" value="1"><span>Agar hasil lebih cepat</span></label></li>
+    <li><label><input type="radio" value="2"><span>Agar hasil jadi bilangan bulat</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Return keluar dari perulangan bila berhasil.">
+  <p class="kuis-tanya">Fungsi `minta_angka` terus bertanya sampai benar berkat ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>while True dengan try-except</span></label></li>
+    <li><label><input type="radio" value="1"><span>range()</span></label></li>
+    <li><label><input type="radio" value="2"><span>import</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Satu fungsi satu tugas.">
+  <p class="kuis-tanya">Manfaat memisahkan `hitung` dari input adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Fungsinya mudah dipakai ulang dan diuji</span></label></li>
+    <li><label><input type="radio" value="1"><span>Program menjadi lebih pendek</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tidak ada manfaatnya</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="pm-01">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="proyek-mini.html">← Daftar bab</a><a href="proyek-mini-02-tebak-angka.html">Tebak angka →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

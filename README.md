@@ -23,7 +23,7 @@ Nama, logo, dan identitas resmi CodingSkanetra dikelola oleh organisasi.
 
 | Bagian | Keterangan |
 | --- | --- |
-| **Materi** | HTML, CSS, JavaScript, Python, dan C++ dasar, ditambah Proyek Mini (kalkulator, tebak angka, buku nilai), lengkap dengan kuis di akhir materi |
+| **Materi** | Jalur belajar per bab dengan contoh yang bisa dicoba di editor: HTML, CSS, Bootstrap, JavaScript, Python, C++, Flowchart, dan Proyek Mini, lengkap dengan kuis di tiap bab dan penanda bab selesai |
 | **Editor Web** | HTML + CSS + JS dengan pratinjau langsung, console, dan petunjuk kode (autocomplete) |
 | **Editor Python** | Python berjalan di browser (Pyodide), mendukung `input()`. Ada mode **Console** dan mode **Visual** (kanvas gambar, kura-kura, animasi, mouse, dan keyboard) |
 | **Editor C++** | Kompilasi dan jalankan C++ lewat layanan compiler online, mendukung `cin` |

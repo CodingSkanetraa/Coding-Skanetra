@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 1: Apa itu C++ dan program pertama | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/cpp-01-pengenalan.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 1: Apa itu C++ dan program pertama | CodingSkanetra">
+  <meta property="og:description" content="Kenali C++, pahami kerangka program, dan tampilkan teks dengan cout.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/cpp-01-pengenalan.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Kenali C++, pahami kerangka program, dan tampilkan teks dengan cout."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="cpp-dasar.html" class="back-link">← Semua bab C++</a>
+        <p class="eyebrow">Jalur C++</p>
+        <h2>C++ Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="cpp-01-pengenalan.html" class="sekarang" data-bab-id="cpp-01">1. Apa itu C++ dan program pertama</a>
+          <a href="cpp-02-variabel.html" data-bab-id="cpp-02">2. Variabel dan tipe data</a>
+          <a href="cpp-03-input-operator.html" data-bab-id="cpp-03">3. Input, output, dan operator</a>
+          <a href="cpp-04-string.html" data-bab-id="cpp-04">4. String</a>
+          <a href="cpp-05-kondisi.html" data-bab-id="cpp-05">5. Percabangan: if dan switch</a>
+          <a href="cpp-06-perulangan.html" data-bab-id="cpp-06">6. Perulangan</a>
+          <a href="cpp-07-fungsi.html" data-bab-id="cpp-07">7. Fungsi</a>
+          <a href="cpp-08-array-vector.html" data-bab-id="cpp-08">8. Array dan vector</a>
+          <a href="cpp-09-struct-class.html" data-bab-id="cpp-09">9. Struct dan class</a>
+          <a href="cpp-10-stl.html" data-bab-id="cpp-10">10. Pustaka standar: sort, map, dan algoritma</a>
+          <a href="cpp-11-proyek.html" data-bab-id="cpp-11">11. Proyek mini: tebak angka dan data nilai</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur C++ · Bab 1 dari 11</p>
+          <h1>Apa itu C++ dan program pertama</h1>
+          <p>Kenali C++, pahami kerangka program, dan tampilkan teks dengan cout.</p>
+          <span class="lesson-badge">Pemula · 8 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Kenalan dengan C++</h2>
+          <p>C++ adalah bahasa pemrograman yang <strong>cepat</strong> dan <strong>kuat</strong>. Dipakai untuk game, aplikasi desktop, perangkat tertanam, dan paling terkenal di dunia lomba pemrograman (OSN, KSN, olimpiade informatika) karena kecepatannya.</p>
+          <p>Beda dengan Python atau JavaScript, kode C++ harus <strong>dikompilasi</strong> dulu: sebuah program bernama *compiler* menerjemahkan kodemu menjadi program yang bisa jalan, dan ia akan menolak kodenya bila ada kesalahan penulisan. Di Editor C++ kita, kompilasi dan eksekusi dilakukan otomatis oleh layanan online saat kamu menekan Jalankan, jadi butuh koneksi internet dan kadang butuh beberapa detik.</p>
+          <div class="bab-info"><strong>Catatan:</strong> Karena memakai layanan online, bila muncul pesan layanan sibuk atau gagal tersambung, tunggu sebentar lalu jalankan lagi.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Kerangka program</h2>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k1" data-bahasa="cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; &quot;Halo, dunia!&quot; &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+          <ul><li><code>#include &lt;iostream&gt;</code> memanggil pustaka input-output. Tanpanya, <code>cout</code> tidak dikenal.</li><li><code>using namespace std;</code> membuat kita boleh menulis <code>cout</code> saja, bukan <code>std::cout</code>.</li><li><code>int main()</code> adalah <strong>titik awal</strong> program. Semua program C++ mulai dari sini.</li><li><code>{ }</code> membungkus isi blok. <code>return 0;</code> menandakan program selesai dengan baik.</li><li>Setiap perintah diakhiri <strong>titik koma</strong> <code>;</code>. Lupa titik koma adalah error paling umum bagi pemula.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. cout dan endl</h2>
+          <p><code>cout</code> menampilkan sesuatu ke layar. Operator <code>&lt;&lt;</code> menyambung beberapa bagian. <code>endl</code> pindah ke baris baru.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k2" data-bahasa="cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; &quot;Aku belajar C++&quot; &lt;&lt; endl;
+    cout &lt;&lt; &quot;2 + 3 = &quot; &lt;&lt; 2 + 3 &lt;&lt; endl;
+    cout &lt;&lt; &quot;Satu &quot; &lt;&lt; &quot;baris &quot; &lt;&lt; &quot;panjang&quot; &lt;&lt; endl;
+    cout &lt;&lt; &quot;Baris baru lain&quot; &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+          <p>Komentar satu baris diawali <code>//</code>, banyak baris di antara <code>/*</code> dan <code>*/</code>.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Membaca error kompilasi</h2>
+          <p>Bila kode salah, compiler menolak dan menampilkan pesan dengan nomor baris. Pesannya berbahasa Inggris, tetapi polanya mudah dikenali:</p>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Pesan</th><th>Biasanya berarti</th></tr></thead><tbody><tr><td><code>expected ';'</code></td><td>Lupa titik koma</td></tr><tr><td><code>was not declared in this scope</code></td><td>Nama variabel atau fungsi belum dibuat, atau salah ketik</td></tr><tr><td><code>expected '}'</code></td><td>Kurung kurawal belum ditutup</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k3" data-bahasa="cpp">#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; &quot;Coba hapus titik koma di bawah ini&quot; &lt;&lt; endl;
+    cout &lt;&lt; &quot;Lalu jalankan&quot; &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Tips:</strong> Perbaiki error dari yang paling atas. Satu kesalahan sering memicu banyak pesan sesudahnya.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="main adalah titik awal.">
+  <p class="kuis-tanya">Program C++ mulai dijalankan dari ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>int main()</span></label></li>
+    <li><label><input type="radio" value="1"><span>#include</span></label></li>
+    <li><label><input type="radio" value="2"><span>cout</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Berbeda dengan Python.">
+  <p class="kuis-tanya">Setiap perintah di C++ diakhiri ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Titik koma (;)</span></label></li>
+    <li><label><input type="radio" value="1"><span>Titik dua (:)</span></label></li>
+    <li><label><input type="radio" value="2"><span>Tidak perlu</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="end of line.">
+  <p class="kuis-tanya">Fungsi `endl` pada cout adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Pindah ke baris baru</span></label></li>
+    <li><label><input type="radio" value="1"><span>Menghapus layar</span></label></li>
+    <li><label><input type="radio" value="2"><span>Menutup program</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="cpp-01">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="cpp-dasar.html">← Daftar bab</a><a href="cpp-02-variabel.html">Variabel dan tipe data →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

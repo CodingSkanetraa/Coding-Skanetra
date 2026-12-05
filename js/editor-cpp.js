@@ -280,6 +280,21 @@ document.addEventListener("DOMContentLoaded", () => {
     if (restoredNote) status.textContent = restoredNote;
   }
 
+  // Contoh dari halaman materi ("Coba di editor"): dimuat tanpa menimpa kode tersimpan,
+  // kecuali kamu menekan Simpan sendiri.
+  try {
+    if (new URLSearchParams(location.search).get("contoh") === "1") {
+      const mentah = sessionStorage.getItem("codingskanetra-contoh-cpp");
+      sessionStorage.removeItem("codingskanetra-contoh-cpp");
+      const c = mentah ? JSON.parse(mentah) : null;
+      if (c && typeof c.kode === "string" && c.kode) {
+        setCode(c.kode, { quiet: true });
+        status.textContent = "Contoh dari materi" + (c.dari ? " \"" + c.dari + "\"" : "") + " dimuat. Kodemu yang tersimpan tidak berubah sampai kamu menekan Simpan.";
+        if (history.replaceState) history.replaceState(null, "", location.pathname + "?bebas=1");
+      }
+    }
+  } catch (e) { /* contoh tidak bisa dimuat: editor tetap terbuka seperti biasa */ }
+
   // Tombol Bagikan (js/editor-alat.js).
   if (window.CodingSkanetraAlat && saveButton) {
     window.CodingSkanetraAlat.daftar({

@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 3: Buku nilai | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/proyek-mini-03-buku-nilai.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 3: Buku nilai | CodingSkanetra">
+  <meta property="og:description" content="Simpan nama dan nilai siswa dalam list dan dictionary, lalu hitung statistik dan peringkatnya.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/proyek-mini-03-buku-nilai.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Simpan nama dan nilai siswa dalam list dan dictionary, lalu hitung statistik dan peringkatnya."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="proyek-mini.html" class="back-link">← Semua bab Proyek Mini</a>
+        <p class="eyebrow">Jalur Proyek Mini</p>
+        <h2>Proyek Mini</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="proyek-mini-01-kalkulator.html" data-bab-id="pm-01">1. Kalkulator mini</a>
+          <a href="proyek-mini-02-tebak-angka.html" data-bab-id="pm-02">2. Tebak angka</a>
+          <a href="proyek-mini-03-buku-nilai.html" class="sekarang" data-bab-id="pm-03">3. Buku nilai</a>
+          <a href="proyek-mini-04-menu-utama.html" data-bab-id="pm-04">4. Menu utama: menggabungkan proyek</a>
+          <a href="proyek-mini-05-profil-interaktif.html" data-bab-id="pm-05">5. Halaman profil interaktif (HTML, CSS, JS)</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Proyek Mini · Bab 3 dari 5</p>
+          <h1>Buku nilai</h1>
+          <p>Simpan nama dan nilai siswa dalam list dan dictionary, lalu hitung statistik dan peringkatnya.</p>
+          <span class="lesson-badge">Menengah · 12 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Tujuan</h2>
+          <p>Program menyimpan beberapa nilai, lalu menghitung nilai tertinggi, terendah, rata-rata, dan siapa yang lulus. Kamu berlatih: list, dictionary, <code>for</code>, fungsi bawaan <code>sum()</code>, <code>max()</code>, <code>min()</code>, dan <code>sorted()</code>.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Langkah 1: kumpulkan nilai</h2>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k1" data-bahasa="python">nilai = []
+jumlah = int(input(&quot;Berapa nilai yang mau dimasukkan? &quot;))
+
+for i in range(jumlah):
+    n = int(input(f&quot;Nilai ke-{i + 1}: &quot;))
+    nilai.append(n)
+
+rata = sum(nilai) / len(nilai)
+
+print(&quot;Tertinggi:&quot;, max(nilai))
+print(&quot;Terendah:&quot;, min(nilai))
+print(&quot;Rata-rata:&quot;, round(rata, 1))
+
+if rata &gt;= 75:
+    print(&quot;Kerja bagus, lulus!&quot;)
+else:
+    print(&quot;Ayo belajar lagi.&quot;)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+          <p><code>nilai.append(n)</code> menambahkan nilai ke akhir list. <code>round(rata, 1)</code> membulatkan sampai satu angka di belakang koma.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Langkah 2: simpan nama juga</h2>
+          <p>Nilai tanpa nama kurang berguna. Gunakan <strong>dictionary</strong> dengan nama sebagai kunci dan nilai sebagai isinya.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k2" data-bahasa="python">data = {}
+jumlah = int(input(&quot;Jumlah siswa: &quot;))
+
+for i in range(jumlah):
+    nama = input(f&quot;Nama siswa ke-{i + 1}: &quot;)
+    nilai = int(input(f&quot;Nilai {nama}: &quot;))
+    data[nama] = nilai
+
+print(&quot;--- Daftar nilai ---&quot;)
+for nama, nilai in data.items():
+    status = &quot;Lulus&quot; if nilai &gt;= 75 else &quot;Remedial&quot;
+    print(f&quot;{nama}: {nilai} ({status})&quot;)
+
+terbaik = max(data, key=data.get)       # kunci dengan nilai terbesar
+print(&quot;Nilai tertinggi:&quot;, terbaik, &quot;dengan&quot;, data[terbaik])</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k2">▶ Buka buku nilai di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Langkah 3: peringkat dan laporan rapi</h2>
+          <p><code>sorted()</code> bisa mengurutkan dictionary berdasarkan nilainya. Dan <code>f-string</code> bisa mengatur lebar kolom supaya tabelnya rata.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k3" data-bahasa="python">data = {&quot;Ani&quot;: 90, &quot;Budi&quot;: 72, &quot;Citra&quot;: 85, &quot;Dedi&quot;: 78}
+
+urut = sorted(data.items(), key=lambda p: p[1], reverse=True)
+
+print(f&quot;{&#x27;No&#x27;:&lt;4}{&#x27;Nama&#x27;:&lt;10}{&#x27;Nilai&#x27;:&gt;6}&quot;)
+print(&quot;-&quot; * 20)
+for no, (nama, nilai) in enumerate(urut, start=1):
+    print(f&quot;{no:&lt;4}{nama:&lt;10}{nilai:&gt;6}&quot;)
+
+rata = sum(data.values()) / len(data)
+print(&quot;-&quot; * 20)
+print(f&quot;Rata-rata kelas: {rata:.1f}&quot;)
+lulus = [n for n, v in data.items() if v &gt;= 75]
+print(&quot;Lulus:&quot;, &quot;, &quot;.join(lulus))</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Membaca kodenya:</strong> <code>&lt;</code> meratakan kiri, <code>&gt;</code> meratakan kanan, dan angka di sebelahnya adalah lebar kolom. <code>lambda p: p[1]</code> adalah fungsi mini yang mengambil nilai dari setiap pasangan.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>5. Tantangan</h2>
+          <ul><li>Tambahkan validasi: nilai harus 0 sampai 100.</li><li>Tampilkan jumlah siswa yang lulus dan persentasenya.</li><li>Berikan predikat A, B, C, D pada tiap siswa dengan fungsi <code>predikat(nilai)</code>.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Fungsi list untuk menambah di belakang.">
+  <p class="kuis-tanya">Untuk menambah nilai ke akhir list dipakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>append()</span></label></li>
+    <li><label><input type="radio" value="1"><span>push()</span></label></li>
+    <li><label><input type="radio" value="2"><span>add()</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Nama menjadi kunci pencarian.">
+  <p class="kuis-tanya">Dictionary cocok untuk pasangan nama dan nilai karena ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Isi diakses lewat kunci (nama)</span></label></li>
+    <li><label><input type="radio" value="1"><span>Lebih pendek</span></label></li>
+    <li><label><input type="radio" value="2"><span>Urutan tidak penting</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="reverse=True membalik urutan.">
+  <p class="kuis-tanya">`sorted(data.items(), key=..., reverse=True)` menghasilkan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Data terurut dari nilai terbesar</span></label></li>
+    <li><label><input type="radio" value="1"><span>Data terurut dari terkecil</span></label></li>
+    <li><label><input type="radio" value="2"><span>Dictionary baru</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="pm-03">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="proyek-mini-02-tebak-angka.html">← Tebak angka</a><a href="proyek-mini-04-menu-utama.html">Menu utama: menggabungkan proyek →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

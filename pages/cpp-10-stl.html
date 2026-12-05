@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 10: Pustaka standar: sort, map, dan algoritma | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/cpp-10-stl.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 10: Pustaka standar: sort, map, dan algoritma | CodingSkanetra">
+  <meta property="og:description" content="Gunakan alat siap pakai dari STL: sort, map, dan fungsi algoritma yang sering dipakai di soal lomba.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/cpp-10-stl.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Gunakan alat siap pakai dari STL: sort, map, dan fungsi algoritma yang sering dipakai di soal lomba."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="cpp-dasar.html" class="back-link">← Semua bab C++</a>
+        <p class="eyebrow">Jalur C++</p>
+        <h2>C++ Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="cpp-01-pengenalan.html" data-bab-id="cpp-01">1. Apa itu C++ dan program pertama</a>
+          <a href="cpp-02-variabel.html" data-bab-id="cpp-02">2. Variabel dan tipe data</a>
+          <a href="cpp-03-input-operator.html" data-bab-id="cpp-03">3. Input, output, dan operator</a>
+          <a href="cpp-04-string.html" data-bab-id="cpp-04">4. String</a>
+          <a href="cpp-05-kondisi.html" data-bab-id="cpp-05">5. Percabangan: if dan switch</a>
+          <a href="cpp-06-perulangan.html" data-bab-id="cpp-06">6. Perulangan</a>
+          <a href="cpp-07-fungsi.html" data-bab-id="cpp-07">7. Fungsi</a>
+          <a href="cpp-08-array-vector.html" data-bab-id="cpp-08">8. Array dan vector</a>
+          <a href="cpp-09-struct-class.html" data-bab-id="cpp-09">9. Struct dan class</a>
+          <a href="cpp-10-stl.html" class="sekarang" data-bab-id="cpp-10">10. Pustaka standar: sort, map, dan algoritma</a>
+          <a href="cpp-11-proyek.html" data-bab-id="cpp-11">11. Proyek mini: tebak angka dan data nilai</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur C++ · Bab 10 dari 11</p>
+          <h1>Pustaka standar: sort, map, dan algoritma</h1>
+          <p>Gunakan alat siap pakai dari STL: sort, map, dan fungsi algoritma yang sering dipakai di soal lomba.</p>
+          <span class="lesson-badge">Menengah · 10 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Mengurutkan dengan sort</h2>
+          <p>Pustaka <code>&lt;algorithm&gt;</code> menyediakan banyak fungsi siap pakai. <code>sort</code> mengurutkan vector dari kecil ke besar. Rentangnya ditulis dengan <code>begin()</code> sampai <code>end()</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k1" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+int main() {
+    vector&lt;int&gt; angka = {5, 2, 9, 1, 7};
+
+    sort(angka.begin(), angka.end());                  // naik
+    for (int x : angka) cout &lt;&lt; x &lt;&lt; &quot; &quot;;
+    cout &lt;&lt; endl;
+
+    sort(angka.begin(), angka.end(), greater&lt;int&gt;());  // turun
+    for (int x : angka) cout &lt;&lt; x &lt;&lt; &quot; &quot;;
+    cout &lt;&lt; endl;
+
+    cout &lt;&lt; &quot;Terbesar: &quot; &lt;&lt; *max_element(angka.begin(), angka.end()) &lt;&lt; endl;
+    cout &lt;&lt; &quot;Terkecil: &quot; &lt;&lt; *min_element(angka.begin(), angka.end()) &lt;&lt; endl;
+    reverse(angka.begin(), angka.end());
+    cout &lt;&lt; &quot;Setelah reverse, pertama: &quot; &lt;&lt; angka[0] &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. map: pasangan kunci dan nilai</h2>
+          <p><code>map</code> mirip dictionary di Python: menyimpan pasangan kunci dan nilai, <strong>otomatis terurut berdasarkan kunci</strong>. Butuh <code>#include &lt;map&gt;</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k2" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;map&gt;
+using namespace std;
+
+int main() {
+    map&lt;string, int&gt; stok;
+    stok[&quot;apel&quot;] = 10;
+    stok[&quot;jeruk&quot;] = 5;
+    stok[&quot;apel&quot;] += 3;          // mengubah nilai yang sudah ada
+
+    cout &lt;&lt; &quot;Apel: &quot; &lt;&lt; stok[&quot;apel&quot;] &lt;&lt; endl;
+
+    if (stok.count(&quot;mangga&quot;) == 0) {
+        cout &lt;&lt; &quot;Mangga belum ada&quot; &lt;&lt; endl;
+    }
+
+    for (auto p : stok) {
+        cout &lt;&lt; p.first &lt;&lt; &quot; = &quot; &lt;&lt; p.second &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+          <p><code>auto</code> membuat compiler menebak tipenya. <code>p.first</code> adalah kunci dan <code>p.second</code> adalah nilainya.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Menghitung kemunculan</h2>
+          <p>Pola yang sangat sering muncul: menghitung berapa kali setiap huruf atau angka muncul.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k3" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;map&gt;
+using namespace std;
+
+int main() {
+    string teks = &quot;banana&quot;;
+    map&lt;char, int&gt; hitung;
+
+    for (char c : teks) {
+        hitung[c]++;            // otomatis mulai dari 0
+    }
+
+    for (auto p : hitung) {
+        cout &lt;&lt; p.first &lt;&lt; &quot;: &quot; &lt;&lt; p.second &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Catatan:</strong> Dalam lomba, hemat waktu mengetik dengan <code>#include &lt;bits/stdc++.h&gt;</code>, yang memuat hampir semua pustaka standar sekaligus. Ini hanya jalan di compiler GCC dan tidak dianjurkan untuk proyek serius.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Tambahkan greater&lt;int&gt;() untuk terbalik.">
+  <p class="kuis-tanya">`sort(v.begin(), v.end())` mengurutkan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Dari kecil ke besar</span></label></li>
+    <li><label><input type="radio" value="1"><span>Dari besar ke kecil</span></label></li>
+    <li><label><input type="radio" value="2"><span>Secara acak</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Pasangan kunci dan nilai.">
+  <p class="kuis-tanya">`map` di C++ mirip dengan ... di Python</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>dictionary</span></label></li>
+    <li><label><input type="radio" value="1"><span>list</span></label></li>
+    <li><label><input type="radio" value="2"><span>tuple</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="second adalah nilainya.">
+  <p class="kuis-tanya">Pada loop `for (auto p : m)`, kunci diambil dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>p.first</span></label></li>
+    <li><label><input type="radio" value="1"><span>p.key</span></label></li>
+    <li><label><input type="radio" value="2"><span>p[0]</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="cpp-10">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="cpp-09-struct-class.html">← Struct dan class</a><a href="cpp-11-proyek.html">Proyek mini: tebak angka dan data nilai →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

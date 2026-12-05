@@ -52,6 +52,21 @@
     });
   }
 
+  // Kode Python / C++: "Coba di editor" mengirim kode ke editor Python atau C++.
+  function pasangCobaKode() {
+    document.querySelectorAll("[data-kode-editor]").forEach((tombol) => {
+      tombol.addEventListener("click", () => {
+        const sumber = document.querySelector(tombol.dataset.kode);
+        const kode = sumber ? sumber.textContent.replace(/\n$/, "") : "";
+        if (!kode) return;
+        const editor = tombol.dataset.kodeEditor === "cpp" ? "cpp" : "python";
+        const isi = { kode: kode, mode: tombol.dataset.mode || "console", dari: document.title.replace(/\s*\|.*$/, "") };
+        try { sessionStorage.setItem("codingskanetra-contoh-" + editor, JSON.stringify(isi)); } catch (e) { /* tetap buka editor */ }
+        location.href = "editor-" + editor + ".html?bebas=1&contoh=1";
+      });
+    });
+  }
+
   // ---------- Soal pemahaman ----------
   function pasangKuis() {
     document.querySelectorAll(".kuis").forEach((kotak, i) => {
@@ -123,6 +138,6 @@
     window.addEventListener("storage", gambar);
   }
 
-  function mulai() { pasangCoba(); pasangCobaFlow(); pasangKuis(); pasangSelesai(); pasangDaftar(); }
+  function mulai() { pasangCoba(); pasangCobaFlow(); pasangCobaKode(); pasangKuis(); pasangSelesai(); pasangDaftar(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mulai); else mulai();
 })();

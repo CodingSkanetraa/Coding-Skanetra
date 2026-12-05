@@ -10,9 +10,9 @@
 - [CSS Dasar](https://codingskanetra.vercel.app/pages/css-dasar.html): jalur 14 bab: selektor, warna, box model, flexbox, grid, responsif, animasi
 - [Bootstrap Dasar](https://codingskanetra.vercel.app/pages/bootstrap-dasar.html): jalur 4 bab: grid, utilitas, komponen, proyek mini
 - [JavaScript Dasar](https://codingskanetra.vercel.app/pages/javascript-dasar.html): jalur 14 bab: variabel, kondisi, perulangan, fungsi, array, objek, DOM, event, proyek daftar tugas
-- [Python Dasar](https://codingskanetra.vercel.app/pages/python-dasar.html): variabel, input-output, kondisi, perulangan, fungsi
-- [C++ Dasar](https://codingskanetra.vercel.app/pages/cpp-dasar.html): struktur program, tipe data, input-output, kondisi, perulangan, fungsi, array, vector
-- [Proyek Mini](https://codingskanetra.vercel.app/pages/proyek-mini.html): kalkulator, tebak angka, dan buku nilai dengan Python
+- [Python Dasar](https://codingskanetra.vercel.app/pages/python-dasar.html): jalur 12 bab: variabel, input, kondisi, perulangan, list, dictionary, fungsi, mode Visual, proyek mini
+- [C++ Dasar](https://codingskanetra.vercel.app/pages/cpp-dasar.html): jalur 11 bab: struktur program, input-output, kondisi, perulangan, fungsi, vector, class, STL, proyek mini
+- [Proyek Mini](https://codingskanetra.vercel.app/pages/proyek-mini.html): jalur 5 proyek bertahap: kalkulator, tebak angka, buku nilai, menu utama, profil interaktif
 - [Playground](https://codingskanetra.vercel.app/pages/playground.html): pilihan editor kode online
 - [Editor Web](https://codingskanetra.vercel.app/pages/editor-html.html): HTML, CSS, dan JavaScript dengan pratinjau langsung
 - [Editor Python](https://codingskanetra.vercel.app/pages/editor-python.html): menjalankan Python di browser

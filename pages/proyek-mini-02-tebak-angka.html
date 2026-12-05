@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 2: Tebak angka | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/proyek-mini-02-tebak-angka.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 2: Tebak angka | CodingSkanetra">
+  <meta property="og:description" content="Buat permainan tebak angka: dari versi dasar sampai batas kesempatan dan pengulangan permainan.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/proyek-mini-02-tebak-angka.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Buat permainan tebak angka: dari versi dasar sampai batas kesempatan dan pengulangan permainan."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="proyek-mini.html" class="back-link">← Semua bab Proyek Mini</a>
+        <p class="eyebrow">Jalur Proyek Mini</p>
+        <h2>Proyek Mini</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="proyek-mini-01-kalkulator.html" data-bab-id="pm-01">1. Kalkulator mini</a>
+          <a href="proyek-mini-02-tebak-angka.html" class="sekarang" data-bab-id="pm-02">2. Tebak angka</a>
+          <a href="proyek-mini-03-buku-nilai.html" data-bab-id="pm-03">3. Buku nilai</a>
+          <a href="proyek-mini-04-menu-utama.html" data-bab-id="pm-04">4. Menu utama: menggabungkan proyek</a>
+          <a href="proyek-mini-05-profil-interaktif.html" data-bab-id="pm-05">5. Halaman profil interaktif (HTML, CSS, JS)</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Proyek Mini · Bab 2 dari 5</p>
+          <h1>Tebak angka</h1>
+          <p>Buat permainan tebak angka: dari versi dasar sampai batas kesempatan dan pengulangan permainan.</p>
+          <span class="lesson-badge">Menengah · 12 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Tujuan</h2>
+          <p>Komputer memilih angka rahasia dan pemain menebak sampai benar. Kamu berlatih: <code>import random</code>, perulangan <code>while</code>, variabel penghitung, dan kondisi.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Langkah 1: versi dasar</h2>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k1" data-bahasa="python">import random
+
+rahasia = random.randint(1, 20)
+tebakan = 0
+percobaan = 0
+
+print(&quot;Aku memilih angka antara 1 sampai 20. Coba tebak!&quot;)
+
+while tebakan != rahasia:
+    tebakan = int(input(&quot;Tebakanmu: &quot;))
+    percobaan += 1
+    if tebakan &lt; rahasia:
+        print(&quot;Terlalu kecil&quot;)
+    elif tebakan &gt; rahasia:
+        print(&quot;Terlalu besar&quot;)
+
+print(&quot;Benar! Kamu berhasil dalam&quot;, percobaan, &quot;percobaan.&quot;)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+          <p><code>random.randint(1, 20)</code> memilih angka acak dari 1 sampai 20, <strong>batas atas ikut terhitung</strong>. Perulangan <code>while</code> berjalan selama tebakan masih berbeda dari angka rahasia, dan <code>percobaan += 1</code> menghitung jumlah tebakan.</p>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Langkah 2: batasi kesempatan</h2>
+          <p>Permainan jadi menegangkan bila kesempatannya terbatas. Kita beralih ke <code>for</code> karena jumlah putaran maksimal sudah pasti, dan pakai <code>break</code> bila pemain berhasil menebak.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k2" data-bahasa="python">import random
+
+rahasia = random.randint(1, 20)
+KESEMPATAN = 5
+menang = False
+
+print(f&quot;Tebak angka 1 sampai 20. Kamu punya {KESEMPATAN} kesempatan.&quot;)
+
+for percobaan in range(1, KESEMPATAN + 1):
+    tebakan = int(input(f&quot;Tebakan ke-{percobaan}: &quot;))
+    if tebakan == rahasia:
+        menang = True
+        break
+    elif tebakan &lt; rahasia:
+        print(&quot;Terlalu kecil&quot;)
+    else:
+        print(&quot;Terlalu besar&quot;)
+
+if menang:
+    print(f&quot;Hebat! Kamu menang pada tebakan ke-{percobaan}.&quot;)
+else:
+    print(f&quot;Kesempatan habis. Angkanya adalah {rahasia}.&quot;)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k2">▶ Buka tebak angka di editor</button>
+          <div class="bab-info"><strong>Kebiasaan baik:</strong> Nama <code>KESEMPATAN</code> ditulis huruf besar semua sebagai kebiasaan untuk nilai tetap (konstanta). Mengubah aturan permainan cukup mengubah satu angka di satu tempat.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Langkah 3: tahan salah ketik dan main lagi</h2>
+          <p>Gunakan teknik dari bab Modul dan Error: tangani teks yang bukan angka, lalu bungkus permainan dalam fungsi agar bisa diulang.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k3" data-bahasa="python">import random
+
+def baca_angka(pesan):
+    while True:
+        try:
+            return int(input(pesan))
+        except ValueError:
+            print(&quot;Ketik angka bulat saja.&quot;)
+
+def main_sekali():
+    rahasia = random.randint(1, 20)
+    for percobaan in range(1, 6):
+        tebakan = baca_angka(f&quot;Tebakan ke-{percobaan}: &quot;)
+        if tebakan == rahasia:
+            print(&quot;Benar!&quot;)
+            return percobaan
+        print(&quot;Terlalu kecil&quot; if tebakan &lt; rahasia else &quot;Terlalu besar&quot;)
+    print(&quot;Kesempatan habis. Angkanya&quot;, rahasia)
+    return None
+
+terbaik = None
+while True:
+    hasil = main_sekali()
+    if hasil is not None and (terbaik is None or hasil &lt; terbaik):
+        terbaik = hasil
+    if terbaik is not None:
+        print(&quot;Rekor terbaik:&quot;, terbaik, &quot;tebakan&quot;)
+    if input(&quot;Main lagi? (y/n): &quot;).lower() != &quot;y&quot;:
+        break</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>5. Tantangan</h2>
+          <ul><li>Ubah jangkauan angka menjadi 1 sampai 100 dan tambahkan kesempatan yang sesuai. Berapa kesempatan minimal yang adil? (Petunjuk: pikirkan pencarian biner.)</li><li>Beri petunjuk 'panas' atau 'dingin' berdasarkan selisih tebakan dengan angka rahasia.</li><li>Tambahkan tingkat kesulitan: mudah, sedang, sulit, yang mengubah jangkauan dan kesempatan.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Batas atas ikut terhitung pada randint.">
+  <p class="kuis-tanya">`random.randint(1, 20)` menghasilkan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Angka 1 sampai 20, termasuk 20</span></label></li>
+    <li><label><input type="radio" value="1"><span>Angka 1 sampai 19</span></label></li>
+    <li><label><input type="radio" value="2"><span>Angka 0 sampai 20</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="for range cocok untuk jumlah ulangan tertentu.">
+  <p class="kuis-tanya">Mengapa langkah 2 memakai `for` dan bukan `while`?</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Jumlah putaran maksimal sudah pasti</span></label></li>
+    <li><label><input type="radio" value="1"><span>for lebih cepat</span></label></li>
+    <li><label><input type="radio" value="2"><span>while tidak boleh dipakai</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Tidak perlu menunggu kesempatan habis.">
+  <p class="kuis-tanya">`break` pada permainan berguna untuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Keluar dari perulangan saat tebakan benar</span></label></li>
+    <li><label><input type="radio" value="1"><span>Menghapus angka rahasia</span></label></li>
+    <li><label><input type="radio" value="2"><span>Mengulang permainan</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="pm-02">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="proyek-mini-01-kalkulator.html">← Kalkulator mini</a><a href="proyek-mini-03-buku-nilai.html">Buku nilai →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

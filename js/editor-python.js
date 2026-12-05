@@ -643,6 +643,22 @@ animasi(jalan)`
     if (restoredNote) status.textContent = restoredNote;
   }
 
+  // Contoh dari halaman materi ("Coba di editor"): dimuat tanpa menimpa kode tersimpan,
+  // kecuali kamu menekan Simpan sendiri.
+  try {
+    if (new URLSearchParams(location.search).get("contoh") === "1") {
+      const mentah = sessionStorage.getItem("codingskanetra-contoh-python");
+      sessionStorage.removeItem("codingskanetra-contoh-python");
+      const c = mentah ? JSON.parse(mentah) : null;
+      if (c && typeof c.kode === "string" && c.kode) {
+        setOutputMode(c.mode === "visual" ? "visual" : "console");
+        setCode(c.kode, { quiet: true });
+        status.textContent = "Contoh dari materi" + (c.dari ? " \"" + c.dari + "\"" : "") + " dimuat. Kodemu yang tersimpan tidak berubah sampai kamu menekan Simpan.";
+        if (history.replaceState) history.replaceState(null, "", location.pathname + "?bebas=1");
+      }
+    }
+  } catch (e) { /* contoh tidak bisa dimuat: editor tetap terbuka seperti biasa */ }
+
   // Tombol Bagikan (js/editor-alat.js).
   if (window.CodingSkanetraAlat && saveButton) {
     window.CodingSkanetraAlat.daftar({

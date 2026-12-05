@@ -3,6 +3,17 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.40.0] - 2026-12-06
+
+### Ditambahkan
+- Jalur materi Python Dasar (12 bab, termasuk bab mode Visual), C++ Dasar (11 bab, sampai class dan STL), dan Proyek Mini (5 proyek bertahap: kalkulator, tebak angka, buku nilai, menu utama, profil interaktif HTML+CSS+JS). Tiap bab punya contoh dengan tombol "Coba di editor", 3 soal, dan penanda selesai.
+- "Coba di editor" kini juga bisa membuka Editor Python (mode Console atau Visual) dan Editor C++ dengan contoh dari materi. Kode tersimpanmu tidak tertimpa sampai kamu menekan Simpan.
+
+### Diubah
+- Beranda: daftar "Materi tersedia" memakai nama bahasa saja (HTML, CSS, Bootstrap, JavaScript, Python, C++, Flowchart, Proyek Mini) beserta jumlah bab, dan kini memuat Bootstrap dan Flowchart.
+- Kartu Python, C++, dan Proyek Mini di halaman Materi menjadi "Mulai jalur ...". Sitemap, llms.txt, dan README diperbarui.
+- `materi-bab.js` v4, `editor-python.js` v12, `editor-cpp.js` v12.
+
 ## [5.39.0] - 2026-12-05
 
 ### Ditambahkan

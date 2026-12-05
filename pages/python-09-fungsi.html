@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 9: Fungsi | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/python-09-fungsi.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 9: Fungsi | CodingSkanetra">
+  <meta property="og:description" content="Bungkus kode yang dipakai berulang menjadi fungsi dengan parameter dan return.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/python-09-fungsi.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Bungkus kode yang dipakai berulang menjadi fungsi dengan parameter dan return."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="python-dasar.html" class="back-link">← Semua bab Python</a>
+        <p class="eyebrow">Jalur Python</p>
+        <h2>Python Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="python-01-pengenalan.html" data-bab-id="py-01">1. Apa itu Python dan print()</a>
+          <a href="python-02-variabel.html" data-bab-id="py-02">2. Variabel dan tipe data</a>
+          <a href="python-03-input-operator.html" data-bab-id="py-03">3. Input dan operator</a>
+          <a href="python-04-string.html" data-bab-id="py-04">4. String: mengolah teks</a>
+          <a href="python-05-kondisi.html" data-bab-id="py-05">5. Percabangan: if, elif, else</a>
+          <a href="python-06-perulangan.html" data-bab-id="py-06">6. Perulangan: for dan while</a>
+          <a href="python-07-list.html" data-bab-id="py-07">7. List</a>
+          <a href="python-08-dict.html" data-bab-id="py-08">8. Dictionary, tuple, dan set</a>
+          <a href="python-09-fungsi.html" class="sekarang" data-bab-id="py-09">9. Fungsi</a>
+          <a href="python-10-modul-error.html" data-bab-id="py-10">10. Modul dan penanganan error</a>
+          <a href="python-11-visual.html" data-bab-id="py-11">11. Mode Visual: menggambar dengan kode</a>
+          <a href="python-12-proyek.html" data-bab-id="py-12">12. Proyek mini: kuis dan penghitung nilai</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Python · Bab 9 dari 12</p>
+          <h1>Fungsi</h1>
+          <p>Bungkus kode yang dipakai berulang menjadi fungsi dengan parameter dan return.</p>
+          <span class="lesson-badge">Menengah · 9 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Fungsi itu resep</h2>
+          <p><strong>Fungsi</strong> adalah blok kode bernama yang bisa dipakai berulang. Dibuat dengan <code>def</code>, diakhiri titik dua, dan isinya menjorok. Fungsi baru berjalan saat <strong>dipanggil</strong>.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k1" data-bahasa="python">def sapa():
+    print(&quot;Halo, selamat datang!&quot;)
+
+sapa()
+sapa()</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Parameter dan return</h2>
+          <p><strong>Parameter</strong> adalah masukan fungsi. <code>return</code> mengirim hasil kembali ke pemanggil dan menghentikan fungsi.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k2" data-bahasa="python">def sapa(nama):
+    print(&quot;Halo,&quot;, nama)
+
+sapa(&quot;Ani&quot;)
+sapa(&quot;Budi&quot;)
+
+def tambah(a, b):
+    return a + b
+
+hasil = tambah(5, 3)
+print(hasil)
+print(tambah(10, 20) * 2)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Catatan:</strong> Fungsi tanpa <code>return</code> menghasilkan <code>None</code> (tidak ada nilai).</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Nilai bawaan dan argumen bernama</h2>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k3" data-bahasa="python">def sapa(nama, sapaan=&quot;Halo&quot;):
+    return f&quot;{sapaan}, {nama}!&quot;
+
+print(sapa(&quot;Ani&quot;))                   # pakai nilai bawaan
+print(sapa(&quot;Budi&quot;, &quot;Selamat pagi&quot;))
+print(sapa(sapaan=&quot;Hai&quot;, nama=&quot;Citra&quot;))   # urutan bebas bila diberi nama
+
+def rata_rata(daftar):
+    return sum(daftar) / len(daftar)
+
+print(rata_rata([80, 70, 90]))</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Lingkup variabel</h2>
+          <p>Variabel yang dibuat di dalam fungsi hanya hidup di dalam fungsi itu (<strong>lokal</strong>). Fungsi bisa membaca variabel di luarnya, tetapi sebaiknya kirim data lewat parameter agar kode mudah dilacak.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k4" data-bahasa="python">sekolah = &quot;SMKN Situraja&quot;     # global
+
+def cetak():
+    pesan = &quot;Selamat datang di &quot; + sekolah    # pesan itu lokal
+    print(pesan)
+
+cetak()
+# print(pesan)   # error: pesan tidak dikenal di luar fungsi</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k4">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="function milik JavaScript.">
+  <p class="kuis-tanya">Kata kunci untuk membuat fungsi adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>def</span></label></li>
+    <li><label><input type="radio" value="1"><span>function</span></label></li>
+    <li><label><input type="radio" value="2"><span>func</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Berbeda dengan print yang hanya menampilkan.">
+  <p class="kuis-tanya">`return` berfungsi untuk ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Mengirim hasil keluar dari fungsi</span></label></li>
+    <li><label><input type="radio" value="1"><span>Mengulang fungsi</span></label></li>
+    <li><label><input type="radio" value="2"><span>Mencetak ke layar</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="x wajib diisi, y punya nilai bawaan.">
+  <p class="kuis-tanya">Fungsi `def f(x, y=2)` dapat dipanggil dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>f(5)</span></label></li>
+    <li><label><input type="radio" value="1"><span>f()</span></label></li>
+    <li><label><input type="radio" value="2"><span>f(y=2)</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="py-09">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="python-08-dict.html">← Dictionary, tuple, dan set</a><a href="python-10-modul-error.html">Modul dan penanganan error →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 4: String | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/cpp-04-string.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 4: String | CodingSkanetra">
+  <meta property="og:description" content="Olah teks dengan length, indeks, substr, find, dan penyambungan.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/cpp-04-string.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Olah teks dengan length, indeks, substr, find, dan penyambungan."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="cpp-dasar.html" class="back-link">← Semua bab C++</a>
+        <p class="eyebrow">Jalur C++</p>
+        <h2>C++ Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="cpp-01-pengenalan.html" data-bab-id="cpp-01">1. Apa itu C++ dan program pertama</a>
+          <a href="cpp-02-variabel.html" data-bab-id="cpp-02">2. Variabel dan tipe data</a>
+          <a href="cpp-03-input-operator.html" data-bab-id="cpp-03">3. Input, output, dan operator</a>
+          <a href="cpp-04-string.html" class="sekarang" data-bab-id="cpp-04">4. String</a>
+          <a href="cpp-05-kondisi.html" data-bab-id="cpp-05">5. Percabangan: if dan switch</a>
+          <a href="cpp-06-perulangan.html" data-bab-id="cpp-06">6. Perulangan</a>
+          <a href="cpp-07-fungsi.html" data-bab-id="cpp-07">7. Fungsi</a>
+          <a href="cpp-08-array-vector.html" data-bab-id="cpp-08">8. Array dan vector</a>
+          <a href="cpp-09-struct-class.html" data-bab-id="cpp-09">9. Struct dan class</a>
+          <a href="cpp-10-stl.html" data-bab-id="cpp-10">10. Pustaka standar: sort, map, dan algoritma</a>
+          <a href="cpp-11-proyek.html" data-bab-id="cpp-11">11. Proyek mini: tebak angka dan data nilai</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur C++ · Bab 4 dari 11</p>
+          <h1>String</h1>
+          <p>Olah teks dengan length, indeks, substr, find, dan penyambungan.</p>
+          <span class="lesson-badge">Pemula · 8 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Dasar string</h2>
+          <p><code>string</code> bukan tipe dasar, tetapi sangat nyaman dipakai. Teks bisa disambung dengan <code>+</code>, dan karakternya diakses lewat indeks (mulai dari <strong>0</strong>) memakai <code>[ ]</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k1" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string kata = &quot;Python&quot;;
+    cout &lt;&lt; kata.length() &lt;&lt; endl;   // 6 (juga bisa size())
+    cout &lt;&lt; kata[0] &lt;&lt; endl;         // P
+    cout &lt;&lt; kata[5] &lt;&lt; endl;         // n
+
+    string depan = &quot;Belajar &quot;;
+    string gabung = depan + &quot;C++&quot;;
+    cout &lt;&lt; gabung &lt;&lt; endl;
+
+    kata[0] = &#x27;J&#x27;;                   // string di C++ boleh diubah per huruf
+    cout &lt;&lt; kata &lt;&lt; endl;            // Jython
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Fungsi-fungsi string</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Fungsi</th><th>Efek</th></tr></thead><tbody><tr><td><code>s.length()</code></td><td>Jumlah karakter</td></tr><tr><td><code>s.substr(awal, panjang)</code></td><td>Mengambil potongan</td></tr><tr><td><code>s.find("x")</code></td><td>Posisi pertama x, atau <code>string::npos</code> bila tidak ada</td></tr><tr><td><code>s.empty()</code></td><td>True bila kosong</td></tr><tr><td><code>s.append("x")</code></td><td>Menambah di belakang</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k2" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string kalimat = &quot;Belajar C++ itu seru&quot;;
+
+    cout &lt;&lt; kalimat.substr(0, 7) &lt;&lt; endl;      // Belajar
+    cout &lt;&lt; kalimat.substr(8) &lt;&lt; endl;         // C++ itu seru
+
+    size_t pos = kalimat.find(&quot;itu&quot;);
+    if (pos != string::npos) {
+        cout &lt;&lt; &quot;Kata itu ada di posisi &quot; &lt;&lt; pos &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; &quot;Tidak ditemukan&quot; &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Mengulang huruf dalam string</h2>
+          <div class="bab-pasang"><span class="bab-tag">C++</span><div class="bab-kode"><pre><code id="k3" data-bahasa="cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+
+int main() {
+    string kata = &quot;Skanetra&quot;;
+    int vokal = 0;
+
+    for (char c : kata) {
+        if (c == &#x27;a&#x27; || c == &#x27;i&#x27; || c == &#x27;u&#x27; || c == &#x27;e&#x27; || c == &#x27;o&#x27;) {
+            vokal++;
+        }
+    }
+    cout &lt;&lt; &quot;Jumlah vokal huruf kecil: &quot; &lt;&lt; vokal &lt;&lt; endl;
+
+    // membalik string dengan perulangan dari belakang
+    for (int i = kata.length() - 1; i &gt;= 0; i--) {
+        cout &lt;&lt; kata[i];
+    }
+    cout &lt;&lt; endl;
+    return 0;
+}</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="cpp" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Fakta unik:</strong> Sebuah <code>char</code> sebenarnya adalah angka (kode ASCII). Karena itu perbandingan huruf seperti <code>c == 'a'</code> dan <code>c &gt;= 'a'</code> bisa dilakukan.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Dimulai dari nol, seperti bahasa lain.">
+  <p class="kuis-tanya">Indeks karakter pertama string adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>0</span></label></li>
+    <li><label><input type="radio" value="1"><span>1</span></label></li>
+    <li><label><input type="radio" value="2"><span>-1</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Parameter: posisi awal dan panjang.">
+  <p class="kuis-tanya">`s.substr(0, 3)` mengambil ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>3 karakter dari awal</span></label></li>
+    <li><label><input type="radio" value="1"><span>Karakter ke-3 saja</span></label></li>
+    <li><label><input type="radio" value="2"><span>Seluruh string</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Bandingkan dengan string::npos.">
+  <p class="kuis-tanya">Jika `find` tidak menemukan, hasilnya ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>string::npos</span></label></li>
+    <li><label><input type="radio" value="1"><span>0</span></label></li>
+    <li><label><input type="radio" value="2"><span>-1 selalu</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="cpp-04">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="cpp-03-input-operator.html">← Input, output, dan operator</a><a href="cpp-05-kondisi.html">Percabangan: if dan switch →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

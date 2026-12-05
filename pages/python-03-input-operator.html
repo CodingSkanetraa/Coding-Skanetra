@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 3: Input dan operator | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/python-03-input-operator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 3: Input dan operator | CodingSkanetra">
+  <meta property="og:description" content="Minta masukan dari pengguna dengan input() dan hitung dengan operator.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/python-03-input-operator.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Minta masukan dari pengguna dengan input() dan hitung dengan operator."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="python-dasar.html" class="back-link">← Semua bab Python</a>
+        <p class="eyebrow">Jalur Python</p>
+        <h2>Python Dasar</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="python-01-pengenalan.html" data-bab-id="py-01">1. Apa itu Python dan print()</a>
+          <a href="python-02-variabel.html" data-bab-id="py-02">2. Variabel dan tipe data</a>
+          <a href="python-03-input-operator.html" class="sekarang" data-bab-id="py-03">3. Input dan operator</a>
+          <a href="python-04-string.html" data-bab-id="py-04">4. String: mengolah teks</a>
+          <a href="python-05-kondisi.html" data-bab-id="py-05">5. Percabangan: if, elif, else</a>
+          <a href="python-06-perulangan.html" data-bab-id="py-06">6. Perulangan: for dan while</a>
+          <a href="python-07-list.html" data-bab-id="py-07">7. List</a>
+          <a href="python-08-dict.html" data-bab-id="py-08">8. Dictionary, tuple, dan set</a>
+          <a href="python-09-fungsi.html" data-bab-id="py-09">9. Fungsi</a>
+          <a href="python-10-modul-error.html" data-bab-id="py-10">10. Modul dan penanganan error</a>
+          <a href="python-11-visual.html" data-bab-id="py-11">11. Mode Visual: menggambar dengan kode</a>
+          <a href="python-12-proyek.html" data-bab-id="py-12">12. Proyek mini: kuis dan penghitung nilai</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Python · Bab 3 dari 12</p>
+          <h1>Input dan operator</h1>
+          <p>Minta masukan dari pengguna dengan input() dan hitung dengan operator.</p>
+          <span class="lesson-badge">Pemula · 9 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. input(): bertanya pada pengguna</h2>
+          <p><code>input()</code> menampilkan pertanyaan dan menunggu pengguna mengetik. Hasilnya <strong>selalu berupa teks</strong>. Kalau butuh angka, ubah dengan <code>int()</code> atau <code>float()</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k1" data-bahasa="python">nama = input(&quot;Siapa namamu? &quot;)
+print(&quot;Halo, &quot; + nama + &quot;!&quot;)
+
+umur = int(input(&quot;Berapa umurmu? &quot;))
+print(&quot;Tahun depan umurmu&quot;, umur + 1)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k1">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Cara pakai:</strong> Saat dijalankan di editor, kolom ketik muncul di output. Ketik jawabanmu lalu tekan Enter untuk lanjut.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Operator aritmatika</h2>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Operator</th><th>Arti</th><th>Contoh</th><th>Hasil</th></tr></thead><tbody><tr><td><code>+</code></td><td>Tambah</td><td><code>7 + 2</code></td><td>9</td></tr><tr><td><code>-</code></td><td>Kurang</td><td><code>7 - 2</code></td><td>5</td></tr><tr><td><code>*</code></td><td>Kali</td><td><code>7 * 2</code></td><td>14</td></tr><tr><td><code>/</code></td><td>Bagi (hasil desimal)</td><td><code>7 / 2</code></td><td>3.5</td></tr><tr><td><code>//</code></td><td>Bagi, dibulatkan ke bawah</td><td><code>7 // 2</code></td><td>3</td></tr><tr><td><code>%</code></td><td>Sisa bagi</td><td><code>7 % 2</code></td><td>1</td></tr><tr><td><code>**</code></td><td>Pangkat</td><td><code>7 ** 2</code></td><td>49</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k2" data-bahasa="python">a = 17
+b = 5
+print(a + b, a - b, a * b)
+print(a / b)      # 3.4
+print(a // b)     # 3
+print(a % b)      # 2
+print(2 ** 10)    # 1024
+
+skor = 10
+skor += 5         # sama dengan skor = skor + 5
+print(skor)</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k2">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Berguna:</strong> <code>%</code> berguna untuk memeriksa ganjil-genap: bilangan genap bila <code>n % 2 == 0</code>.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Operator perbandingan dan logika</h2>
+          <p>Hasil perbandingan adalah <code>True</code> atau <code>False</code>.</p>
+          <div class="lesson-table-wrap"><table class="lesson-table"><thead><tr><th>Operator</th><th>Arti</th></tr></thead><tbody><tr><td><code>==</code></td><td>Sama dengan</td></tr><tr><td><code>!=</code></td><td>Tidak sama</td></tr><tr><td><code>&gt;</code> <code>&lt;</code> <code>&gt;=</code> <code>&lt;=</code></td><td>Lebih besar, lebih kecil, dan seterusnya</td></tr><tr><td><code>and</code></td><td>DAN: keduanya benar</td></tr><tr><td><code>or</code></td><td>ATAU: salah satu benar</td></tr><tr><td><code>not</code></td><td>TIDAK: membalik nilai</td></tr></tbody></table></div>
+          <div class="bab-pasang"><span class="bab-tag">Python</span><div class="bab-kode"><pre><code id="k3" data-bahasa="python">nilai = 80
+print(nilai &gt;= 75)
+print(nilai == 100)
+print(nilai &gt; 70 and nilai &lt; 90)
+print(nilai &lt; 50 or nilai &gt; 75)
+print(not (nilai &gt; 50))</code></pre></div></div>
+<button type="button" class="bab-coba" data-kode-editor="python" data-mode="console" data-kode="#k3">▶ Coba di editor</button>
+          <div class="bab-info"><strong>Sering tertukar:</strong> Hati-hati: satu tanda <code>=</code> untuk <strong>mengisi</strong> variabel, dua tanda <code>==</code> untuk <strong>membandingkan</strong>.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Selalu teks, ubah dengan int() atau float() bila perlu.">
+  <p class="kuis-tanya">Data dari `input()` bertipe ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>str (teks)</span></label></li>
+    <li><label><input type="radio" value="1"><span>int</span></label></li>
+    <li><label><input type="radio" value="2"><span>bool</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="// adalah pembagian dibulatkan ke bawah.">
+  <p class="kuis-tanya">Hasil dari `17 // 5` adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>3</span></label></li>
+    <li><label><input type="radio" value="1"><span>3.4</span></label></li>
+    <li><label><input type="radio" value="2"><span>2</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Satu = untuk mengisi variabel.">
+  <p class="kuis-tanya">Untuk membandingkan kesamaan dua nilai, pakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>==</span></label></li>
+    <li><label><input type="radio" value="1"><span>=</span></label></li>
+    <li><label><input type="radio" value="2"><span>=&gt;</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="py-03">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="python-02-variabel.html">← Variabel dan tipe data</a><a href="python-04-string.html">String: mengolah teks →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

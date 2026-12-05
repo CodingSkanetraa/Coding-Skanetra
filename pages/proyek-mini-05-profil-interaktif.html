@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bab 5: Halaman profil interaktif (HTML, CSS, JS) | CodingSkanetra</title>
+  <link rel="icon" href="../favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/png" href="../favicon-96.png?v=2" sizes="96x96">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="canonical" href="https://codingskanetra.vercel.app/pages/proyek-mini-05-profil-interaktif.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Skanetra">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Bab 5: Halaman profil interaktif (HTML, CSS, JS) | CodingSkanetra">
+  <meta property="og:description" content="Buat kartu perkenalan yang bisa berganti tema terang dan gelap serta menampilkan daftar keahlian.">
+  <meta property="og:url" content="https://codingskanetra.vercel.app/pages/proyek-mini-05-profil-interaktif.html">
+  <meta property="og:image" content="https://codingskanetra.vercel.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta
+    name="description"
+    content="Buat kartu perkenalan yang bisa berganti tema terang dan gelap serta menampilkan daftar keahlian."
+  >
+
+  <script src="../js/theme.js?v=5"></script>
+  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/gerak.css?v=1">
+  <link rel="stylesheet" href="../css/nav-mobile.css?v=2">
+  <link rel="stylesheet" href="../css/app-mobile.css?v=1">
+  <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
+  <link rel="stylesheet" href="../css/maskot.css?v=2">
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/ikon.js?v=6" defer></script>
+  <script src="../js/navbar-akun.js?v=8" defer></script>
+  <script src="../js/nav-mobile.js?v=7" defer></script>
+  <script src="../js/gerak.js?v=2" defer></script>
+  <script src="../js/maskot.js?v=4" defer></script>
+  <script src="../js/akun-config.js?v=1" defer></script>
+  <script src="../js/akun.js?v=5" defer></script>
+  <script src="../js/code-storage.js?v=10" defer></script>
+  <script src="../js/materi-bab.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/materi.css?v=3">
+  <link rel="stylesheet" href="../css/poles.css?v=3">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="brand" href="../index.html#beranda" aria-label="CodingSkanetra, beranda">
+      <img class="brand-logo" src="../assets/images/logo-eskul.png" alt="" width="38" height="44">
+      <span>Coding<span class="brand-accent">Skanetra</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html#beranda" data-nav="beranda">Beranda</a>
+      <a class="nav-link active" href="materi.html" data-nav="materi" aria-current="page">Materi</a>
+      <a class="nav-link" href="playground.html" data-nav="playground">Playground</a>
+      <a class="nav-link" href="games.html" data-nav="games">Games</a>
+      <a class="nav-link" href="tantangan.html" data-nav="tantangan">Tantangan</a>
+      <a class="nav-link" href="kelompok.html" data-nav="kelompok">Tugas Kelompok</a>
+      <a class="nav-link" href="struktur-organisasi.html" data-nav="struktur">Struktur Organisasi</a>
+      <a class="nav-link" href="dokumentasi.html" data-nav="dokumentasi">Dokumentasi</a>
+      <a class="nav-link" href="about.html" data-nav="about">Tentang</a>
+      <a class="nav-link" href="profil.html#tampilan" data-nav="setting">Pengaturan</a>
+    </nav>
+  </header>
+
+    <main class="lesson-page">
+    <div class="container lesson-layout">
+
+      <aside class="lesson-sidebar">
+        <a href="proyek-mini.html" class="back-link">← Semua bab Proyek Mini</a>
+        <p class="eyebrow">Jalur Proyek Mini</p>
+        <h2>Proyek Mini</h2>
+        <nav class="lesson-nav" aria-label="Daftar bab">
+          <a href="proyek-mini-01-kalkulator.html" data-bab-id="pm-01">1. Kalkulator mini</a>
+          <a href="proyek-mini-02-tebak-angka.html" data-bab-id="pm-02">2. Tebak angka</a>
+          <a href="proyek-mini-03-buku-nilai.html" data-bab-id="pm-03">3. Buku nilai</a>
+          <a href="proyek-mini-04-menu-utama.html" data-bab-id="pm-04">4. Menu utama: menggabungkan proyek</a>
+          <a href="proyek-mini-05-profil-interaktif.html" class="sekarang" data-bab-id="pm-05">5. Halaman profil interaktif (HTML, CSS, JS)</a>
+        </nav>
+      </aside>
+
+      <article class="lesson-content">
+        <div class="lesson-header">
+          <p class="eyebrow">Jalur Proyek Mini · Bab 5 dari 5</p>
+          <h1>Halaman profil interaktif (HTML, CSS, JS)</h1>
+          <p>Buat kartu perkenalan yang bisa berganti tema terang dan gelap serta menampilkan daftar keahlian.</p>
+          <span class="lesson-badge">Menengah · 18 menit</span>
+        </div>
+
+        <section class="lesson-section">
+          <h2>1. Tujuan</h2>
+          <p>Proyek terakhir menggabungkan tiga bahasa web: <strong>HTML</strong> untuk isi, <strong>CSS</strong> untuk tampilan, dan <strong>JavaScript</strong> untuk interaksi. Hasilnya kartu perkenalan dirimu dengan tombol ganti tema dan daftar keahlian yang bisa ditambah.</p>
+          <div class="bab-info"><strong>Persiapan:</strong> Prasyarat: jalur HTML, CSS, dan JavaScript dasar. Contoh dijalankan di Editor Web dengan tiga tab: HTML, CSS, dan JS.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>2. Langkah 1: kerangka dan tampilan</h2>
+          <p>Tulis strukturnya, lalu percantik dengan CSS. Kita memakai variabel CSS agar tema mudah diganti.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h1" data-bahasa="html">&lt;main class=&quot;kartu&quot;&gt;
+    &lt;div class=&quot;foto&quot;&gt;A&lt;/div&gt;
+    &lt;h1&gt;Ani Lestari&lt;/h1&gt;
+    &lt;p class=&quot;peran&quot;&gt;Siswa RPL, suka membuat website&lt;/p&gt;
+    &lt;h2&gt;Keahlian&lt;/h2&gt;
+    &lt;ul id=&quot;keahlian&quot;&gt;
+        &lt;li&gt;HTML&lt;/li&gt;
+        &lt;li&gt;CSS&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/main&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c1" data-bahasa="css">:root {
+    --latar: #f4f7f6;
+    --kartu: #ffffff;
+    --teks: #263238;
+    --utama: #00897b;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: var(--latar);
+    color: var(--teks);
+}
+
+.kartu {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 24px;
+    text-align: center;
+    background: var(--kartu);
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.foto {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: var(--utama);
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 80px;
+}
+
+.peran { color: gray; }
+
+ul { list-style: none; padding: 0; }
+li {
+    display: inline-block;
+    margin: 4px;
+    padding: 6px 14px;
+    background: var(--utama);
+    color: white;
+    border-radius: 999px;
+}</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j1" data-bahasa="javascript">// Langkah 1 belum memakai JavaScript.
+console.log(&quot;Kartu profil siap.&quot;);</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h1" data-css="#c1" data-js="#j1">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>3. Langkah 2: tombol ganti tema</h2>
+          <p>Tema gelap cukup mengganti nilai variabel CSS. Kita buat class <code>gelap</code> di <code>body</code>, lalu JavaScript menambah atau melepasnya saat tombol diklik dengan <code>classList.toggle</code>.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h2" data-bahasa="html">&lt;main class=&quot;kartu&quot;&gt;
+    &lt;div class=&quot;foto&quot;&gt;A&lt;/div&gt;
+    &lt;h1&gt;Ani Lestari&lt;/h1&gt;
+    &lt;p class=&quot;peran&quot;&gt;Siswa RPL, suka membuat website&lt;/p&gt;
+    &lt;button id=&quot;tema&quot;&gt;Ganti tema&lt;/button&gt;
+&lt;/main&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c2" data-bahasa="css">body {
+    --latar: #f4f7f6; --kartu: #fff; --teks: #263238; --utama: #00897b;
+    margin: 0; padding: 24px;
+    font-family: Arial, sans-serif;
+    background: var(--latar); color: var(--teks);
+    transition: background 0.3s, color 0.3s;
+}
+body.gelap {
+    --latar: #12181b; --kartu: #1e272c; --teks: #eceff1; --utama: #4db6ac;
+}
+.kartu {
+    max-width: 360px; margin: 0 auto; padding: 24px; text-align: center;
+    background: var(--kartu); border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
+    transition: background 0.3s;
+}
+.foto {
+    width: 80px; height: 80px; margin: 0 auto 12px; border-radius: 50%;
+    background: var(--utama); color: white; font-size: 36px; font-weight: bold; line-height: 80px;
+}
+.peran { color: gray; }
+button {
+    padding: 8px 20px; border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--utama); color: white; font-size: 15px;
+}</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j2" data-bahasa="javascript">const tombol = document.querySelector(&quot;#tema&quot;);
+
+tombol.addEventListener(&quot;click&quot;, () =&gt; {
+    document.body.classList.toggle(&quot;gelap&quot;);
+});</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h2" data-css="#c2" data-js="#j2">▶ Coba di editor</button>
+        </section>
+
+        <section class="lesson-section">
+          <h2>4. Langkah 3: lengkap dengan daftar keahlian</h2>
+          <p>Terakhir, kolom untuk menambah keahlian. Data disimpan dalam array, ditampilkan ulang setiap kali berubah (pola dari bab JavaScript), dan <strong>disimpan di <code>localStorage</code></strong> supaya tidak hilang saat halaman dibuka lagi. Tema yang dipilih pun ikut diingat.</p>
+          <div class="bab-pasang"><span class="bab-tag">HTML</span><div class="bab-kode"><pre><code id="h3" data-bahasa="html">&lt;main class=&quot;kartu&quot;&gt;
+    &lt;div class=&quot;foto&quot;&gt;A&lt;/div&gt;
+    &lt;h1&gt;Ani Lestari&lt;/h1&gt;
+    &lt;p class=&quot;peran&quot;&gt;Siswa RPL, suka membuat website&lt;/p&gt;
+
+    &lt;h2&gt;Keahlian&lt;/h2&gt;
+    &lt;ul id=&quot;daftar&quot;&gt;&lt;/ul&gt;
+
+    &lt;form id=&quot;form&quot;&gt;
+        &lt;input id=&quot;isi&quot; placeholder=&quot;Tambah keahlian&quot; autocomplete=&quot;off&quot;&gt;
+        &lt;button type=&quot;submit&quot;&gt;Tambah&lt;/button&gt;
+    &lt;/form&gt;
+
+    &lt;button id=&quot;tema&quot; class=&quot;sekunder&quot;&gt;Ganti tema&lt;/button&gt;
+&lt;/main&gt;</code></pre></div><span class="bab-tag">CSS</span><div class="bab-kode"><pre><code id="c3" data-bahasa="css">body {
+    --latar: #f4f7f6; --kartu: #fff; --teks: #263238; --utama: #00897b;
+    margin: 0; padding: 24px;
+    font-family: Arial, sans-serif;
+    background: var(--latar); color: var(--teks);
+}
+body.gelap {
+    --latar: #12181b; --kartu: #1e272c; --teks: #eceff1; --utama: #4db6ac;
+}
+.kartu {
+    max-width: 380px; margin: 0 auto; padding: 24px; text-align: center;
+    background: var(--kartu); border-radius: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.2);
+}
+.foto {
+    width: 80px; height: 80px; margin: 0 auto 12px; border-radius: 50%;
+    background: var(--utama); color: white; font-size: 36px; font-weight: bold; line-height: 80px;
+}
+.peran { color: gray; }
+ul { list-style: none; padding: 0; }
+li {
+    display: inline-block; margin: 4px; padding: 6px 12px;
+    background: var(--utama); color: white; border-radius: 999px; cursor: pointer;
+}
+li:hover { opacity: .8; }
+form { display: flex; gap: 8px; margin: 12px 0; }
+input { flex: 1; padding: 8px; border-radius: 8px; border: 1px solid #aaa; }
+button {
+    padding: 8px 16px; border: 0; border-radius: 999px; cursor: pointer;
+    background: var(--utama); color: white;
+}
+.sekunder { background: transparent; color: var(--utama); border: 1px solid var(--utama); }</code></pre></div><span class="bab-tag">JavaScript</span><div class="bab-kode"><pre><code id="j3" data-bahasa="javascript">const daftar = document.querySelector(&quot;#daftar&quot;);
+const form = document.querySelector(&quot;#form&quot;);
+const isi = document.querySelector(&quot;#isi&quot;);
+
+let keahlian = JSON.parse(localStorage.getItem(&quot;keahlian&quot;)) || [&quot;HTML&quot;, &quot;CSS&quot;];
+
+function simpan() {
+    localStorage.setItem(&quot;keahlian&quot;, JSON.stringify(keahlian));
+}
+
+function gambar() {
+    daftar.innerHTML = &quot;&quot;;
+    keahlian.forEach((k, i) =&gt; {
+        const li = document.createElement(&quot;li&quot;);
+        li.textContent = k;
+        li.title = &quot;Klik untuk menghapus&quot;;
+        li.addEventListener(&quot;click&quot;, () =&gt; {
+            keahlian.splice(i, 1);
+            simpan();
+            gambar();
+        });
+        daftar.append(li);
+    });
+}
+
+form.addEventListener(&quot;submit&quot;, (e) =&gt; {
+    e.preventDefault();
+    const teks = isi.value.trim();
+    if (teks === &quot;&quot;) return;
+    keahlian.push(teks);
+    isi.value = &quot;&quot;;
+    simpan();
+    gambar();
+});
+
+// Tema: diingat di localStorage
+if (localStorage.getItem(&quot;tema&quot;) === &quot;gelap&quot;) document.body.classList.add(&quot;gelap&quot;);
+document.querySelector(&quot;#tema&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+    document.body.classList.toggle(&quot;gelap&quot;);
+    localStorage.setItem(&quot;tema&quot;, document.body.classList.contains(&quot;gelap&quot;) ? &quot;gelap&quot; : &quot;terang&quot;);
+});
+
+gambar();</code></pre></div></div>
+<button type="button" class="bab-coba" data-coba data-html="#h3" data-css="#c3" data-js="#j3">▶ Buka profil interaktif di editor</button>
+          <div class="bab-info"><strong>Coba:</strong> Klik sebuah keahlian untuk menghapusnya. Tutup dan buka kembali halamannya, dan datamu tetap ada.</div>
+        </section>
+
+        <section class="lesson-section">
+          <h2>5. Tantangan</h2>
+          <ul><li>Ganti nama, foto (huruf), dan peran dengan datamu sendiri.</li><li>Tambahkan bagian tautan media sosial dengan tombol yang rapi.</li><li>Tambahkan pesan 'Belum ada keahlian' saat daftar kosong.</li><li>Gunakan tombol <strong>Bagikan</strong> di editor untuk mengirim hasilmu ke teman atau pembina.</li></ul>
+        </section>
+
+        <section class="lesson-section">
+          <h2>Cek pemahamanmu</h2>
+          <div class="kuis" data-benar="0" data-penjelasan="Semua warna merujuk ke variabel.">
+  <p class="kuis-tanya">Mengganti tema dengan CSS variabel cukup dilakukan dengan ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>Mengubah nilai variabel lewat satu class</span></label></li>
+    <li><label><input type="radio" value="1"><span>Menulis ulang seluruh CSS</span></label></li>
+    <li><label><input type="radio" value="2"><span>Menghapus HTML</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="toggle membalik keberadaan class.">
+  <p class="kuis-tanya">Fungsi JavaScript untuk menambah atau melepas class adalah ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>classList.toggle</span></label></li>
+    <li><label><input type="radio" value="1"><span>style.class</span></label></li>
+    <li><label><input type="radio" value="2"><span>addClass</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+          <div class="kuis" data-benar="0" data-penjelasan="Data disimpan sebagai teks JSON.">
+  <p class="kuis-tanya">Agar daftar keahlian tidak hilang saat halaman dibuka lagi, kita memakai ...</p>
+  <ul class="kuis-pilihan">
+    <li><label><input type="radio" value="0"><span>localStorage</span></label></li>
+    <li><label><input type="radio" value="1"><span>console.log</span></label></li>
+    <li><label><input type="radio" value="2"><span>alert</span></label></li>
+  </ul>
+  <button type="button" class="kuis-periksa">Periksa jawaban</button>
+  <p class="kuis-hasil" role="status" aria-live="polite"></p>
+</div>
+        </section>
+
+        <div class="bab-selesai" data-bab="pm-05">
+          <p></p>
+          <button type="button" class="selesai-tombol">Tandai bab ini selesai</button>
+        </div>
+        <div class="bab-antar"><a href="proyek-mini-04-menu-utama.html">← Menu utama: menggabungkan proyek</a><a href="proyek-mini.html">Daftar bab →</a></div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> CodingSkanetra.
+        Belajar bersama, berkembang bersama.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
