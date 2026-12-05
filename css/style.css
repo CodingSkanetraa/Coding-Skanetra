@@ -2999,7 +2999,6 @@ h2,
     "ikon isi   tautan";
   column-gap: 24px;
   row-gap: 4px;
-  align-items: baseline;
   padding: 22px 4px;
   border: 0;
   border-bottom: 1px solid var(--border);
