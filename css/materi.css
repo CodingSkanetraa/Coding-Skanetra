@@ -65,3 +65,42 @@
 /* Contoh bab CSS: blok HTML dan CSS bertumpuk dengan label kecil */
 .bab-pasang .bab-tag { display: inline-block; margin: 10px 0 2px; padding: 1px 9px; border-radius: 6px; background: var(--accent-soft, rgba(110,231,168,.14)); color: var(--accent, #6ee7a8); font-size: 11.5px; font-weight: 700; letter-spacing: .06em; }
 .bab-pasang .bab-kode { margin-top: 0; }
+
+/* Tombol di akhir halaman jalur */
+.lesson-footer {
+  gap: 14px;
+  padding: 36px 0 56px;
+}
+.lesson-footer .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.lesson-footer .btn-primary {
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--accent);
+}
+.lesson-footer .btn-primary:hover {
+  color: var(--accent);
+}
+.lesson-footer .btn-secondary {
+  color: var(--muted, var(--text));
+  background: transparent;
+  border: 1px solid var(--border);
+}
+.lesson-footer .btn-secondary:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+@media (max-width: 520px) {
+  .lesson-footer .btn { flex: 1 1 100%; }
+}

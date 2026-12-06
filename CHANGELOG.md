@@ -3,6 +3,13 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.40.1] - 2026-12-06
+
+### Diubah
+- Tombol di akhir halaman jalur materi ("Buka Editor ..." dan "Kembali ke Semua Materi") dirapikan: lebih besar, ada jarak ke footer, tombol kedua kini berbentuk tombol, dan di HP tersusun penuh ke bawah.
+- Kartu materi di `style.css`: `align-items: baseline` dihapus supaya jarak antarbaris tidak terlalu renggang.
+- `style.css` v7, `materi.css` v4.
+
 ## [5.40.0] - 2026-12-06
 
 ### Ditambahkan
