@@ -61,7 +61,15 @@
     for (const x of M.nodes.concat(M.edges)) { const m = /(\d+)$/.exec(x.id); if (m) maks = Math.max(maks, +m[1]); }
     hitungId = maks + 1;
   }
-  function pesan(teks) { if (status) status.textContent = teks; }
+  let toastTimer = null;
+  function pesan(teks) {
+    if (!status) return;
+    clearTimeout(toastTimer);
+    if (!teks) { status.hidden = true; return; }
+    status.textContent = teks;
+    status.hidden = false;
+    toastTimer = setTimeout(() => { status.hidden = true; }, teks.length > 70 ? 7000 : 3500);
+  }
 
   // ---------- Ukur dan bungkus teks ----------
   const ctx = document.createElement("canvas").getContext("2d");
@@ -269,6 +277,7 @@
     stage.style.backgroundSize = 20 * view.k + "px " + 20 * view.k + "px";
     stage.style.backgroundPosition = view.x + "px " + view.y + "px";
     zoomTeks.textContent = Math.round(view.k * 100) + "%";
+    posisiGelembung();
   }
   function perbaruiAlat() {
     const adaPilih = !!pilih;
@@ -280,6 +289,26 @@
     q("ulangi").disabled = posisiRiwayat >= riwayat.length - 1;
     stage.classList.toggle("fc-grid-on", snapAktif);
     tombolGrid.setAttribute("aria-pressed", String(snapAktif));
+    const dup = document.querySelector('#fc-gelembung [data-aksi="duplikat"]');
+    if (dup) dup.hidden = !(pilih && pilih.jenis === "n");
+    posisiGelembung();
+  }
+  // Gelembung aksi melayang di dekat bentuk atau panah yang dipilih.
+  const gelembung = $("fc-gelembung");
+  function posisiGelembung() {
+    if (!gelembung) return;
+    const elPilih = pilih && !editor ? (gNode.querySelector(".fc-node.sel") || gEdge.querySelector(".fc-edge.sel")) : null;
+    if (!elPilih) { gelembung.hidden = true; return; }
+    gelembung.hidden = false;
+    const r = stage.getBoundingClientRect(), t = elPilih.getBoundingClientRect();
+    const lebar = gelembung.offsetWidth, tinggi = gelembung.offsetHeight;
+    let x = t.left + t.width / 2 - r.left;
+    x = Math.max(lebar / 2 + 8, Math.min(r.width - lebar / 2 - 8, x));
+    let y = t.top - r.top - tinggi - 12;
+    if (y < 52) y = t.bottom - r.top + 12;
+    y = Math.max(8, Math.min(r.height - tinggi - 90, y));
+    gelembung.style.left = x + "px";
+    gelembung.style.top = y + "px";
   }
 
   // ---------- Riwayat dan simpan ----------
@@ -302,20 +331,20 @@
   }
   // Bila sebuah proyek di akun sedang terbuka, js/proyek.js yang menyimpannya (ke database); salinan di browser tidak diubah.
   const proyekAktif = () => document.documentElement.classList.contains("proyek-aktif");
-  function simpanEksplisit() { modeContoh = false; simpan(); }
+  function simpanEksplisit() { modeContoh = false; simpan(true); }
   function jadwalSimpan() {
     if (proyekAktif()) return;
     if (modeContoh) { pesan("Contoh dari materi, belum tersimpan. Tekan Simpan untuk menyimpannya."); return; }
-    pesan("Menyimpan…");
     clearTimeout(simpanTimer);
-    simpanTimer = setTimeout(simpan, 1000);
+    simpanTimer = setTimeout(() => simpan(false), 1000);
   }
-  function simpan() {
+  function simpan(tampil) {
     clearTimeout(simpanTimer);
     if (proyekAktif()) return;
     if (!window.CodeStorage) { pesan("Penyimpanan tidak tersedia"); return; }
     const r = window.CodeStorage.write(KUNCI, { v: 1, nodes: M.nodes, edges: M.edges });
-    pesan(r.ok ? "Tersimpan" : "Gagal menyimpan: " + r.reason);
+    if (!r.ok) pesan("Gagal menyimpan: " + r.reason);
+    else if (tampil === true) pesan("Tersimpan di browser ini");
   }
   // Mengisi model dari data tersimpan (salinan browser atau proyek di akun); data yang tidak cocok diabaikan.
   function isiModel(d) {
@@ -358,15 +387,15 @@
   // ---------- Aksi pada diagram ----------
   function pusatLayar() {
     const r = svg.getBoundingClientRect();
-    return { x: (r.width / 2 - view.x) / view.k, y: (r.height / 2 - view.y) / view.k };
+    return { x: (r.width / 2 - view.x) / view.k, y: ((r.height - 40) / 2 - view.y) / view.k };
   }
   function bentrok(x, y, w, h, kecuali) {
     return M.nodes.some((n) => n.id !== kecuali && x < n.x + n.w + 20 && x + w + 20 > n.x && y < n.y + n.h + 20 && y + h + 20 > n.y);
   }
-  function tambah(jenis) {
+  function tambah(jenis, titik) {
     const f = JENIS[jenis];
     const n = { id: idBaru("n"), type: jenis, x: 0, y: 0, w: f.w, h: f.h, text: f.teks };
-    const asal = pilih && pilih.jenis === "n" ? cariNode(pilih.id) : null;
+    const asal = !titik && pilih && pilih.jenis === "n" ? cariNode(pilih.id) : null;
     let sambung = null;
     if (asal) {
       const bawah = { x: Math.round((asal.x + (asal.w - n.w) / 2) / SNAP) * SNAP, y: asal.y + asal.h + 60, dari: "b", ke: "t" };
@@ -377,11 +406,12 @@
       }
     }
     if (!sambung) {
-      const c = pusatLayar();
+      const c = titik || pusatLayar();
       n.x = Math.round((c.x - n.w / 2) / SNAP) * SNAP;
       n.y = Math.round((c.y - n.h / 2) / SNAP) * SNAP;
       while (bentrok(n.x, n.y, n.w, n.h)) { n.x += 20; n.y += 20; }
     }
+    tandaiBantuan();
     M.nodes.push(n);
     if (sambung) {
       let label = "";
@@ -400,7 +430,7 @@
     const kanan = (n.x + n.w) * view.k + view.x, bawah = (n.y + n.h) * view.k + view.y;
     let dx = 0, dy = 0;
     if (kiri < 20) dx = 20 - kiri; else if (kanan > r.width - 20) dx = r.width - 20 - kanan;
-    if (atas < 20) dy = 20 - atas; else if (bawah > r.height - 20) dy = r.height - 20 - bawah;
+    if (atas < 64) dy = 64 - atas; else if (bawah > r.height - 100) dy = r.height - 100 - bawah;
     if (dx || dy) { view.x += dx; view.y += dy; terapkanView(); }
   }
   function hapusPilihan() {
@@ -448,10 +478,11 @@
     const r = svg.getBoundingClientRect();
     const b = kotakIsi();
     if (!b || !r.width) { view = { x: r.width ? r.width / 2 : 200, y: 80, k: 1 }; terapkanView(); return; }
-    const k = klem(Math.min((r.width - 60) / b.w, (r.height - 60) / b.h), 0.25, 1);
+    const atas = 56, bawah = 92;
+    const k = klem(Math.min((r.width - 60) / b.w, (r.height - atas - bawah - 20) / b.h), 0.25, 1);
     view.k = k;
     view.x = (r.width - b.w * k) / 2 - b.x * k;
-    view.y = (r.height - b.h * k) / 2 - b.y * k;
+    view.y = atas + (r.height - atas - bawah - b.h * k) / 2 - b.y * k;
     terapkanView();
   }
   function contoh() {
@@ -509,6 +540,7 @@
     ta.style.left = kotak.x + "px"; ta.style.top = kotak.y + "px"; ta.style.width = kotak.w + "px"; ta.style.height = kotak.h + "px";
     stage.appendChild(ta);
     editor = { ta, awal, jenis: pilih.jenis, id: pilih.id };
+    posisiGelembung();
     ta.focus();
     ta.select();
     ta.addEventListener("keydown", (ev) => {
@@ -524,7 +556,7 @@
     editor = null;
     const nilai = ta.value.trim();
     ta.remove();
-    if (!simpanTeks) return;
+    if (!simpanTeks) { posisiGelembung(); return; }
     if (jenis === "n") {
       const n = cariNode(id);
       if (n) { n.text = nilai || n.text; sesuaikanTinggi(n); }
@@ -727,11 +759,108 @@
     img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(teks);
   }
 
+  // ---------- Alat melayang: dock, menu, fokus, seret bentuk ----------
+  const dock = $("fc-dock"), tombolBuka = $("fc-buka"), bantuan = $("fc-bantuan");
+  const menu = $("fc-menu"), tombolBerkas = $("fc-berkas"), tombolFokus = $("fc-fokus");
+  const KUNCI_DOCK = "cs-fc-dock-min", KUNCI_BANTUAN = "cs-fc-bantuan";
+  let seretSelesai = 0;
+
+  function aturDock(kecil, ingat) {
+    dock.classList.toggle("fc-tutup", kecil);
+    dock.inert = kecil;
+    tombolBuka.hidden = !kecil;
+    if (ingat) { try { localStorage.setItem(KUNCI_DOCK, kecil ? "1" : "0"); } catch (e) { /* abaikan */ } }
+  }
+  let dockKecil = false;
+  try { dockKecil = localStorage.getItem(KUNCI_DOCK) === "1"; } catch (e) { /* abaikan */ }
+  aturDock(dockKecil, false);
+  $("fc-min").addEventListener("click", () => aturDock(true, true));
+  tombolBuka.addEventListener("click", () => aturDock(false, true));
+
+  const menuBuka = () => !menu.hidden;
+  function tutupMenu() { menu.hidden = true; tombolBerkas.setAttribute("aria-expanded", "false"); }
+  tombolBerkas.addEventListener("click", () => {
+    menu.hidden = !menu.hidden;
+    tombolBerkas.setAttribute("aria-expanded", String(!menu.hidden));
+  });
+  menu.addEventListener("click", tutupMenu);
+  document.addEventListener("pointerdown", (ev) => {
+    if (menuBuka() && !ev.target.closest(".fc-menu-bungkus")) tutupMenu();
+  });
+
+  tombolFokus.addEventListener("click", () => {
+    const aktif = document.documentElement.classList.toggle("fc-fokus");
+    tombolFokus.setAttribute("aria-pressed", String(aktif));
+    tombolFokus.title = aktif ? "Keluar dari mode fokus" : "Mode fokus: sembunyikan menu situs";
+    const label = tombolFokus.querySelector("span");
+    if (label) label.textContent = aktif ? "Keluar" : "Fokus";
+    requestAnimationFrame(posisiGelembung);
+  });
+  window.addEventListener("resize", posisiGelembung);
+
+  // Petunjuk singkat hanya tampil di awal, lalu hilang untuk seterusnya.
+  function tandaiBantuan() {
+    if (bantuan) bantuan.hidden = true;
+    try { localStorage.setItem(KUNCI_BANTUAN, "1"); } catch (e) { /* abaikan */ }
+  }
+  (function () {
+    let lihat = false;
+    try { lihat = localStorage.getItem(KUNCI_BANTUAN) === "1"; } catch (e) { /* abaikan */ }
+    if (lihat) { if (bantuan) bantuan.hidden = true; } else setTimeout(tandaiBantuan, 15000);
+  })();
+
+  // Gelembung disembunyikan selama kanvas disentuh/diseret, lalu muncul lagi di posisi baru.
+  svg.addEventListener("pointerdown", () => { stage.classList.add("fc-seret"); });
+  const akhirSentuh = () => { stage.classList.remove("fc-seret"); posisiGelembung(); };
+  window.addEventListener("pointerup", akhirSentuh);
+  window.addEventListener("pointercancel", akhirSentuh);
+
+  // Seret bentuk dari dock ke kanvas. Ketuk biasa tetap menambah bentuk seperti sebelumnya.
+  let seret = null;
+  dock.addEventListener("pointerdown", (ev) => {
+    const b = ev.target.closest(".fc-bentuk-btn");
+    if (!b || (ev.pointerType === "mouse" && ev.button !== 0)) return;
+    seret = { jenis: b.dataset.jenis, id: ev.pointerId, x: ev.clientX, y: ev.clientY, hantu: null, tipe: ev.pointerType };
+  });
+  function bersihSeret() { if (seret && seret.hantu) seret.hantu.remove(); seret = null; }
+  window.addEventListener("pointermove", (ev) => {
+    if (!seret || ev.pointerId !== seret.id) return;
+    const dx = ev.clientX - seret.x, dy = ev.clientY - seret.y;
+    if (!seret.hantu) {
+      if (Math.hypot(dx, dy) < 10) return;
+      // Di layar sentuh, geseran mendatar dipakai untuk menggulir dock; hanya geseran ke atas yang menyeret bentuk.
+      if (seret.tipe !== "mouse" && !(dy < -8 && Math.abs(dy) > Math.abs(dx))) { if (Math.abs(dx) > 10) seret = null; return; }
+      const h = document.createElement("div");
+      h.className = "fc-hantu";
+      h.dataset.jenis = seret.jenis;
+      const sumber = dock.querySelector('.fc-bentuk-btn[data-jenis="' + seret.jenis + '"] svg');
+      if (sumber) h.appendChild(sumber.cloneNode(true));
+      document.body.appendChild(h);
+      seret.hantu = h;
+      pilihItem(null);
+    }
+    seret.hantu.style.left = ev.clientX + "px";
+    seret.hantu.style.top = ev.clientY + "px";
+    if (ev.cancelable) ev.preventDefault();
+  }, { passive: false });
+  window.addEventListener("pointerup", (ev) => {
+    if (!seret || ev.pointerId !== seret.id) return;
+    const aktif = !!seret.hantu, jenis = seret.jenis;
+    bersihSeret();
+    if (!aktif) return;
+    seretSelesai = Date.now();
+    const r = svg.getBoundingClientRect(), d = dock.getBoundingClientRect();
+    const dalamDock = ev.clientX >= d.left && ev.clientX <= d.right && ev.clientY >= d.top && ev.clientY <= d.bottom;
+    if (dalamDock || ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom) return;
+    tambah(jenis, { x: (ev.clientX - r.left - view.x) / view.k, y: (ev.clientY - r.top - view.y) / view.k });
+  });
+  window.addEventListener("pointercancel", bersihSeret);
+
   // ---------- Tombol dan papan ketik ----------
   document.addEventListener("click", (ev) => {
     const b = ev.target.closest && ev.target.closest("[data-jenis],[data-aksi]");
     if (!b || b.disabled) return;
-    if (b.dataset.jenis) { tambah(b.dataset.jenis); return; }
+    if (b.dataset.jenis) { if (Date.now() - seretSelesai < 400) return; tambah(b.dataset.jenis); return; }
     switch (b.dataset.aksi) {
       case "edit": mulaiEdit(); break;
       case "duplikat": duplikat(); break;
@@ -767,7 +896,7 @@
     if (ctrl && ev.key.toLowerCase() === "d") { ev.preventDefault(); duplikat(); return; }
     if (ev.key === "Delete" || ev.key === "Backspace") { if (pilih) { ev.preventDefault(); hapusPilihan(); } return; }
     if (ev.key === "Enter" || ev.key === "F2") { if (pilih) { ev.preventDefault(); mulaiEdit(); } return; }
-    if (ev.key === "Escape") { if (pilih) pilihItem(null); return; }
+    if (ev.key === "Escape") { if (menuBuka()) { tutupMenu(); return; } if (pilih) pilihItem(null); return; }
     if (pilih && pilih.jenis === "n" && /^Arrow/.test(ev.key)) {
       ev.preventDefault();
       const n = cariNode(pilih.id);

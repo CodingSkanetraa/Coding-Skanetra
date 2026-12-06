@@ -3,6 +3,18 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.41.0] - 2026-12-06
+
+### Diubah
+- Editor Flowchart ditata ulang agar kanvas jauh lebih luas (sekitar 90% layar):
+  - Bentuk, Undo, dan Redo kini berada di dock melayang di bawah kanvas. Tombol « meminimalkannya ke kiri menjadi tombol kecil di pojok kiri bawah (diingat di browser), dan ketuk tombol itu untuk membukanya lagi. Di HP, dock bisa digeser menyamping.
+  - Bentuk bisa **diseret dari dock langsung ke kanvas**. Ketuk biasa tetap menambah bentuk (tersambung otomatis ke bentuk yang dipilih).
+  - Teks, Duplikat, dan Hapus muncul sebagai gelembung di dekat bentuk atau panah yang dipilih.
+  - Grid, Pas, Fokus, Simpan, dan menu Berkas (Muat contoh, Kanvas baru, PNG, SVG) ada di pil kecil kanan atas. Zoom ada di pil kanan bawah.
+  - Mode Fokus menyembunyikan menu situs agar kanvas memenuhi layar.
+  - Bar proyek menjadi strip tipis. Pesan status tampil sebagai notifikasi singkat, dan petunjuk awal hanya muncul sekali.
+- `flowchart.css` v3, `flowchart.js` v5.
+
 ## [5.40.1] - 2026-12-06
 
 ### Diubah

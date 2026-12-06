@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../css/app-mobile.css?v=1">
   <link rel="stylesheet" href="../css/navbar-akun.css?v=5">
   <link rel="stylesheet" href="../css/proyek.css?v=2">
-  <link rel="stylesheet" href="../css/flowchart.css?v=2">
+  <link rel="stylesheet" href="../css/flowchart.css?v=3">
   <script src="../js/akun-config.js?v=1" defer></script>
   <script src="../js/akun.js?v=5" defer></script>
   <script src="../js/main.js?v=5" defer></script>
@@ -34,7 +34,7 @@
   <script src="../js/code-storage.js?v=10" defer></script>
   <script src="../js/proyek.js?v=4" defer></script>
   <script src="../js/terakhir.js?v=2" defer></script>
-  <script src="../js/flowchart.js?v=4" defer></script>
+  <script src="../js/flowchart.js?v=5" defer></script>
   <link rel="stylesheet" href="../css/poles.css?v=3">
 </head>
 <body class="fc-body">
@@ -61,50 +61,65 @@
   </header>
 
   <main class="fc-page">
-    <div class="fc-toolbar" role="toolbar" aria-label="Alat flowchart">
-      <div class="fc-grup" aria-label="Tambah bentuk">
-        <span class="fc-grup-judul">Bentuk</span>
-        <button type="button" class="fc-btn" data-jenis="mulai" title="Mulai / Selesai"><svg viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="2" width="26" height="12" rx="6"/></svg>Mulai</button>
-        <button type="button" class="fc-btn" data-jenis="proses" title="Proses"><svg viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="2" width="26" height="12" rx="1.5"/></svg>Proses</button>
-        <button type="button" class="fc-btn" data-jenis="keputusan" title="Keputusan"><svg viewBox="0 0 28 16" aria-hidden="true"><polygon points="14,1 27,8 14,15 1,8"/></svg>Keputusan</button>
-        <button type="button" class="fc-btn" data-jenis="io" title="Input / Output"><svg viewBox="0 0 28 16" aria-hidden="true"><polygon points="6,2 27,2 22,14 1,14"/></svg>Input/Output</button>
-        <button type="button" class="fc-btn" data-jenis="konektor" title="Penghubung"><svg viewBox="0 0 28 16" aria-hidden="true"><circle cx="14" cy="8" r="6.5"/></svg>Penghubung</button>
-      </div>
-      <div class="fc-grup" aria-label="Ubah">
-        <span class="fc-grup-judul">Ubah</span>
-        <button type="button" class="fc-btn" data-aksi="edit" title="Edit teks (Enter / klik dua kali)">✎ Teks</button>
-        <button type="button" class="fc-btn" data-aksi="duplikat" title="Duplikat (Ctrl + D)">⧉ Duplikat</button>
-        <button type="button" class="fc-btn fc-bahaya" data-aksi="hapus" title="Hapus (Delete)">🗑 Hapus</button>
-        <button type="button" class="fc-btn" data-aksi="urungkan" title="Urungkan (Ctrl + Z)">↶</button>
-        <button type="button" class="fc-btn" data-aksi="ulangi" title="Ulangi (Ctrl + Y)">↷</button>
-      </div>
-      <div class="fc-grup" aria-label="Tampilan">
-        <span class="fc-grup-judul">Tampilan</span>
-        <button type="button" class="fc-btn" id="fc-grid" aria-pressed="true" title="Grid dan tarik otomatis ke grid. Tahan Alt saat menggeser untuk sementara melepasnya.">▦ Grid</button>
-        <button type="button" class="fc-btn" data-aksi="kecil" title="Perkecil">−</button>
-        <button type="button" class="fc-btn fc-zoom-teks" data-aksi="seratus" id="fc-zoom" title="Kembali ke 100%">100%</button>
-        <button type="button" class="fc-btn" data-aksi="besar" title="Perbesar">+</button>
-        <button type="button" class="fc-btn" data-aksi="pas" title="Tampilkan seluruh diagram">⤢ Pas</button>
-      </div>
-      <div class="fc-grup" aria-label="Berkas">
-        <span class="fc-grup-judul">Berkas</span>
-        <button type="button" class="fc-btn" data-aksi="contoh" title="Muat contoh flowchart">Contoh</button>
-        <button type="button" class="fc-btn" data-aksi="baru" title="Kosongkan kanvas">Baru</button>
-        <button type="button" class="fc-btn" data-aksi="simpan" title="Simpan sekarang (Ctrl + S)">💾 Simpan</button>
-        <button type="button" class="fc-btn fc-utama" data-aksi="png" title="Unduh sebagai gambar PNG">⭳ PNG</button>
-        <button type="button" class="fc-btn" data-aksi="svg" title="Unduh sebagai SVG (vektor)">⭳ SVG</button>
-      </div>
-      <span class="fc-status" id="fc-status" role="status" aria-live="polite"></span>
-    </div>
-
     <div class="fc-stage" id="fc-stage">
       <svg id="fc-svg" xmlns="http://www.w3.org/2000/svg" aria-label="Kanvas flowchart"><g id="fc-vp"><g id="fc-garis"></g><g id="fc-bentuk"></g><g id="fc-sementara"></g></g></svg>
       <div class="fc-kosong" id="fc-kosong">
         <strong>Kanvas masih kosong</strong>
-        <p>Klik sebuah bentuk di atas untuk mulai. Kalau ada bentuk yang sedang dipilih, bentuk baru otomatis muncul di bawahnya dan tersambung dengan panah.</p>
+        <p>Ketuk sebuah bentuk di bawah, atau seret langsung ke kanvas. Kalau ada bentuk yang sedang dipilih, bentuk baru otomatis muncul di bawahnya dan tersambung dengan panah.</p>
         <button type="button" class="fc-btn fc-utama" data-aksi="contoh">Lihat contoh</button>
       </div>
       <div class="fc-bantuan" id="fc-bantuan">Seret titik di tepi bentuk ke bentuk lain untuk membuat panah. Klik dua kali untuk mengubah teks.</div>
+
+      <!-- Menu atas kanan -->
+      <div class="fc-fl fc-atas" role="toolbar" aria-label="Tampilan dan berkas">
+        <button type="button" class="fc-ikon" id="fc-grid" aria-pressed="true" title="Grid dan tarik otomatis ke grid. Tahan Alt saat menggeser untuk sementara melepasnya.">▦<span>Grid</span></button>
+        <button type="button" class="fc-ikon" data-aksi="pas" title="Tampilkan seluruh diagram">⤢<span>Pas</span></button>
+        <button type="button" class="fc-ikon" id="fc-fokus" aria-pressed="false" title="Mode fokus: sembunyikan menu situs">⛶<span>Fokus</span></button>
+        <span class="fc-pemisah" aria-hidden="true"></span>
+        <button type="button" class="fc-ikon fc-utama" data-aksi="simpan" title="Simpan sekarang (Ctrl + S)">💾<span>Simpan</span></button>
+        <div class="fc-menu-bungkus">
+          <button type="button" class="fc-ikon" id="fc-berkas" aria-haspopup="true" aria-expanded="false" title="Berkas">⋯<span>Berkas</span></button>
+          <div class="fc-menu" id="fc-menu" role="menu" hidden>
+            <button type="button" role="menuitem" data-aksi="contoh">Muat contoh</button>
+            <button type="button" role="menuitem" data-aksi="baru">Kanvas baru</button>
+            <button type="button" role="menuitem" data-aksi="png">Unduh PNG</button>
+            <button type="button" role="menuitem" data-aksi="svg">Unduh SVG</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notifikasi singkat -->
+      <div class="fc-toast" id="fc-status" role="status" aria-live="polite" hidden></div>
+
+      <!-- Gelembung aksi untuk bentuk atau panah yang dipilih -->
+      <div class="fc-fl fc-gelembung" id="fc-gelembung" role="toolbar" aria-label="Aksi untuk pilihan" hidden>
+        <button type="button" class="fc-ikon" data-aksi="edit" title="Edit teks (Enter / klik dua kali)">✎<span>Teks</span></button>
+        <button type="button" class="fc-ikon" data-aksi="duplikat" title="Duplikat (Ctrl + D)">⧉<span>Duplikat</span></button>
+        <button type="button" class="fc-ikon fc-bahaya" data-aksi="hapus" title="Hapus (Delete)">🗑<span>Hapus</span></button>
+      </div>
+
+      <!-- Zoom kanan bawah -->
+      <div class="fc-fl fc-zoom" role="group" aria-label="Zoom">
+        <button type="button" class="fc-ikon" data-aksi="kecil" title="Perkecil">−</button>
+        <button type="button" class="fc-ikon fc-zoom-teks" data-aksi="seratus" id="fc-zoom" title="Kembali ke 100%">100%</button>
+        <button type="button" class="fc-ikon" data-aksi="besar" title="Perbesar">+</button>
+      </div>
+
+      <!-- Dock bentuk (bawah tengah) dan tombol buka saat diminimalkan -->
+      <div class="fc-fl fc-dock" id="fc-dock" role="toolbar" aria-label="Tambah bentuk">
+        <button type="button" class="fc-ikon fc-min" id="fc-min" title="Sembunyikan ke kiri" aria-label="Sembunyikan alat bentuk">«</button>
+        <div class="fc-dock-isi">
+          <button type="button" class="fc-bentuk-btn" data-jenis="mulai" title="Mulai / Selesai"><svg viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="2" width="26" height="12" rx="6"/></svg><span>Mulai</span></button>
+          <button type="button" class="fc-bentuk-btn" data-jenis="proses" title="Proses"><svg viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="2" width="26" height="12" rx="1.5"/></svg><span>Proses</span></button>
+          <button type="button" class="fc-bentuk-btn" data-jenis="keputusan" title="Keputusan"><svg viewBox="0 0 28 16" aria-hidden="true"><polygon points="14,1 27,8 14,15 1,8"/></svg><span>Keputusan</span></button>
+          <button type="button" class="fc-bentuk-btn" data-jenis="io" title="Input / Output"><svg viewBox="0 0 28 16" aria-hidden="true"><polygon points="6,2 27,2 22,14 1,14"/></svg><span>I/O</span></button>
+          <button type="button" class="fc-bentuk-btn" data-jenis="konektor" title="Penghubung"><svg viewBox="0 0 28 16" aria-hidden="true"><circle cx="14" cy="8" r="6.5"/></svg><span>Penghubung</span></button>
+        </div>
+        <span class="fc-pemisah" aria-hidden="true"></span>
+        <button type="button" class="fc-ikon" data-aksi="urungkan" title="Urungkan (Ctrl + Z)" aria-label="Urungkan">↶</button>
+        <button type="button" class="fc-ikon" data-aksi="ulangi" title="Ulangi (Ctrl + Y)" aria-label="Ulangi">↷</button>
+      </div>
+      <button type="button" class="fc-fl fc-buka" id="fc-buka" title="Tampilkan alat bentuk" aria-label="Tampilkan alat bentuk" hidden>»<span>Bentuk</span></button>
     </div>
   </main>
 </body>
