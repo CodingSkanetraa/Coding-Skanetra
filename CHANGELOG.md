@@ -3,6 +3,11 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.41.1] - 2026-12-09
+
+### Diperbaiki
+- Pesan "Tidak bisa terhubung ke server" yang kadang muncul di daftar proyek: permintaan baca ke Supabase kini otomatis diulang sampai 2 kali jika koneksi putus sesaat (permintaan tulis seperti membuat proyek tidak diulang agar tidak ganda). Jika tetap gagal, muncul tombol **Coba lagi**.
+
 ## [5.41.0] - 2026-12-06
 
 ### Diubah

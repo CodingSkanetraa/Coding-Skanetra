@@ -132,17 +132,24 @@
     const token = opsi.anon ? null : await tokenAktif();
     const header = Object.assign({ apikey: KUNCI_ANON, Authorization: "Bearer " + (token || KUNCI_ANON) }, opsi.header);
     if (opsi.body !== undefined) header["Content-Type"] = "application/json";
+    const metode = opsi.metode || "GET";
+    // Hanya permintaan baca (GET) yang aman diulang otomatis saat jaringan putus sesaat.
+    const ulang = metode === "GET" || opsi.aman ? 2 : 0;
     let res;
-    try {
-      res = await fetch(URL_DASAR + path, {
-        method: opsi.metode || "GET",
-        headers: header,
-        body: opsi.body !== undefined ? JSON.stringify(opsi.body) : undefined,
-        cache: "no-store",
-        keepalive: Boolean(opsi.keepalive)
-      });
-    } catch (e) {
-      throw galat("Tidak bisa terhubung ke server. Periksa internet lalu coba lagi.", "jaringan");
+    for (let k = 0; ; k++) {
+      try {
+        res = await fetch(URL_DASAR + path, {
+          method: metode,
+          headers: header,
+          body: opsi.body !== undefined ? JSON.stringify(opsi.body) : undefined,
+          cache: "no-store",
+          keepalive: Boolean(opsi.keepalive)
+        });
+        break;
+      } catch (e) {
+        if (k >= ulang) throw galat("Tidak bisa terhubung ke server. Periksa internet lalu coba lagi.", "jaringan");
+        await new Promise((r) => setTimeout(r, 700 * (k + 1)));
+      }
     }
     let data = null;
     const teks = await res.text();

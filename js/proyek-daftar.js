@@ -490,7 +490,16 @@
 
     if (!pengguna) { tampilTamu(true); return; }
     $("pd-baru").hidden = false;
-    try { if (await muat()) tawarkanImpor(); } catch (e) { pesan((e && e.message) || "Proyek belum bisa dimuat.", true); }
+    const mulaiMuat = async () => {
+      try { if (await muat()) tawarkanImpor(); } catch (e) {
+        pesan((e && e.message) || "Proyek belum bisa dimuat.", true);
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "pd-btn utama"; b.textContent = "Coba lagi"; b.style.marginLeft = ".6rem";
+        b.addEventListener("click", mulaiMuat);
+        $("pd-pesan").append(b);
+      }
+    };
+    await mulaiMuat();
 
     // Sesi berakhir di tab lain
     window.addEventListener("cs:akun", (e) => {
