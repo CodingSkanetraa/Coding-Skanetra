@@ -82,6 +82,7 @@ Berkas JavaScript yang paling sering disentuh:
 | `js/playground.js` | Editor Web (HTML, CSS, JS) dan pratinjaunya |
 | `js/editor-hint.js` | Petunjuk kode (autocomplete) di Editor Web; daftar tag, atribut, properti, dan fungsi ada di bagian atas berkas |
 | `js/editor-alat.js` | Tombol Bagikan |
+| `js/admin-anggota.js` | Halaman Anggota (admin): daftar akun, terakhir aktif, lihat proyek (hanya baca) |
 | `js/admin-poin.js` | Halaman Kelola poin (admin): tambah, batalkan, anggota, semester |
 | `js/urutan-kelas.js` | Urutan kelas (angkatan, lalu PPLG, TJKT, TKL, TO), dipakai Peringkat dan Kelola poin |
 | `js/error-ramah.js` | Daftar aturan penjelasan error |

@@ -3,6 +3,14 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.43.0] - 2026-12-11
+
+### Ditambahkan
+- Halaman pengelola **Anggota** (`pages/admin-anggota.html`): daftar akun dengan status, kapan terakhir aktif, jumlah bab materi selesai, dan jumlah proyek. Ada pencarian dan penyaring (anggota, aktif 7 hari, tidak aktif 30 hari lebih, belum pernah aktif).
+- Detail per akun: daftar proyek dan **lihat kode dalam mode baca saja** (Web, Python, C++, dan ringkasan Flowchart). Kode hanya ditampilkan sebagai teks, tidak dijalankan.
+- Pencatatan "terakhir aktif": situs mencatatnya paling sering sekali per 10 menit untuk akun yang sedang masuk.
+- **Jalankan `supabase/anggota-admin.sql` sekali** di Supabase (aman dijalankan ulang). Semua fungsi admin_* menolak akun bukan pengelola dan tidak bisa mengubah data. Email tidak ikut ditampilkan.
+
 ## [5.42.1] - 2026-12-11
 
 ### Diubah

@@ -552,7 +552,17 @@
     if (sesi && kedaluwarsa(60000)) await segarkan();
   })();
 
-  siap.then(() => { if (sesi) { sinkronAwalDiam(); muatFoto().catch(() => {}); } });
+  // Catat "terakhir aktif" untuk halaman pengelola: paling sering sekali per 10 menit per browser.
+  const KUNCI_AKTIF = "codingskanetra-aktif";
+  async function catatAktif() {
+    if (!sesi) return;
+    const t = Number(baca(KUNCI_AKTIF)) || 0;
+    if (Date.now() - t < 600000) return;
+    tulis(KUNCI_AKTIF, String(Date.now()));
+    try { await minta("/rest/v1/rpc/catat_aktif", { metode: "POST", body: {} }); } catch (e) { /* tidak penting */ }
+  }
+
+  siap.then(() => { if (sesi) { sinkronAwalDiam(); muatFoto().catch(() => {}); catatAktif(); } });
 
   window.addEventListener("online", () => { if (sesi && menunggu.size) dorong().catch(() => {}); });
   window.addEventListener("pagehide", () => {

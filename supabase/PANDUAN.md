@@ -148,6 +148,10 @@ Menguji di Supabase asli: buka halaman Profil, masuk sebagai anggota, tempel `su
 
 Mengubah batas: ubah angka di `aset_batas_jumlah()` dan `aset_batas_byte()` serta `file_size_limit` pada `aset.sql`, lalu samakan konstanta `BATAS_JUMLAH` dan `BATAS_BYTE` di `js/aset.js`.
 
+### Anggota (daftar akun dan keaktifan)
+
+Jalankan `supabase/anggota-admin.sql` sekali (SQL Editor, aman diulang). Setelah itu halaman **Anggota** di Pusat pengelola menampilkan daftar akun, kapan terakhir aktif, bab materi selesai, jumlah proyek, dan isi proyek dalam mode baca saja. Halaman ini tidak bisa mengubah data apa pun, tidak menampilkan email, dan kode anggota hanya ditampilkan sebagai teks. "Terakhir aktif" baru terisi setelah anggota membuka situs lagi; sebelum itu diperkirakan dari waktu proyek atau progres terakhir.
+
 Halaman pengelola: `pages/admin-aset.html` (tautan "Kelola aset" muncul di halaman Peringkat untuk admin).
 
 ## Proyek Kelompok
