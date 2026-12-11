@@ -25,7 +25,7 @@
   background: transparent;
   color: var(--text);
   font: inherit;
-  font-weight: 700;
+  font-weight: 600;
   cursor: text;
   overflow-wrap: anywhere;
   text-align: left;
@@ -67,7 +67,7 @@
 .proyek-kecil { padding: 4px 9px; font-size: 0.82rem; color: var(--muted); }
 .proyek-btn:hover,
 .proyek-kecil:hover { border-color: var(--accent-dark); color: var(--text); }
-.proyek-btn-utama { border-color: var(--accent-dark); background: var(--accent); color: var(--button-text, #07120b); font-weight: 700; }
+.proyek-btn-utama { border-color: var(--accent-dark); background: var(--accent); color: var(--button-text, #07120b); font-weight: 600; }
 .proyek-btn-utama:hover { color: var(--button-text, #07120b); filter: brightness(1.06); }
 .proyek-hapus:hover { border-color: var(--danger, #ff8a80); color: var(--danger, #ff8a80); }
 .proyek-btn:focus-visible,
@@ -148,7 +148,7 @@ html.proyek-aktif button[data-save].proyek-kotor::after {
   cursor: pointer;
 }
 .proyek-buka:hover { background: var(--surface-hover, var(--surface)); }
-.proyek-baris-nama { font-weight: 700; overflow-wrap: anywhere; }
+.proyek-baris-nama { font-weight: 600; overflow-wrap: anywhere; }
 .proyek-baris-waktu { color: var(--muted); font-size: 0.8rem; }
 .proyek-tanya { color: var(--muted); font-size: 0.85rem; }
 .proyek-impor { margin-top: 14px; }

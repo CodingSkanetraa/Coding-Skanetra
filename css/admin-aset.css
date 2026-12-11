@@ -1,4 +1,4 @@
-.aa-total { margin: 0 0 12px; font-weight: 700; }
+.aa-total { margin: 0 0 12px; font-weight: 600; }
 .aa-tabel-bungkus { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; }
 .aa-tabel { width: 100%; border-collapse: collapse; font-size: .92rem; }
 .aa-tabel th, .aa-tabel td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }

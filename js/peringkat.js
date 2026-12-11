@@ -203,9 +203,7 @@ function buatKartuPeringkat(anggota, indeks, bisaDibuka = true) {
   const nomor = buatElemen(
     "div",
     "rank-number rank-medal",
-    peringkat <= 3
-      ? ["🥇", "🥈", "🥉"][peringkat - 1]
-      : String(peringkat).padStart(2, "0")
+    String(peringkat).padStart(2, "0")
   );
 
   const info = buatElemen("div", "member-info");
@@ -477,9 +475,7 @@ function buatBarisTabel(anggota, indeks) {
   }
 
   const nilai = [
-    peringkat <= 3
-      ? `${["🥇", "🥈", "🥉"][peringkat - 1]} ${peringkat}`
-      : peringkat,
+    peringkat,
     anggota.nama || "Nama tidak tersedia",
     anggota.kelas || "—",
     formatAngka(ambilPoin(anggota))

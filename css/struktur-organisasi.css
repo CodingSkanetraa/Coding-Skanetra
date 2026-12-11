@@ -48,7 +48,7 @@ body:has(.organization-page) {
   margin-bottom: 12px;
   color: var(--org-accent);
   font-size: 0.76rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.01em;
 }
 
@@ -63,7 +63,7 @@ body:has(.organization-page) {
 .page-heading h1 {
   margin: 0;
   font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0;
   line-height: 1.15;
 }
@@ -117,7 +117,6 @@ body:has(.organization-page) {
 }
 
 .core-grid .person-card:hover {
-  transform: translateY(-4px);
 }
 
 .vice-card {
@@ -134,12 +133,8 @@ body:has(.organization-page) {
   background: var(--org-accent-light);
   border-color: color-mix(in srgb, var(--accent) 49%, var(--text));
   color: color-mix(in srgb, var(--accent) 22%, var(--background));
-  box-shadow: 0 12px 35px color-mix(in srgb, var(--accent-dark) 10%, transparent);
 }
 
-.chair-card:hover {
-  box-shadow: 0 16px 38px color-mix(in srgb, var(--accent-dark) 18%, transparent);
-}
 
 .photo-frame {
   position: relative;
@@ -170,7 +165,7 @@ body:has(.organization-page) {
   margin-bottom: 7px;
   color: var(--org-accent);
   font-size: 0.68rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.01em;
 }
 
@@ -181,7 +176,7 @@ body:has(.organization-page) {
 .core-grid h2 {
   margin: 0;
   font-size: clamp(1.15rem, 2.6vw, 1.55rem);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.25;
   overflow-wrap: anywhere;
 }
@@ -737,8 +732,8 @@ body:has(.organization-page) {
   background: color-mix(in srgb, var(--accent) 24%, var(--background));
   color: color-mix(in srgb, var(--accent) 59%, var(--text));
   font-size: 0.62rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
 .generation-panel[hidden] {
@@ -773,7 +768,7 @@ body:has(.organization-page) {
   border: 1px solid color-mix(in srgb, var(--accent) 37%, var(--background));
   color: var(--org-accent, var(--accent));
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .generation-placeholder h2 {

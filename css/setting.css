@@ -14,7 +14,7 @@
 .settings-eyebrow {
   color: var(--accent);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 2px;
 }
 
@@ -108,7 +108,7 @@
   border-radius: 6px;
   background: var(--accent-soft);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .settings-label {

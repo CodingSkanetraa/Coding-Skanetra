@@ -2,7 +2,7 @@
 .aset-dialog { width: min(640px, 94vw); max-height: 88vh; overflow: auto; }
 .aset-ket { margin: 0 0 10px; font-size: .9rem; color: var(--muted); }
 .aset-ket code { padding: 1px 6px; border-radius: 6px; background: var(--surface-hover); color: var(--text); font-size: .85em; }
-.aset-kuota { margin: 0 0 10px; font-weight: 700; font-size: .92rem; }
+.aset-kuota { margin: 0 0 10px; font-weight: 600; font-size: .92rem; }
 .aset-aksi { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
 .aset-status { min-height: 1.3em; margin: 0 0 8px; font-size: .88rem; color: var(--accent); overflow-wrap: anywhere; }
 .aset-status.galat { color: #ff8b8b; }

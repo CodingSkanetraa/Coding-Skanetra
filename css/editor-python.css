@@ -6,7 +6,7 @@
 .py-editor-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 18px; align-items: stretch; }
 .py-code-panel, .py-output-panel { min-width: 0; overflow: hidden; border: 1px solid var(--border-color); border-radius: 8px; background: var(--surface); box-shadow: 0 8px 26px rgba(0,0,0,.07); }
 .py-panel-top { min-height: 48px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 15px; border-bottom: 1px solid var(--border-color); }
-.py-file-label { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 14px; }
+.py-file-label { display: flex; align-items: center; gap: 9px; font-weight: 600; font-size: 14px; }
 .py-status-dot, .py-output-dot { width: 9px; height: 9px; display: inline-block; border-radius: 50%; background: color-mix(in srgb, var(--accent) 96%, var(--text)); }
 .py-output-dot { background: var(--warning); }
 .py-language-label, .py-runtime-status { color: var(--text-muted); font-size: 12px; }
@@ -25,8 +25,8 @@
 .py-basics-heading p:last-child { margin-top: 0; color: var(--text-muted); }
 .py-example-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
 .py-example-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; padding: 16px; border: 1px solid var(--border-color); border-radius: 6px; text-align: left; color: inherit; background: var(--surface); cursor: pointer; transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease; }
-.py-example-card:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 7px 20px rgba(0,0,0,.06); }
-.py-example-number { color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: .08em; }
+.py-example-card:hover { border-color: var(--accent); box-shadow: 0 7px 20px rgba(0,0,0,.06); }
+.py-example-number { color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: 0; }
 .py-example-card strong { font-size: 15px; }
 .py-example-card code { max-width: 100%; overflow-wrap: anywhere; padding: 5px 7px; border-radius: 5px; background: color-mix(in srgb, var(--accent) 13%, transparent); font-size: 12px; }
 .py-example-card > span:last-child { color: var(--text-muted); font-size: 12px; line-height: 1.5; }
@@ -127,7 +127,7 @@
 .py-visual-ref { margin-top: 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); font-size: 13px; display: none; }
 .py-visual-ref summary { padding: 9px 12px; cursor: pointer; font-weight: 600; }
 .py-visual-ref dl { margin: 0; padding: 0 12px 12px; }
-.py-visual-ref dt { margin-top: 10px; font-weight: 700; }
+.py-visual-ref dt { margin-top: 10px; font-weight: 600; }
 .py-visual-ref dd { margin: 4px 0 0; color: var(--text-muted); line-height: 1.9; }
 .py-visual-ref code { color: color-mix(in srgb, var(--accent) 62%, var(--text)); font-size: 12px; word-break: break-word; }
 .py-visual-ref .py-ref-note { margin-top: 6px; font-size: 12px; line-height: 1.7; }

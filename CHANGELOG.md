@@ -3,6 +3,23 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.42.1] - 2026-12-11
+
+### Diubah
+- Poles tampilan menyeluruh (mode polish, tanpa mengubah fitur atau urutan konten):
+  - Semua emoji di antarmuka dihapus atau diganti ikon garis: tombol editor, banner tautan, 5 Besar di Peringkat, dan karakter game (kini SVG).
+  - Medali 🥇🥈🥉 diganti nomor peringkat biasa dengan warna medali yang sudah ada.
+  - Tanda seru di teks antarmuka dan game dihilangkan ("Halo!" menjadi "Halo", dst.). Suara maskot tidak diubah.
+  - Label huruf besar (Arcade, Soal 1, Ruang server, Level) kini huruf biasa.
+  - Huruf tebal 700 sampai 900 disatukan ke 600 di seluruh situs.
+  - Kartu tidak lagi naik saat disorot; hanya warna garis yang berubah. Logo tidak berputar saat disorot.
+  - Glow hijau pada titik status dan tombol, bayangan berwarna di Struktur, serta gradasi di panel Game dan tombol Mulai diganti warna solid.
+  - Jarak halaman jalur dan bab dirapikan (tautan kembali, label kecil, judul).
+
+### Dibersihkan
+- 83 aturan CSS yang tidak dipakai di `style.css` dihapus (bagian hero lama, panel CTA, dekorasi).
+- File sisa dibuang: screenshot hasil tes di folder utama, `favicon.png`, `favicon-48.png`, foto `kaitosora.jpg` (1,4 MB), dan dua font yang tidak dirujuk.
+
 ## [5.41.1] - 2026-12-09
 
 ### Diperbaiki

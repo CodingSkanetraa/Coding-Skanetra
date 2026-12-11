@@ -409,7 +409,7 @@
     kotak.className = "error-ramah";
     kotak.setAttribute("role", "note");
     const judul = document.createElement("strong");
-    judul.textContent = "💡 " + info.judul;
+    judul.textContent = info.judul;
     const isi = document.createElement("p");
     isi.textContent = info.isi;
     const saran = document.createElement("p");

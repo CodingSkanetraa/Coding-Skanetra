@@ -497,7 +497,7 @@ ${html}
 
     const baris = document.createElement("div");
     baris.className = "console-line console-" + level;
-    baris.textContent = (level === "error" ? "✖ " : level === "warn" ? "⚠ " : "") + teks;
+    baris.textContent = (level === "error" ? "Error: " : level === "warn" ? "Peringatan: " : "") + teks;
     consoleOutput.appendChild(baris);
 
     if (level === "error" && window.CodingSkanetraError) {
@@ -505,7 +505,7 @@ ${html}
       if (info) {
         const saran = document.createElement("div");
         saran.className = "console-line console-hint";
-        saran.textContent = "💡 " + info.judul + ". " + info.isi + " Coba: " + info.saran;
+        saran.textContent = info.judul + ". " + info.isi + " Coba: " + info.saran;
         consoleOutput.appendChild(saran);
         document.dispatchEvent(new CustomEvent("skani:ucap", { detail: { jenis: "semangat", teks: info.singkat } }));
       }
@@ -824,7 +824,7 @@ window.addEventListener("message", function (e) {
 
     enlargePreviewButton.textContent = diperbesar
       ? "⤢ Kembali ke editor"
-      : "⛶ Perbesar";
+      : "Perbesar";
 
     enlargePreviewButton.setAttribute(
       "aria-pressed",
@@ -841,7 +841,7 @@ window.addEventListener("message", function (e) {
     workspace.classList.remove("preview-visible");
     workspace.classList.remove("preview-fullscreen");
 
-    enlargePreviewButton.textContent = "⛶ Perbesar";
+    enlargePreviewButton.textContent = "Perbesar";
     enlargePreviewButton.setAttribute("aria-pressed", "false");
 
     status.textContent = "Pratinjau disembunyikan.";

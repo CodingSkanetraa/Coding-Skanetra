@@ -85,7 +85,7 @@ button:disabled {
   margin-bottom: 8px;
   color: var(--accent);
   font-size: 0.72rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.01em;
 }
 
@@ -203,7 +203,7 @@ button:disabled {
 
 .ranking-page .section-heading h2 {
   font-size: clamp(1.25rem, 3vw, 1.6rem);
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0;
 }
 
@@ -243,7 +243,6 @@ button:disabled {
 .ranking-item:hover {
   border-color: color-mix(in srgb, var(--accent) 37%, var(--background));
   background: var(--surface-hover);
-  transform: translateY(-2px);
 }
 
 .ranking-item:nth-child(1) {
@@ -270,7 +269,7 @@ button:disabled {
   background: color-mix(in srgb, var(--accent) 11%, var(--background));
   color: var(--muted);
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -297,7 +296,7 @@ button:disabled {
   overflow-wrap: anywhere;
   color: var(--text);
   font-size: 0.98rem;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.4;
 }
 
@@ -319,7 +318,7 @@ button:disabled {
   flex: 0 0 auto;
   color: var(--accent);
   font-size: 0.95rem;
-  font-weight: 800;
+  font-weight: 600;
   text-align: right;
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
@@ -357,7 +356,6 @@ button:disabled {
 
 .primary-button:hover {
   background: var(--accent);
-  transform: translateY(-1px);
 }
 
 .primary-button span {
@@ -503,7 +501,7 @@ td {
 th {
   color: var(--muted);
   font-size: 0.74rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.035em;
 }
 
@@ -533,7 +531,7 @@ td:nth-child(2) {
 
 td:last-child {
   color: var(--accent);
-  font-weight: 800;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -610,7 +608,6 @@ td:last-child {
   height: 7px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 40%, transparent);
 }
 
 /* Animasi */
@@ -743,7 +740,6 @@ td:last-child {
 }
 
 .ranking-item:hover {
-  transform: translateY(-2px);
   border-color: var(--accent);
 }
 
@@ -773,7 +769,7 @@ td:last-child {
   min-width: 36px;
   height: 36px;
   border-radius: 50%;
-  font-weight: 800;
+  font-weight: 600;
   background: var(--surface-hover);
 }
 
@@ -832,7 +828,7 @@ td:last-child {
   margin: 0 0 8px;
   color: var(--accent);
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.01em;
 }
 
@@ -963,17 +959,17 @@ td:last-child {
 
 #allRanking tr.rank-gold td:first-child {
   color: var(--gold-text);
-  font-weight: 800;
+  font-weight: 600;
 }
 
 #allRanking tr.rank-silver td:first-child {
   color: var(--silver-text);
-  font-weight: 800;
+  font-weight: 600;
 }
 
 #allRanking tr.rank-bronze td:first-child {
   color: var(--bronze-text);
-  font-weight: 800;
+  font-weight: 600;
 }
 
 /* FIX: posisi dan ukuran modal detail */

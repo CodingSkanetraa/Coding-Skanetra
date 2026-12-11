@@ -134,7 +134,7 @@ teks("Halo, Visual Python!", 320, 320, "#ffffff", 24)`;
     outputPanel.classList.toggle("is-fullscreen", aktif);
     document.documentElement.classList.toggle("py-fs-open", aktif);
     if (fullscreenButton) {
-      fullscreenButton.textContent = aktif ? "✕ Keluar layar penuh" : "⛶ Layar penuh";
+      fullscreenButton.textContent = aktif ? "Keluar layar penuh" : "Layar penuh";
       fullscreenButton.setAttribute("aria-pressed", String(aktif));
     }
     // Fokus ke kanvas agar tombol keyboard langsung terbaca oleh program.

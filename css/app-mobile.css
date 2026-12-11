@@ -34,7 +34,7 @@
     min-height: 0;
     border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
     border-radius: 18px;
-    background: linear-gradient(135deg, var(--accent-soft), var(--card-background) 70%);
+    background: var(--card-background);
   }
   body .editor-card:active { transform: scale(0.985); }
   body .editor-card-top { display: contents; }

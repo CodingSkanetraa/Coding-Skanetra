@@ -42,7 +42,7 @@
 .tg-tile {
   flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px;
   background: var(--accent-soft); color: var(--accent);
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-weight: 700; font-size: 0.85rem;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-weight: 600; font-size: 0.85rem;
 }
 .tg-info { display: grid; gap: 3px; min-width: 0; flex: 1 1 auto; }
 .tg-info strong { font-size: 0.98rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

@@ -58,7 +58,6 @@
   .navbar .nav-links > .nav-link[aria-current="page"]::after { transform: scaleX(1); }
 }
 .brand-logo { transition: transform var(--dur-lambat) var(--ease-pegas); }
-.brand:hover .brand-logo { transform: rotate(-8deg) scale(1.06); }
 
 /* Menu dropdown muncul dengan skala halus */
 .nav-lainnya.terbuka .nav-lainnya-menu,
@@ -75,8 +74,8 @@
               background-color var(--dur-sedang) ease, border-color var(--dur-sedang) ease, color var(--dur-sedang) ease, filter var(--dur-sedang) ease;
 }
 @media (hover: hover) {
-  :where(.button-primary, .btn-primary, .py-btn:not(.py-btn-secondary)):hover { box-shadow: 0 8px 22px rgb(112 217 154 / 24%); transform: translateY(-1px); }
-  :where(.button-secondary, .py-btn-secondary, .playground-reset):hover { transform: translateY(-1px); }
+  :where(.button-primary, .btn-primary, .py-btn:not(.py-btn-secondary)):hover { }
+  :where(.button-secondary, .py-btn-secondary, .playground-reset):hover { }
 }
 :where(.button, .btn, .btn-primary, .py-btn, .py-btn-secondary, .playground-reset, .tg-btn):active { transform: translateY(0) scale(0.98); box-shadow: none; }
 

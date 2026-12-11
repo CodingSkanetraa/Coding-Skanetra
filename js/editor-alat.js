@@ -137,7 +137,7 @@
     catatan.setAttribute("role", "status");
     const aksi = el("div", "alat-aksi");
     const buat = el("button", "btn btn-primary", "Buat tautan pendek"); buat.type = "button";
-    const salin = el("button", "btn btn-primary", "📋 Salin tautan"); salin.type = "button";
+    const salin = el("button", "btn btn-primary", "Salin tautan"); salin.type = "button";
     const beralih = el("button", "py-btn-secondary", ""); beralih.type = "button";
     const tutup = el("button", "py-btn-secondary", "Tutup"); tutup.type = "button";
     aksi.append(buat, salin, beralih, tutup);
@@ -230,9 +230,9 @@
         link.focus(); link.select();
         try { berhasil = document.execCommand("copy"); } catch (e2) { berhasil = false; }
       }
-      salin.textContent = berhasil ? "✓ Tersalin" : "Tekan Ctrl + C untuk menyalin";
-      if (berhasil) adapter.beritahu("Tautan disalin. Tinggal kirim ke admin!");
-      window.setTimeout(() => { salin.textContent = "📋 Salin tautan"; }, 2200);
+      salin.textContent = berhasil ? "Tersalin" : "Tekan Ctrl + C untuk menyalin";
+      if (berhasil) adapter.beritahu("Tautan disalin. Tinggal kirim ke admin.");
+      window.setTimeout(() => { salin.textContent = "Salin tautan"; }, 2200);
     });
     link.addEventListener("focus", () => link.select());
     tutup.addEventListener("click", () => dialog.close());
@@ -254,7 +254,7 @@
     const bagikan = el("button", dasar);
     bagikan.type = "button";
     bagikan.title = "Buat tautan berisi kodemu untuk dikirim ke admin atau teman";
-    if (I) I.isiTombol(bagikan, "bagikan", "Bagikan"); else bagikan.textContent = "🔗 Bagikan";
+    if (I) I.isiTombol(bagikan, "bagikan", "Bagikan"); else bagikan.textContent = "Bagikan";
     bagikan.addEventListener("click", () => bagikanDialog(adapter, bagikan));
 
     const grup = document.querySelector("#tb-more-group");
@@ -282,7 +282,7 @@
         }
         adapter.terapkan(hasil.isi);
         const dari = typeof hasil.nama === "string" && hasil.nama.trim() ? " dari " + hasil.nama.trim().slice(0, 40) : "";
-        tampilBanner(adapter, "📎 Kode ini dibuka dari tautan" + dari + ". Belum dijalankan dan belum disimpan di akunmu. Tautan berlaku sampai " + waktuSingkat(hasil.kedaluwarsa) + ".");
+        tampilBanner(adapter, "Kode ini dibuka dari tautan" + dari + ". Belum dijalankan dan belum disimpan di akunmu. Tautan berlaku sampai " + waktuSingkat(hasil.kedaluwarsa) + ".");
         adapter.beritahu("Kode dari tautan dimuat.");
       } catch (e) {
         const k = e && e.message;
@@ -302,7 +302,7 @@
         } else {
           adapter.terapkan(paket.d);
           const dari = typeof paket.n === "string" && paket.n.trim() ? " dari " + paket.n.trim().slice(0, 40) : "";
-          tampilBanner(adapter, "📎 Kode ini dibuka dari tautan" + dari + ". Belum dijalankan dan belum disimpan di browsermu. Tekan Jalankan untuk mencoba.");
+          tampilBanner(adapter, "Kode ini dibuka dari tautan" + dari + ". Belum dijalankan dan belum disimpan di browsermu. Tekan Jalankan untuk mencoba.");
           adapter.beritahu("Kode dari tautan dimuat.");
         }
       } catch (e) {

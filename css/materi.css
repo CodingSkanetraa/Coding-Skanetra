@@ -40,7 +40,7 @@
 .jalur-daftar a, .jalur-daftar .segera { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--card-background); color: var(--text); text-decoration: none; }
 .jalur-daftar a:hover { border-color: var(--accent); }
 .jalur-daftar .nomor::before { content: counter(bab); }
-.jalur-daftar .nomor { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--border); font-weight: 700; font-size: .9rem; }
+.jalur-daftar .nomor { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--border); font-weight: 600; font-size: .9rem; }
 .jalur-daftar .teks { flex: 1; min-width: 0; }
 .jalur-daftar .teks strong { display: block; }
 .jalur-daftar .teks small { color: var(--muted); }
@@ -48,7 +48,7 @@
 .jalur-daftar li.selesai .nomor { background: var(--accent); color: var(--button-text, #07120b); }
 .jalur-daftar li.selesai .nomor::before { content: "\2713"; }
 .jalur-daftar .lencana { flex: none; font-size: .78rem; color: var(--muted); }
-.lesson-nav a.sekarang { color: var(--accent); font-weight: 700; }
+.lesson-nav a.sekarang { color: var(--accent); font-weight: 600; }
 .lesson-nav a.tuntas::after { content: " \2713"; color: var(--accent); }
 
 /* Gambar diagram flowchart di bab (dibuat dengan Editor Flowchart, berlatar putih agar terbaca di tema apa pun) */
@@ -57,13 +57,13 @@
 .bab-diagram figcaption { margin-top: 6px; color: var(--text-muted, #9aa); font-size: 13px; line-height: 1.5; }
 .bab-banding { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
 .bab-banding .bab-diagram { margin: 8px 0; }
-.bab-banding .penanda { display: inline-block; margin-bottom: 4px; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.bab-banding .penanda { display: inline-block; margin-bottom: 4px; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
 .bab-banding .penanda.salah { background: rgba(255, 107, 107, .16); color: #ff8a80; }
 .bab-banding .penanda.benar { background: rgba(110, 231, 168, .16); color: #6ee7a8; }
 @media (max-width: 640px) { .bab-banding { grid-template-columns: 1fr; } }
 
 /* Contoh bab CSS: blok HTML dan CSS bertumpuk dengan label kecil */
-.bab-pasang .bab-tag { display: inline-block; margin: 10px 0 2px; padding: 1px 9px; border-radius: 6px; background: var(--accent-soft, rgba(110,231,168,.14)); color: var(--accent, #6ee7a8); font-size: 11.5px; font-weight: 700; letter-spacing: .06em; }
+.bab-pasang .bab-tag { display: inline-block; margin: 10px 0 2px; padding: 1px 9px; border-radius: 6px; background: var(--accent-soft, rgba(110,231,168,.14)); color: var(--accent, #6ee7a8); font-size: 11.5px; font-weight: 600; letter-spacing: 0; }
 .bab-pasang .bab-kode { margin-top: 0; }
 
 /* Tombol di akhir halaman jalur */
@@ -104,3 +104,9 @@
 @media (max-width: 520px) {
   .lesson-footer .btn { flex: 1 1 100%; }
 }
+
+/* Ritme halaman jalur dan bab: jarak dari navbar, judul, dan paragraf pembuka */
+.lesson-page .back-link { margin: 32px 0 20px; font-size: .9375rem; }
+.lesson-page > .container > h1 { margin: 0 0 12px; }
+.lesson-page > .container > .eyebrow + h1 { margin-top: 0; }
+.jalur-daftar a:hover, .jalur-daftar a:focus-visible { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }

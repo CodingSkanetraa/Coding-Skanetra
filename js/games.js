@@ -244,8 +244,8 @@
 
     if (audioButton) {
       audioButton.textContent = muted
-        ? "🔇 Audio mati"
-        : "🔊 Audio aktif";
+        ? "Audio mati"
+        : "Audio aktif";
 
       audioButton.setAttribute("aria-pressed", String(muted));
       audioButton.setAttribute(
@@ -1025,7 +1025,7 @@ function updateHUD() {
       Math.random() * (MAX_SECONDS - MIN_SECONDS + 1)
     ) + MIN_SECONDS;
     lastCountdownSecond = null;
-    ui.questionNumber.textContent = `SOAL ${round}`;
+    ui.questionNumber.textContent = `Soal ${round}`;
     ui.question.textContent = currentQuestion.question;
     ui.answers.replaceChildren();
 
@@ -1046,7 +1046,7 @@ function updateHUD() {
     });
 
 
-    setFeedback("Pilih jawaban sebelum robot mendekat!");
+    setFeedback("Pilih jawaban sebelum robot mendekat.");
     ui.timer.textContent = `${seconds} detik`;
     ui.timerFill.style.width = "100%";
 
@@ -1079,7 +1079,7 @@ function updateHUD() {
 
     if (remaining <= 0) {
       playSfx("timeout");
-        handleMiss("Waktu habis! Robot berhasil mendekat.");
+        handleMiss("Waktu habis. Robot berhasil mendekat.");
     }
   }
 
@@ -1099,7 +1099,7 @@ function updateHUD() {
         selectedButton.classList.add("is-correct");
 
         setFeedback(
-        "Benar! Kamu berhasil menjauh dari robot.",
+        "Benar. Kamu berhasil menjauh dari robot.",
         "success"
         );
 
@@ -1113,7 +1113,7 @@ function updateHUD() {
     } else {
         selectedButton.classList.add("is-wrong");
         playSfx("wrong");
-        handleMiss("Jawaban salah! Robot semakin dekat.");
+        handleMiss("Jawaban salah. Robot semakin dekat.");
     }
     }
 
@@ -1154,13 +1154,13 @@ function updateHUD() {
 
     if (won) {
       showOverlay(
-        "Kamu berhasil kabur!",
+        "Kamu berhasil kabur",
         `Skor akhir: ${score}. Robot tertinggal di ruang server.`,
         "Main lagi"
       );
     } else {
       showOverlay(
-        "Robot menang kali ini!",
+        "Robot menang kali ini",
         `Skor akhir: ${score}. Tarik napas, pelajari soal, lalu coba lagi.`,
         "Coba lagi"
       );
@@ -1223,7 +1223,7 @@ function updateHUD() {
 
   showOverlay(
     "Code Rush: Robot Escape",
-    "Jawab soal coding sebelum waktu habis. Jangan biarkan robot penjaga mendekat!",
+    "Jawab soal coding sebelum waktu habis. Jangan biarkan robot penjaga mendekat.",
     "Mulai bermain"
   );
 })();

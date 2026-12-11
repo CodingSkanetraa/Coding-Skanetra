@@ -12,7 +12,7 @@
   background: hsl(var(--avatar-hue, 150) 48% 36%);
   color: #fff;
   font-size: calc(var(--avatar-ukuran) * 0.46);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1;
   user-select: none;
 }

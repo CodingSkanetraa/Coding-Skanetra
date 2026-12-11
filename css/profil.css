@@ -50,7 +50,7 @@ body:not(.pf-masuk) .pf-butuh-masuk { display: none; }
 .profil-baris dt { color: var(--muted); font-size: 0.9rem; }
 .profil-baris dd { margin: 0; font-weight: 650; text-align: right; overflow-wrap: anywhere; }
 .profil-sandi { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
-.profil-sandi span { letter-spacing: 0.12em; color: var(--muted); }
+.profil-sandi span { letter-spacing: 0; color: var(--muted); }
 .profil-sukses { margin: 14px 0 0; padding: 10px 12px; border: 1px solid var(--accent-dark); border-radius: 8px; color: var(--accent); font-size: 0.92rem; }
 .profil-form { display: grid; gap: 8px; margin-top: 16px; padding: 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--background); }
 .profil-form label { color: var(--muted); font-size: 0.88rem; }
@@ -70,7 +70,7 @@ body:not(.pf-masuk) .pf-butuh-masuk { display: none; }
   font: inherit; font-size: 0.9rem; text-decoration: none; cursor: pointer;
 }
 .profil-tombol:hover { border-color: var(--accent-dark); }
-.profil-tombol.utama { border-color: var(--accent-dark); background: var(--accent); color: var(--button-text, #07120b); font-weight: 700; }
+.profil-tombol.utama { border-color: var(--accent-dark); background: var(--accent); color: var(--button-text, #07120b); font-weight: 600; }
 .profil-tombol.bahaya:hover { border-color: var(--danger, #ff8a80); color: var(--danger, #ff8a80); }
 .profil-tombol:disabled { opacity: 0.6; cursor: progress; }
 .profil-tombol:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
