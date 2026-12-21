@@ -11,6 +11,15 @@
   >
 
   <meta name="theme-color" content="#0b100e">
+  <script>
+    // Animasi pembuka: sekali per sesi, dilewati bila pengguna memilih "kurangi gerakan"
+    try {
+      if (!sessionStorage.getItem("cs-splash") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("splash-aktif");
+      }
+      sessionStorage.setItem("cs-splash", "1");
+    } catch (e) { /* tanpa animasi */ }
+  </script>
   <title>Coding Skanetra — Belajar ngoding bareng</title>
   <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
   <link rel="icon" type="image/png" href="favicon-96.png?v=2" sizes="96x96">
@@ -76,14 +85,24 @@
   <script src="js/ikon.js?v=6" defer></script>
   <script src="js/navbar-akun.js?v=8" defer></script>
   <script src="js/nav-mobile.js?v=7" defer></script>
-  <script src="js/ikon-lokal.js?v=1" defer></script>
+  <script src="js/ikon-lokal.js?v=2" defer></script>
+  <script src="js/splash.js?v=1" defer></script>
   <script src="js/beranda-app.js?v=7" defer></script>
   <script src="js/gerak.js?v=2" defer></script>
   <script src="js/maskot.js?v=4" defer></script>
   <link rel="stylesheet" href="css/poles.css?v=4">
+  <link rel="stylesheet" href="css/splash.css?v=2">
 </head>
 
 <body class="beranda-hm">
+  <div id="splash" role="presentation" aria-hidden="true">
+    <div class="sp-logo">
+      <svg class="sp-cincin" viewBox="0 0 120 120"><circle class="dasar" cx="60" cy="60" r="54"/><circle class="jalan" cx="60" cy="60" r="54"/></svg>
+      <img src="assets/images/logo-eskul.png" alt="" width="112" height="128">
+    </div>
+    <p class="sp-nama">Coding<span>Skanetra</span></p>
+    <p class="sp-sub">Belajar ngoding bareng</p>
+  </div>
   <header class="navbar">
     <a class="brand" href="index.html#beranda" aria-label="CodingSkanetra, beranda">
       <img class="brand-logo" src="assets/images/logo-eskul.png" alt="" width="38" height="44">
@@ -161,7 +180,7 @@
           <li><a href="pages/javascript-dasar.html"><span class="hm-mi" data-ikon-lokal="javascript">JS</span><span class="hm-mt"><strong>JavaScript</strong><small>14 bab · Pemula</small></span></a></li>
           <li><a href="pages/python-dasar.html"><span class="hm-mi" data-ikon-lokal="python">Py</span><span class="hm-mt"><strong>Python</strong><small>12 bab · Pemula</small></span></a></li>
           <li><a href="pages/cpp-dasar.html"><span class="hm-mi" data-ikon-lokal="cpp">C++</span><span class="hm-mt"><strong>C++</strong><small>11 bab · Menengah</small></span></a></li>
-          <li><a href="pages/flowchart-dasar.html"><span class="hm-mi">Flow</span><span class="hm-mt"><strong>Flowchart</strong><small>5 bab · Pemula</small></span></a></li>
+          <li><a href="pages/flowchart-dasar.html"><span class="hm-mi" data-ikon-lokal="flowchart">Flow</span><span class="hm-mt"><strong>Flowchart</strong><small>5 bab · Pemula</small></span></a></li>
           <li><a href="pages/proyek-mini.html"><span class="hm-mi" data-ikon-lokal="proyek-mini">&lt;/&gt;</span><span class="hm-mt"><strong>Proyek Mini</strong><small>5 proyek · Menengah</small></span></a></li>
         </ul>
       </section>

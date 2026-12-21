@@ -10,7 +10,7 @@ Beranda HP (menu dan editor) dan halaman Playground:
   dokumentasi.png  struktur.png  profil.png
 
 Halaman Materi:
-  html.png  css.png  javascript.png  python.png  cpp.png  proyek-mini.png
+  html.png  css.png  javascript.png  python.png  cpp.png  flowchart.png  proyek-mini.png
 
 Setelah menambah file, muat ulang halaman (kalau tidak berubah, hapus cache atau tambah ?v= di js/ikon-lokal.js).
 

@@ -3,6 +3,17 @@
 Semua perubahan penting pada website Coding Skanetra dicatat di sini.
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/) dan penomoran versi mengikuti [Semantic Versioning](https://semver.org/lang/id/).
 
+## [5.44.1] - 2026-12-22
+
+### Diubah
+- Ikon Flowchart dibuat transparan dengan garis tepi putih ala stiker, supaya senada dengan ikon lain di `assets/icon/` dan terbaca di tema gelap.
+
+## [5.44.0] - 2026-12-22
+
+### Ditambahkan
+- Ikon Flowchart (`assets/icon/flowchart.png`) dipakai di daftar materi Beranda dan kartu Flowchart Dasar di halaman Materi. Bila file ikon dihapus, tampilan kembali ke teks cadangan seperti sebelumnya.
+- Animasi pembuka di Beranda: layar gelap, cincin hijau menggambar diri di sekeliling logo, lalu nama situs muncul dan layar memudar ke halaman utama (sekitar 2 detik). Hanya tampil sekali per sesi browser, bisa dilewati dengan ketuk atau tombol apa saja, dan tidak tampil bila perangkat memakai pengaturan "kurangi gerakan".
+
 ## [5.43.0] - 2026-12-11
 
 ### Ditambahkan
