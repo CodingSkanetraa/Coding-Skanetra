@@ -91,30 +91,6 @@
     },
     {
       "id": "html",
-:
-      "berkas": "css.png",
-      "pembuat": "Kaito Sora",
-      "kelas": "XII RPL 2",
-      "tautan": ""
-    },
-    {
-      "id": "cpp",
-      "nama": "C++",
-      "berkas": "cpp.png",
-      "pembuat": "Dyona Octaviani",
-      "kelas": "X PPLG 2",
-      "tautan": ""
-    },
-    {
-      "id": "python",
-      "nama": "Python",
-      "berkas": "python.png",
-      "pembuat": "Alin Sarifathul Zanah",
-      "kelas": "XII RPL 3",
-      "tautan": ""
-    },
-    {
-      "id": "html",
       "nama": "HTML",
       "berkas": "html.png",
       "pembuat": "Putri Nur",
@@ -139,4 +115,3 @@
     }
   ]
 }
-
